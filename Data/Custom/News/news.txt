@@ -1,88 +1,59 @@
 # NOVIDADES DO CLIENTE (Data/Custom/News/news.txt) - UTF-8 sem BOM. O launcher atualiza este arquivo.
 #
-# version = 2026-11-23
+# 02/12/2026: Daily Reward (banner dailyreward-<lingua>.OZT, clique abre a janela com o Main novo).
+banner = dailyreward | dailyreward
 banner = battlepass | battlepass
 
 [Por]
-## Atualização MUVision - 22 e 23/11
+## NOVO: Daily Reward
 
-## Joias em Aida
-Os monstros de nível 72 a 74 de Aida (Death Tree e Forest Orc) agora também dropam Jewel of Chaos, Bless, Soul e Life, com a mesma chance do drop geral.
+## Entre todo dia e resgate prêmios
+- Abra em F8 > Daily Reward
+- Um prêmio por dia, o mês inteiro: Joias, Zen, Box of Kundun, Fragmentos e pontos
+- Resgate o dia de hoje: dia perdido não volta
+- Feche o mês (todos os dias resgatados) e ganhe o set +9 opção +12 da sua classe, com a arma
+- Passe do mês: 5.000 VisionCoin (cheio até o dia 3, depois cai conforme o mês passa, mínimo 1.000)
 
-## Battle Pass Premium mais barato
-O Premium baixou de 5.000 para 2.500 Vision Coin.
-Abra em F8 > Battle Pass. O novo botão Info explica as regras da temporada.
-
-## Summon do Dark Lord
-- Para ser puxado pelo Summon, agora é preciso ter o mesmo reset e level do /move daquele mapa.
-- Icarus e Lost Tower agora pedem o mesmo level do /move (Icarus 240, Lost Tower 120).
-- Lembrete: para ir a Icarus é preciso estar de asa, Dinorant ou Fenrir.
-
-## Pergaminhos do Dark Lord
-O requisito de comando estava errado no jogo. Agora:
-Summon 400 | Critical Damage 300 | Electric Spark 340 | Fire Scream 70
-
-## Tela de Novidades
-Ao entrar no jogo com o cliente atualizado, uma janela mostra as novidades da manutenção. Para abrir de novo: F8 > Novidades.
-
-## Correções no cliente
-- O buff Fitness do Rage Fighter voltou a mostrar a vitalidade certa.
-- Corrigido o clique para andar que às vezes não funcionava em 1024x768.
+## Caixas do Aventureiro
+Nos dias 7 e 21 e no fim do mês você recebe uma Caixa do Aventureiro. Solte a caixa no chão e o set da sua classe vai direto para a mochila, com a arma do mesmo tier:
+- Caixa I: set +7 opção +4, com a mini asa
+- Caixa II: set +9 opção +8
+- Caixa III: set +9 opção +12
 
 Atualize pelo launcher e boa caçada!
 
 [Eng]
-## MUVision Update - 11/22 and 11/23
+## NEW: Daily Reward
 
-## Jewels in Aida
-Level 72 to 74 monsters in Aida (Death Tree and Forest Orc) now also drop Jewel of Chaos, Bless, Soul and Life, with the same chance as the general drop.
+## Log in every day and claim rewards
+- Open with F8 > Daily Reward
+- One reward per day, all month long: Jewels, Zen, Box of Kundun, Fragments and points
+- Claim today's reward: a missed day doesn't come back
+- Complete the month (every day claimed) and get a +9 set with +12 option for your class, with the weapon
+- Monthly pass: 5,000 VisionCoin (full price until day 3, then it drops as the month goes by, minimum 1,000)
 
-## Cheaper Battle Pass Premium
-Premium went down from 5,000 to 2,500 Vision Coin.
-Open it with F8 > Battle Pass. The new Info button explains the season rules.
-
-## Dark Lord Summon
-- To be pulled by Summon, you now need the same reset and level as the /move of that map.
-- Icarus and Lost Tower now require the same level as /move (Icarus 240, Lost Tower 120).
-- Reminder: to go to Icarus you need wings, a Dinorant or a Fenrir.
-
-## Dark Lord scrolls
-The command requirement was wrong in the game. Now:
-Summon 400 | Critical Damage 300 | Electric Spark 340 | Fire Scream 70
-
-## News window
-When you enter the game with the updated client, a window shows the maintenance news. To open it again: F8 > News.
-
-## Client fixes
-- The Rage Fighter Fitness buff shows the correct vitality again.
-- Fixed the click to walk that sometimes did not work at 1024x768.
+## Adventurer Boxes
+On days 7 and 21 and at the end of the month you get an Adventurer Box. Drop the box on the ground and the set for your class goes straight to your inventory, with the weapon of the same tier:
+- Box I: +7 set with +4 option, with the mini wing
+- Box II: +9 set with +8 option
+- Box III: +9 set with +12 option
 
 Update through the launcher and good hunting!
 
 [Spn]
-## Actualización MUVision - 22 y 23/11
+## NUEVO: Daily Reward
 
-## Joyas en Aida
-Los monstruos de nivel 72 a 74 de Aida (Death Tree y Forest Orc) ahora también dropean Jewel of Chaos, Bless, Soul y Life, con la misma probabilidad del drop general.
+## Entra cada día y reclama premios
+- Ábrelo en F8 > Daily Reward
+- Un premio por día, todo el mes: Joyas, Zen, Box of Kundun, Fragmentos y puntos
+- Reclama el premio de hoy: el día perdido no vuelve
+- Completa el mes (todos los días reclamados) y gana un set +9 opción +12 de tu clase, con el arma
+- Pase del mes: 5.000 VisionCoin (precio completo hasta el día 3, luego baja según avanza el mes, mínimo 1.000)
 
-## Battle Pass Premium más barato
-El Premium bajó de 5.000 a 2.500 Vision Coin.
-Ábrelo en F8 > Battle Pass. El nuevo botón Info explica las reglas de la temporada.
-
-## Summon del Dark Lord
-- Para ser llevado por el Summon, ahora necesitas el mismo reset y nivel del /move de ese mapa.
-- Icarus y Lost Tower ahora piden el mismo nivel del /move (Icarus 240, Lost Tower 120).
-- Recordatorio: para ir a Icarus necesitas alas, Dinorant o Fenrir.
-
-## Pergaminos del Dark Lord
-El requisito de comando estaba mal en el juego. Ahora:
-Summon 400 | Critical Damage 300 | Electric Spark 340 | Fire Scream 70
-
-## Ventana de Novedades
-Al entrar al juego con el cliente actualizado, una ventana muestra las novedades del mantenimiento. Para abrirla de nuevo: F8 > Novedades.
-
-## Correcciones en el cliente
-- El buff Fitness del Rage Fighter vuelve a mostrar la vitalidad correcta.
-- Corregido el clic para caminar que a veces no funcionaba en 1024x768.
+## Cajas del Aventurero
+En los días 7 y 21 y al final del mes recibes una Caja del Aventurero. Suelta la caja en el suelo y el set de tu clase va directo al inventario, con el arma del mismo tier:
+- Caja I: set +7 opción +4, con la mini ala
+- Caja II: set +9 opción +8
+- Caja III: set +9 opción +12
 
 ¡Actualiza por el launcher y buena cacería!
