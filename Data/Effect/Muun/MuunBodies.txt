@@ -1,0 +1,413 @@
+// ===============================================================================================
+// Module   : MuServer / Tools / ClientPatch / Systems / PetsAndMounts
+// File     : MuunBodies.txt
+// Path     : MuServer\Tools\ClientPatch\Systems\PetsAndMounts\MuunBodies.txt
+// Encoding : UTF-8 without BOM, CRLF (space-aligned columns, zero tabs)
+// -----------------------------------------------------------------------------------------------
+// The "draw the ordinary textured base body" byte (+0x258) of a Muun's muunrenderinfo.bmd record
+// in the original client. Body 1 = the full textured body is drawn and the MuunMeshes.txt passes
+// go over it (original S22MuunMesh.cpp 0x015D274D..0x015D27B8); Body 0 = the meshes with passes
+// are cut out of the body and only the passes are drawn. A Muun without a line keeps 0.
+// Packed by GetMainInfo into the RenderMeshPet section of CustomInfo.bmd.
+// Values extracted 1:1 from D:\Season21\Client\Data\Local\muunrenderinfo.bmd (386 records).
+// ===============================================================================================
+// ItemIndex   Body   Scale     (skala ciala z muunrenderinfo.bmd; 1.00 = bez zmiany)
+   6857        1      0.81      // S21 16:31 Dragon Knight
+   6860        1      0.36      // S21 16:212 Luki
+   6861        1      0.40      // S21 16:213 Luki (Evolved)
+   6862        1      0.36      // S21 16:223 William
+   6863        1      0.38      // S21 16:224 William (Evolved)
+   6864        1      0.65      // S21 16:231 Tibetton
+   6865        1      0.75      // S21 16:232 Tibetton (Evolved)
+   6866        1      0.93      // S21 16:229 Wooparoo
+   6867        1      0.93      // S21 16:230 Wooparoo (Evolved)
+   6868        1      0.15      // S21 16:227 Chiron
+   6869        1      0.18      // S21 16:228 Chiron (Evolved)
+   6870        1      0.95      // S21 16:136 Desmodus
+   6871        1      1.30      // S21 16:137 Desmodus (Evolved)
+   6874        1      0.81      // S21 16:109 Rune Wizard
+   6875        1      0.90      // S21 16:139 Gaion Kharein
+   6876        1      0.88      // S21 16:69 Prince
+   6877        1      0.89      // S21 16:70 King Rex Milon
+   6878        1      0.32      // S21 16:256 Loggle
+   6879        1      0.36      // S21 16:257 Loggle (Evolved)
+   6880        1      0.38      // S21 16:326 Repen
+   6881        1      0.43      // S21 16:327 Repen (Evolved)
+   6884        1      0.70      // S21 16:118 Balrog
+   6885        1      0.70      // S21 16:119 Balrog (Evolved)
+   6886        1      0.81      // S21 16:130 Phoenix of Darkness
+   6887        1      0.81      // S21 16:131 Phoenix of Darkness (Evolved)
+   6888        1      0.50      // S21 16:122 Kundun
+   6889        0      0.50      // S21 16:123 Kundun (Evolved)
+   6890        1      0.81      // S21 16:128 Nightmare
+   6891        1      0.81      // S21 16:129 Nightmare (Evolved)
+   6892        1      0.88      // S21 16:120 HellMaine
+   6893        0      0.92      // S21 16:121 HellMaine (Evolved)
+   6894        1      0.81      // S21 16:114 Selupan
+   6895        1      0.86      // S21 16:115 Selupan (Evolved)
+   6896        1      0.95      // S21 16:116 Medusa
+   6897        1      0.95      // S21 16:117 Medusa (Evolved)
+   6898        1      0.81      // S21 16:126 Lord Silvester
+   6899        1      0.81      // S21 16:127 Lord Silvester (Evolved)
+   6900        1      0.81      // S21 16:112 Nix
+   6901        1      0.85      // S21 16:113 Nix (Evolved)
+   6904        1      0.84      // S21 16:108 Great Wizard Etramu
+   6905        1      0.80      // S21 16:235 Skull
+   6906        0      0.90      // S21 16:236 Skull (Evolved)
+   6907        1      0.80      // S21 16:233 Witch
+   6908        1      0.90      // S21 16:234 Witch (Evolved)
+   6909        1      0.36      // S21 16:237 Pumpkin
+   6910        1      0.38      // S21 16:238 Pumpkin (Evolved)
+   6911        1      0.88      // S21 16:451 Pumpkin Girl
+   6912        1      0.95      // S21 16:452 Pumpkin Girl (Evolved)
+   6913        0      0.85      // S21 16:453 Ghost
+   6914        0      0.92      // S21 16:454 Ghost (Evolved)
+   6914        0      0.92      // S21 16:463 Ghost (Evolved)
+   6915        0      1.20      // S21 16:455 Mummified Boy
+   6916        0      1.20      // S21 16:456 Mummified Boy (Evolved)
+   6916        0      1.20      // S21 16:464 Mummified Boy (Evolved)
+   6917        1      0.74      // S21 16:332 Polar Bear
+   6918        1      0.82      // S21 16:333 Polar Bear (Evolved)
+   6919        1      0.74      // S21 16:334 Present
+   6920        1      0.82      // S21 16:335 Present (Evolved)
+   6921        1      0.72      // S21 16:336 Rockinghorse
+   6922        1      0.80      // S21 16:337 Rockinghorse (Evolved)
+   6923        1      0.55      // S21 16:427 Gigantes
+   6924        1      0.60      // S21 16:428 Gigantes (Evolved)
+   6925        1      0.70      // S21 16:482 Christmas Tree
+   6926        1      0.71      // S21 16:483 Christmas Tree (Evolved)
+   6927        1      0.76      // S21 16:484 Snowman
+   6928        1      0.81      // S21 16:485 Snowman (Evolved)
+   6929        1      0.85      // S21 16:508 Snow Fairy
+   6929        1      0.85      // S21 16:67 Snow Fairy
+   6930        1      0.86      // S21 16:509 Snow Fairy (Evolved)
+   6930        1      0.86      // S21 16:68 Snow Fairy (Evolved)
+   6973        1      0.70      // S21 16:0 Pinocchio
+   6974        1      0.76      // S21 16:1 Pinocchio [Evolved]
+   6975        1      0.71      // S21 16:2 Geppetoo
+   6976        1      0.76      // S21 16:3 Geppetoo [Evolved]
+   6977        1      0.78      // S21 16:4 Blue Fairy
+   6978        1      0.82      // S21 16:5 Blue Fairy [Evolved]
+   6979        1      0.80      // S21 16:6 Daddy Bear
+   6980        1      0.83      // S21 16:7 Daddy Bear [Evolved]
+   6981        1      0.84      // S21 16:8 Baby Bear
+   6982        1      0.88      // S21 16:9 Baby Bear [Evolved]
+   6983        1      0.79      // S21 16:10 Mommy Bear
+   6984        1      0.82      // S21 16:11 Mommy Bear [Evolved]
+   6985        1      0.86      // S21 16:12 Indio
+   6986        1      0.92      // S21 16:13 Indio [Evolved]
+   6987        1      0.71      // S21 16:14 Treasure
+   6988        1      0.76      // S21 16:15 Treasure [Evolved]
+   6989        1      0.83      // S21 16:16 Treasure Hunter
+   6990        1      0.86      // S21 16:17 Treasure Hunter [Evolved]
+   6991        1      0.88      // S21 16:18 Tree Elf
+   6992        1      0.92      // S21 16:19 Tree Elf [Evolved]
+   6993        0      0.93      // S21 16:20 Grass Fairy
+   6994        0      0.95      // S21 16:21 Grass Fairy [Evolved]
+   6995        1      0.91      // S21 16:22 Leaf Mage
+   6996        1      0.93      // S21 16:23 Leaf Mage [Evolved]
+   6997        1      0.97      // S21 16:24 Samba Girl
+   6998        1      1.00      // S21 16:25 Samba Girl [Evolved]
+   6999        1      0.57      // S21 16:26 Rio
+   7000        1      0.60      // S21 16:27 Rio [Evolved]
+   7001        1      0.73      // S21 16:28 Bateria
+   7002        1      0.76      // S21 16:29 Bateria [Evolved]
+   7003        1      0.68      // S21 16:30 Reporter
+   7004        1      0.72      // S21 16:32 Tiger
+   7005        1      0.73      // S21 16:33 Tiger [Evolved]
+   7006        1      0.93      // S21 16:34 Libra
+   7064        1      0.95      // S21 16:35 Libra [Evolved]
+   7065        1      0.52      // S21 16:36 Scorpio
+   7066        1      0.54      // S21 16:37 Scorpio [Evolved]
+   7067        1      0.54      // S21 16:38 Astro Rabbit
+   7068        1      0.56      // S21 16:39 Astro Rabbit [Evolved]
+   7069        1      0.48      // S21 16:40 Dotto
+   7070        1      0.83      // S21 16:41 Chef Chicken
+   7071        1      0.86      // S21 16:42 Chef Chicken [Evolved]
+   7072        1      0.75      // S21 16:43 Chicky
+   7073        1      0.75      // S21 16:44 Chicky [Evolved]
+   7074        1      0.90      // S21 16:45 Angry Rooster
+   7075        1      0.93      // S21 16:46 Angry Rooster [Evolved]
+   7076        1      0.88      // S21 16:47 Lion Mask
+   7077        1      0.92      // S21 16:48 Lion Mask [Evolved]
+   7078        1      0.83      // S21 16:49 Knight Instructor
+   7079        1      0.86      // S21 16:50 Knight Instructor [Evolved]
+   7080        1      0.80      // S21 16:51 Black Leopard
+   7081        0      0.83      // S21 16:52 Black Leopard [Evolved]
+   7082        1      0.70      // S21 16:53 Toy Robot
+   7083        1      0.77      // S21 16:54 Toy Robot [Evolved]
+   7084        1      0.67      // S21 16:55 Adventurous Cat
+   7085        1      0.80      // S21 16:56 Adventurous Cat [Evolved]
+   7086        1      0.95      // S21 16:57 Dike
+   7087        0      1.10      // S21 16:58 Dike [Evolved]
+   7088        1      0.87      // S21 16:59 Raincoat Girl
+   7089        0      0.90      // S21 16:60 Raincoat Girl [Evolved]
+   7090        1      0.85      // S21 16:61 Scarecrow
+   7091        1      0.87      // S21 16:62 Scarecrow [Evolved]
+   7092        1      0.78      // S21 16:63 Zombie Knight
+   7093        1      0.82      // S21 16:64 Zombie Knight [Evolved]
+   7094        1      0.67      // S21 16:65 Mr. Fisherman
+   7095        1      0.70      // S21 16:66 Mr. Fisherman [Evolved]
+   7096        1      0.81      // S21 16:71 Haughty Poodle
+   7097        1      0.84      // S21 16:72 Haughty Poodle [Evolved]
+   7098        1      0.50      // S21 16:73 Excited Beagle
+   7099        1      0.53      // S21 16:74 Excited Beagle [Evolved]
+   7100        1      0.90      // S21 16:75 Angry Bulldog
+   7101        1      0.93      // S21 16:76 Angry Bulldog [Evolved]
+   7102        1      0.81      // S21 16:77 Skiing Tiger
+   7103        1      0.85      // S21 16:78 Skiing Tiger [Evolved]
+   7104        1      0.86      // S21 16:79 Figure Skating Queen
+   7105        1      0.90      // S21 16:80 Figure Skating Queen [Evolved]
+   7106        1      0.94      // S21 16:81 Hockey Bear
+   7107        1      0.97      // S21 16:82 Hockey Bear [Evolved]
+   7108        1      0.78      // S21 16:83 Pilot
+   7109        1      0.83      // S21 16:84 Pilot [Evolved]
+   7110        1      0.83      // S21 16:85 Super Panda
+   7111        1      0.88      // S21 16:86 Super Panda [Evolved]
+   7112        1      0.91      // S21 16:87 Belly Dancer
+   7113        1      0.94      // S21 16:88 Belly Dancer [Evolved]
+   7114        1      0.77      // S21 16:89 Captain
+   7115        1      0.79      // S21 16:90 Captain [Evolved]
+   7116        1      0.41      // S21 16:91 Goalkeeper
+   7117        1      0.43      // S21 16:92 Goalkeeper [Evolved]
+   7118        1      0.81      // S21 16:93 Referee
+   7119        1      0.84      // S21 16:94 Referee [Evolved]
+   7120        1      0.81      // S21 16:95 Hooded T-Rex
+   7121        1      0.84      // S21 16:96 Hooded T-Rex [Evolved]
+   7125        1      0.90      // S21 16:97 Seaside Beauty
+   7126        1      0.92      // S21 16:98 Seaside Beauty [Evolved]
+   7127        1      0.81      // S21 16:99 Marble Magician
+   7128        1      0.84      // S21 16:100 Marble Magician [Evolved]
+   7129        1      0.76      // S21 16:101 King of Hangeul
+   7130        1      0.80      // S21 16:102 King of Hangeul [Evolved]
+   7131        1      0.83      // S21 16:103 Apple Magician
+   7132        1      0.85      // S21 16:104 Apple Magician [Evolved]
+   7133        1      0.81      // S21 16:105 Fish-shaped Bun
+   7134        1      0.90      // S21 16:106 Fish-shaped Bun [Evolved]
+   7135        1      0.81      // S21 16:107 Great Elf Kara
+   7136        1      0.81      // S21 16:110 Lafa
+   7137        1      0.81      // S21 16:111 Lafa [Evolved]
+   7138        0      0.92      // S21 16:124 Hydra
+   7139        0      0.95      // S21 16:125 Hydra [Evolved]
+   7140        1      0.81      // S21 16:132 Kairuku
+   7141        1      0.81      // S21 16:133 Kairuku [Evolved]
+   7142        1      0.81      // S21 16:134 Legendary Dark Wizard
+   7143        1      0.91      // S21 16:135 Guardian Elf
+   7144        1      0.90      // S21 16:138 Fairy Queen Runedil
+   7145        1      0.81      // S21 16:140 Mouse in Boots
+   7146        1      0.81      // S21 16:141 Mouse in Boots [Evolved]
+   7147        1      1.40      // S21 16:142 Flower Leader Leah
+   7148        1      1.42      // S21 16:143 Flower Leader Leah [Evolved]
+   7149        1      1.40      // S21 16:144 Shadow Phantom
+   7150        1      1.42      // S21 16:145 Shadow Phantom [Evolved]
+   7151        1      1.40      // S21 16:146 Storage Guardian
+   7152        1      1.42      // S21 16:147 Storage Guardian [Evolved]
+   7153        0      1.25      // S21 16:148 Elf Lala
+   7154        0      1.27      // S21 16:149 Elf Lala [Evolved]
+   7155        0      0.60      // S21 16:150 Purification Elpis
+   7156        0      0.80      // S21 16:151 Magic Gladiator Muren Rexmilon
+   7157        1      0.60      // S21 16:152 King Huma
+   7158        1      0.65      // S21 16:153 King Huma [Evolved]
+   7159        1      1.20      // S21 16:154 Dandelion Fairy
+   7160        1      1.22      // S21 16:155 Dandelion Fairy [Evolved]
+   7161        1      0.70      // S21 16:156 Sea Lifeguard
+   7162        1      0.70      // S21 16:157 Sea Lifeguard [Evolved]
+   7163        1      0.45      // S21 16:158 Chestnut Fairy
+   7164        1      0.55      // S21 16:159 Chestnut Fairy [Evolved]
+   7165        0      0.60      // S21 16:160 Snowboarder
+   7167        0      0.60      // S21 16:161 Snowboarder [Evolved]
+   7730        0      1.80      // S21 16:162 Emphasizer
+   7731        0      0.35      // S21 16:163 Gargoyle
+   7732        0      0.75      // S21 16:165 Panda Tao
+   7733        1      0.33      // S21 16:166 Elemental Elf
+   7734        0      0.65      // S21 16:168 Rage Fighter
+   7735        1      0.70      // S21 16:170 Dark Lord
+   7736        1      0.37      // S21 16:214 Tony
+   7737        1      0.40      // S21 16:215 Tony [Evolved]
+   7738        1      0.57      // S21 16:216 Nymph
+   7739        1      0.60      // S21 16:217 Nymph [Evolved]
+   7740        1      0.46      // S21 16:218 Safi
+   7741        1      0.50      // S21 16:219 Safi [Evolved]
+   7742        1      0.80      // S21 16:225 Paul
+   7743        0      0.90      // S21 16:226 Paul [Evolved]
+   7744        1      0.80      // S21 16:241 Savath
+   7745        1      0.90      // S21 16:242 Savath [Evolved]
+   7746        1      0.80      // S21 16:243 Lycan
+   7747        1      0.90      // S21 16:244 Lycan [Evolved]
+   7748        1      0.90      // S21 16:245 Toby
+   7749        1      1.00      // S21 16:246 Toby [Evolved]
+   7750        1      0.60      // S21 16:252 Seiren
+   7751        1      0.70      // S21 16:253 Seiren [Evolved]
+   7752        1      0.36      // S21 16:254 Behemoth
+   7753        1      0.37      // S21 16:255 Behemoth [Evolved]
+   7754        1      0.80      // S21 16:258 Mino
+   7755        1      0.90      // S21 16:259 Mino [Evolved]
+   7756        1      0.80      // S21 16:260 Hound
+   7757        1      0.90      // S21 16:261 Hound [Evolved]
+   7758        1      0.80      // S21 16:262 Trive
+   7759        1      0.90      // S21 16:263 Trive [Evolved]
+   7760        1      0.90      // S21 16:264 Vogan
+   7761        1      0.95      // S21 16:265 Vogan [Evolved]
+   7762        1      0.85      // S21 16:266 Cyclop
+   7763        1      0.95      // S21 16:267 Cyclop [Evolved]
+   7764        1      0.60      // S21 16:270 Bonf
+   7765        1      0.70      // S21 16:271 Bonf [Evolved]
+   7766        1      0.33      // S21 16:272 Hawk
+   7767        1      0.38      // S21 16:273 Hawk [Evolved]
+   7768        1      0.53      // S21 16:274 Muty
+   7769        1      0.55      // S21 16:275 Muty [Evolved]
+   7770        1      0.28      // S21 16:278 Mantis
+   7771        1      0.30      // S21 16:279 Mantis [Evolved]
+   7772        1      0.53      // S21 16:280 Scolpi
+   7773        1      0.55      // S21 16:281 Scolpi [Evolved]
+   7774        1      0.75      // S21 16:282 Chafer
+   7775        1      0.85      // S21 16:283 Chafer [Evolved]
+   7776        1      1.05      // S21 16:284 Shogun
+   7777        1      1.15      // S21 16:285 Shogun [Evolved]
+   7778        1      1.05      // S21 16:286 Ninja
+   7779        1      1.15      // S21 16:287 Ninja [Evolved]
+   7780        1      0.60      // S21 16:288 Samurai
+   7781        1      0.70      // S21 16:289 Samurai [Evolved]
+   7782        1      1.05      // S21 16:290 Cos Girl
+   7783        1      1.15      // S21 16:291 Cos Girl [Evolved]
+   7784        1      1.05      // S21 16:292 Cheer Girl
+   7785        1      1.15      // S21 16:293 Cheer Girl [Evolved]
+   7786        1      1.05      // S21 16:294 Sporty Girl
+   7787        1      1.15      // S21 16:295 Sporty Girl [Evolved]
+   7788        1      0.91      // S21 16:296 Bael
+   7789        1      0.95      // S21 16:297 Bael [Evolved]
+   7790        0      0.43      // S21 16:298 Gapp
+   7791        0      0.48      // S21 16:299 Gapp [Evolved]
+   7792        0      0.43      // S21 16:300 Taaf
+   7793        0      0.48      // S21 16:301 Taaf [Evolved]
+   7794        0      0.53      // S21 16:302 Frozen
+   7795        0      0.55      // S21 16:303 Frozen [Evolved]
+   7796        1      0.43      // S21 16:304 Lure
+   7797        1      0.48      // S21 16:305 Lure [Evolved]
+   7798        1      0.27      // S21 16:306 Fur Seal
+   7799        1      0.30      // S21 16:307 Fur Seal [Evolved]
+   7800        1      0.65      // S21 16:308 Lucky Rabbit
+   7801        1      0.65      // S21 16:309 Lucky Rabbit [Evolved]
+   7802        1      0.65      // S21 16:310 Mooncake Rabbit
+   7803        1      0.65      // S21 16:311 Mooncake Rabbit [Evolved]
+   7804        1      0.65      // S21 16:312 Mortar Rabbit
+   7805        1      0.65      // S21 16:313 Mortar Rabbit [Evolved]
+   7806        0      0.83      // S21 16:314 Tarius
+   7807        0      0.83      // S21 16:315 Tarius [Evolved]
+   7808        0      0.60      // S21 16:316 Reyner
+   7809        0      0.65      // S21 16:317 Reyner [Evolved]
+   7810        0      0.42      // S21 16:318 Alcamo
+   7811        0      0.44      // S21 16:319 Alcamo [Evolved]
+   7812        0      0.63      // S21 16:320 Gracchus
+   7813        0      0.78      // S21 16:321 Gracchus [Evolved]
+   7814        0      0.68      // S21 16:322 Kenturion
+   7815        0      0.89      // S21 16:323 Kenturion [Evolved]
+   7816        1      0.50      // S21 16:324 Rocka
+   7817        1      0.65      // S21 16:325 Rocka [Evolved]
+   7818        1      0.38      // S21 16:328 Pon
+   7819        1      0.43      // S21 16:329 Pon [Evolved]
+   7820        1      0.38      // S21 16:330 Griffs
+   7821        1      0.43      // S21 16:331 Griffs [Evolved]
+   7822        1      0.20      // S21 16:338 Orris
+   7823        1      0.25      // S21 16:339 Orris [Evolved]
+   7824        1      0.74      // S21 16:340 Leicester
+   7825        1      0.82      // S21 16:341 Leicester [Evolved]
+   7826        1      0.72      // S21 16:342 Merino
+   7827        1      0.80      // S21 16:343 Merino [Evolved]
+   7828        1      0.47      // S21 16:344 Splinter
+   7829        0      0.52      // S21 16:345 Splinter [Evolved]
+   7830        1      0.47      // S21 16:346 Mutation
+   7831        0      0.52      // S21 16:347 Mutation [Evolved]
+   7832        0      0.38      // S21 16:348 Fighter
+   7833        0      0.43      // S21 16:349 Fighter [Evolved]
+   7834        1      0.77      // S21 16:409 Heywood
+   7835        1      0.95      // S21 16:410 Heywood [Evolved]
+   7836        1      0.47      // S21 16:411 Branch
+   7837        1      0.52      // S21 16:412 Branch [Evolved]
+   7838        1      0.52      // S21 16:413 Hook
+   7839        1      0.56      // S21 16:414 Hook [Evolved]
+   7840        1      0.55      // S21 16:415 Carnifle
+   7841        1      0.65      // S21 16:416 Carnifle [Evolved]
+   7842        1      0.55      // S21 16:417 Mandora
+   7843        1      0.65      // S21 16:418 Mandora [Evolved]
+   7844        1      0.31      // S21 16:419 Treat
+   7845        1      0.35      // S21 16:420 Treat [Evolved]
+   7846        1      0.75      // S21 16:421 Rose Spirit
+   7847        1      0.85      // S21 16:422 Rose Spirit [Evolved]
+   7848        1      0.75      // S21 16:423 Freesia Spirit
+   7849        1      0.85      // S21 16:424 Freesia Spirit [Evolved]
+   7850        1      0.75      // S21 16:425 Cherry Blossom Spirit
+   7851        1      0.85      // S21 16:426 Cherry Blossom Spirit [Evolved]
+   7852        1      0.75      // S21 16:429 Mammoth
+   7853        1      0.85      // S21 16:430 Mammoth [Evolved]
+   7854        1      0.55      // S21 16:431 Walker
+   7855        1      0.60      // S21 16:432 Walker [Evolved]
+   7856        1      0.90      // S21 16:433 Surfing Girl
+   7857        1      0.90      // S21 16:434 Surfing Girl [Evolved]
+   7858        1      0.80      // S21 16:435 Swim Tube Girl
+   7859        1      0.85      // S21 16:436 Swim Tube Girl [Evolved]
+   7860        1      0.75      // S21 16:437 Snorkeling Girl
+   7861        1      0.80      // S21 16:438 Snorkeling Girl [Evolved]
+   7862        1      0.45      // S21 16:439 Commander
+   7863        1      0.52      // S21 16:440 Commander [Evolved]
+   7864        1      0.60      // S21 16:441 Lance Soldier
+   7865        1      0.70      // S21 16:442 Lance Soldier [Evolved]
+   7866        1      0.60      // S21 16:443 Bow Soldier
+   7867        1      0.70      // S21 16:444 Bow Soldier [Evolved]
+   7868        1      0.57      // S21 16:445 Hammer
+   7869        1      0.62      // S21 16:446 Hammer [Evolved]
+   7870        1      0.57      // S21 16:447 Ripieo
+   7871        1      0.62      // S21 16:448 Ripieo [Evolved]
+   7872        1      0.57      // S21 16:449 Axer
+   7873        1      0.64      // S21 16:450 Axer [Evolved]
+   7874        1      0.85      // S21 16:457 Chrysanthemum
+   7875        1      0.90      // S21 16:458 Chrysanthemum [Evolved]
+   7876        1      0.85      // S21 16:459 Maple
+   7877        1      0.90      // S21 16:460 Maple [Evolved]
+   7878        1      0.85      // S21 16:461 Ginkgo
+   7879        1      0.90      // S21 16:462 Ginkgo [Evolved]
+   7880        1      0.97      // S21 16:480 Toy Soldier
+   7881        1      1.10      // S21 16:481 Toy Soldier [Evolved]
+   7882        1      0.65      // S21 16:486 Busker Monkey
+   7883        1      0.68      // S21 16:487 Busker Monkey [Evolved]
+   7884        1      0.76      // S21 16:488 DJ Monkey
+   7885        1      0.82      // S21 16:489 DJ Monkey [Evolved]
+   7886        1      0.60      // S21 16:490 Space Monkey
+   7887        1      0.63      // S21 16:491 Space Monkey [Evolved]
+   7888        1      0.65      // S21 16:492 Little Cupid
+   7889        1      0.71      // S21 16:493 Little Cupid [Evolved]
+   7890        1      0.52      // S21 16:494 Chocolate Cookie
+   7891        1      0.57      // S21 16:495 Chocolate Cookie [Evolved]
+   7892        1      0.76      // S21 16:496 Heart Girl
+   7893        1      0.84      // S21 16:497 Heart Girl [Evolved]
+   7894        1      0.75      // S21 16:498 Candy Girl
+   7895        1      0.83      // S21 16:499 Candy Girl [Evolved]
+   7896        1      0.61      // S21 16:500 Lollipop Mama
+   7897        1      0.66      // S21 16:501 Lollipop Mama [Evolved]
+   7898        1      0.72      // S21 16:502 Sweet Muscle Man
+   7899        1      0.76      // S21 16:503 Sweet Muscle Man [Evolved]
+   7900        1      0.88      // S21 16:504 Lion Mask
+   7901        1      0.92      // S21 16:505 Lion Mask [Evolved]
+   7902        1      0.91      // S21 16:506 Bael
+   7903        1      0.95      // S21 16:507 Bael [Evolved]
+end
+// NOSSO (18/12/2026): Muuns sem linha na referencia apareciam so como luz (transparentes). Corpo 1 = solido + passes.
+   6858        1      1.00   // Dark Wizard
+   6859        1      1.00   // Fairy Elf
+   6931        1      1.00   // Muren Rexmillon
+   6934        1      1.00   // Dotto
+   6936        1      1.00   // Walker (lv2)
+   6937        1      1.00   // Kundun Mephis and Lemuria
+   6939        1      1.00   // Commander (lv2)
+   6941        1      1.00   // Lance Soldier (lv2)
+   6943        1      1.00   // Bow Soldier (lv2)
+   6946        1      1.00   // Purification Elpis
+   6947        1      1.00   // Elemental Elf
+   6952        1      1.00   // NewpetNH03
+   6953        1      1.00   // NewpetNH04
+   6954        1      1.00   // NewpetNH05
+   6955        1      1.00   // NewpetNH06
+   6956        1      1.00   // growmuunNH
+   7904        1      1.00   // Taaf [Evolved]
+   7906        1      1.00   // Mortar Rabbit [Evolved]
+   7907        1      1.00   // Tarius

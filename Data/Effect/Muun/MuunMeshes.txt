@@ -1,0 +1,597 @@
+// ===============================================================================================
+// Module   : MuServer / Tools / ClientPatch / Systems / PetsAndMounts
+// File     : MuunMeshes.txt
+// Path     : MuServer\Tools\ClientPatch\Systems\PetsAndMounts\MuunMeshes.txt
+// Encoding : UTF-8 without BOM, CRLF (space-aligned columns, zero tabs)
+// -----------------------------------------------------------------------------------------------
+// Meshes of a Muun drawn with the original client's MuunMeshInfo.bmd values instead of the
+// default ones. Several lines of one mesh are several passes, drawn in table order (at most 4).
+// Packed by GetMainInfo into the RenderMeshPet section of CustomInfo.bmd.
+//   Texture    : "default" = the mesh's own texture, else a file relative to Data
+//   RenderFlag : RENDER_* flags (2 texture, 4 chrome, 64 bright, ...)
+//   Pulse      : 1 = blend light pulses between LightMin and LightMax at PulseSpeed
+//   BlendSelf  : 1 = the mesh is its own blend mesh (blend light = LightMin, or the pulse)
+//   UseLight   : 1 = body light R G B while the mesh is drawn
+//   UseAlpha   : 1 = the mesh is drawn with Alpha
+// ===============================================================================================
+// ItemIndex   Mesh   Texture                                        RenderFlag   Pulse   BlendSelf   UseLight   UseAlpha   R      G      B      Alpha   PulseSpeed   LightMin   LightMax
+   6857        0      "default"                                      70           0       0           1          1          1      1      1      0.8     -1           -1         -1         // Dragon Knight
+   6861        0      "Items\PetsAndMounts\S21Muun\dragon_pet2_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      2            0          0.4        // Luki (Evolved)
+   6871        0      "Items\PetsAndMounts\S21Muun\benziabatmuunUp_1.jpg" 70           1       0           1          0          1      0.7    0.45   -1      3            -1         -1         // Desmodus (Evolved)
+   6874        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rune Wizard
+   6874        0      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rune Wizard
+   6874        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Rune Wizard
+   6874        2      "default"                                      2            1       1           1          1          0.8    0.8    0.8    0.9     7            0.3        0.8        // Rune Wizard
+   6874        2      "default"                                      70           1       1           1          1          0.3    0.3    1      0.9     7            0.3        0.8        // Rune Wizard
+   6874        3      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rune Wizard
+   6874        4      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rune Wizard
+   6874        5      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rune Wizard
+   6874        5      "default"                                      70           1       1           1          1          1      1      1      0.9     7            0.3        0.8        // Rune Wizard
+   6875        0      "default"                                      2            1       0           0          0          -1     -1     -1     -1      1            -1         -1         // Gaion Kharein
+   6875        1      "default"                                      6            1       1           1          1          0.5    0.9    0.9    0.8     3            0.5        0.8        // Gaion Kharein
+   6875        1      "Items\PetsAndMounts\S21Muun\gaionkharein.jpg" 2            1       1           0          0          -1     -1     -1     -1      3            0.5        0.8        // Gaion Kharein
+   6875        2      "default"                                      2            1       0           0          0          -1     -1     -1     -1      1            -1         -1         // Gaion Kharein
+   6876        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Prince
+   6876        1      "default"                                      70           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Prince
+   6877        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // King Rex Milon
+   6877        1      "Items\PetsAndMounts\S21Muun\princemyoon_gold.jpg" 70           0       0           1          1          0.6    0.45   0.23   0.9     -1           -1         -1         // King Rex Milon
+   6881        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Repen (Evolved)
+   6881        1      "Items\PetsAndMounts\S21Muun\magriffi_Body_01_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Repen (Evolved)
+   6881        2      "Items\PetsAndMounts\S21Muun\magriffi_wing_Alpha_2render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Repen (Evolved)
+   6884        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Balrog
+   6885        0      "default"                                      70           1       1           1          1          1      0.8    0.5    0.8     3            0.1        0.3        // Balrog (Evolved)
+   6885        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.9        // Balrog (Evolved)
+   6886        0      "default"                                      6            1       1           1          1          0.6    0.4    0      0.5     4            0.5        0.8        // Phoenix of Darkness
+   6886        1      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Phoenix of Darkness
+   6887        0      "default"                                      6            0       0           1          0          0.9    0.65   0.15   -1      -1           -1         -1         // Phoenix of Darkness (Evolved)
+   6887        1      "default"                                      2            1       1           0          1          -1     -1     -1     0.5     4            0.1        0.9        // Phoenix of Darkness (Evolved)
+   6887        1      "Items\PetsAndMounts\S21Muun\so_peo01_render.JPG" 2            1       1           0          1          -1     -1     -1     0.5     4            0.1        0.9        // Phoenix of Darkness (Evolved)
+   6888        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Kundun
+   6889        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kundun (Evolved)
+   6889        0      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kundun (Evolved)
+   6889        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kundun (Evolved)
+   6889        1      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kundun (Evolved)
+   6889        2      "default"                                      66           1       1           0          1          -1     -1     -1     0.7     3            0.1        0.9        // Kundun (Evolved)
+   6890        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Nightmare
+   6890        0      "Items\PetsAndMounts\S21Muun\muun_Nightmare01_render.jpg" 66           1       1           0          1          -1     -1     -1     0.5     4            0.1        0.9        // Nightmare
+   6891        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Nightmare (Evolved)
+   6891        0      "Items\PetsAndMounts\S21Muun\muun_Nightmare02_render.JPG" 66           1       1           0          1          -1     -1     -1     0.5     4            0.1        0.9        // Nightmare (Evolved)
+   6892        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // HellMaine
+   6893        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // HellMaine (Evolved)
+   6893        0      "Items\PetsAndMounts\S21Muun\hs_hellmaineB_render.jpg" 66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // HellMaine (Evolved)
+   6893        1      "default"                                      66           1       1           1          1          1      0.8    0.3    0.8     5            0.1        0.8        // HellMaine (Evolved)
+   6893        2      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // HellMaine (Evolved)
+   6894        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Selupan
+   6895        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.9        // Selupan (Evolved)
+   6895        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.9        // Selupan (Evolved)
+   6895        2      "Items\PetsAndMounts\S21Muun\Serupan_evolution_Hair.jpg" 70           1       1           1          1          1      0.8    0.4    0.1     9            0.3        0.5        // Selupan (Evolved)
+   6897        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.4        // Medusa (Evolved)
+   6897        1      "default"                                      70           1       1           1          1          1      0.7    0.35   0.9     3            0.1        0.3        // Medusa (Evolved)
+   6898        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Lord Silvester
+   6899        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Lord Silvester (Evolved)
+   6899        0      "Items\PetsAndMounts\S21Muun\muun_Lordsilvester_02r.jpg" 66           1       1           0          1          -1     -1     -1     0.5     4            0.1        0.9        // Lord Silvester (Evolved)
+   6900        0      "default"                                      2            1       0           0          0          -1     -1     -1     -1      7            -1         -1         // Nix
+   6901        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.2        1          // Nix (Evolved)
+   6901        1      "default"                                      2            0       1           0          0          -1     -1     -1     -1      -1           0.1        0.9        // Nix (Evolved)
+   6904        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.2        // Great Wizard Etramu
+   6904        1      "default"                                      70           1       1           1          1          0.7    0.65   0.8    0.9     3            0.1        0.8        // Great Wizard Etramu
+   6904        2      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.9        // Great Wizard Etramu
+   6906        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      2            0.25       1          // Skull (Evolved)
+   6906        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Skull (Evolved)
+   6906        2      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Skull (Evolved)
+   6908        0      "Items\PetsAndMounts\S21Muun\witch2_bright.JPG" 66           0       1           0          0          -1     -1     -1     -1      -1           0.1        -1         // Witch (Evolved)
+   6910        0      "Items\PetsAndMounts\S21Muun\hs_pumpi02_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      2            0.3        0.7        // Pumpkin (Evolved)
+   6911        0      "Items\PetsAndMounts\S21Muun\pumpkingirls_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      4            0.1        0.9        // Pumpkin Girl
+   6912        1      "Items\PetsAndMounts\S21Muun\pumpkingirls2_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      4            0.1        0.9        // Pumpkin Girl (Evolved)
+   6913        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.5     2            0.2        0.6        // Ghost
+   6913        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Ghost
+   6915        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Mummified Boy
+   6915        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.8        // Mummified Boy
+   6922        0      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Rockinghorse (Evolved)
+   6922        0      "default"                                      68           0       0           1          1          1      0.75   0.5    0.8     -1           -1         -1         // Rockinghorse (Evolved)
+   6923        1      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Gigantes
+   6923        1      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Gigantes
+   6923        1      "default"                                      70           0       0           1          1          1      1      1      0.8     -1           -1         -1         // Gigantes
+   6924        1      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Gigantes (Evolved)
+   6924        1      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Gigantes (Evolved)
+   6924        1      "default"                                      70           0       0           1          1          1      1      1      0.8     -1           -1         -1         // Gigantes (Evolved)
+   6926        0      "Items\PetsAndMounts\S21Muun\sd_treeM02_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      2            0.2        0.8        // Christmas Tree (Evolved)
+   6973        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Pinocchio
+   6974        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     2            0.3        0.5        // Pinocchio [Evolved]
+   6974        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     2            0.2        0.4        // Pinocchio [Evolved]
+   6977        1      "default"                                      2            1       1           0          1          -1     -1     -1     0.8     3            0.5        0.8        // Blue Fairy
+   6978        0      "default"                                      2            1       1           0          1          -1     -1     -1     0.8     3            0.5        0.8        // Blue Fairy [Evolved]
+   6979        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Daddy Bear
+   6980        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.5        // Daddy Bear [Evolved]
+   6985        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Indio
+   6986        0      "Items\PetsAndMounts\S21Muun\hs_indioB01_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.5        // Indio [Evolved]
+   6987        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.5     3            0.2        0.7        // Treasure
+   6988        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.5     3            0.2        0.7        // Treasure [Evolved]
+   6988        2      "default"                                      70           0       0           1          1          1      1      1      0.8     -1           -1         -1         // Treasure [Evolved]
+   6991        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Tree Elf
+   6991        0      "Items\PetsAndMounts\S21Muun\TreeElfB_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Tree Elf
+   6992        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.4        // Tree Elf [Evolved]
+   6993        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.4        0.8        // Grass Fairy
+   6993        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Grass Fairy
+   6994        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Grass Fairy [Evolved]
+   6994        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Grass Fairy [Evolved]
+   6994        2      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.4        0.8        // Grass Fairy [Evolved]
+   6997        1      "Items\PetsAndMounts\S21Muun\sd_sambagirl01B_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      2            0.2        0.5        // Samba Girl
+   6998        1      "Items\PetsAndMounts\S21Muun\sd_sambagirl02B_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.5        // Samba Girl [Evolved]
+   6998        2      "Items\PetsAndMounts\S21Muun\sd_sambagirl02C_render.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.8        // Samba Girl [Evolved]
+   6999        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Rio
+   7003        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.2        // Reporter
+   7003        0      "Items\PetsAndMounts\S21Muun\Presse_render.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.2        0.7        // Reporter
+   7004        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Tiger
+   7005        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     2            0.1        0.3        // Tiger [Evolved]
+   7005        1      "default"                                      68           0       0           1          1          1      0.6    0.2    0.8     -1           -1         -1         // Tiger [Evolved]
+   7006        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Libra
+   7064        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.5        // Libra [Evolved]
+   7064        1      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Libra [Evolved]
+   7065        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Scorpio
+   7066        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.5        // Scorpio [Evolved]
+   7066        0      "Items\PetsAndMounts\S21Muun\SCOLPIO_Evolution_render.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.2        0.8        // Scorpio [Evolved]
+   7067        0      "Items\PetsAndMounts\S21Muun\RabbitMyoonB_render.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.2        0.5        // Astro Rabbit
+   7068        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Astro Rabbit [Evolved]
+   7068        1      "Items\PetsAndMounts\S21Muun\RabbitMyoonB_render.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.2        0.8        // Astro Rabbit [Evolved]
+   7069        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Dotto
+   7069        0      "Items\PetsAndMounts\S21Muun\doto_render.JPG"  66           1       1           0          1          -1     -1     -1     0.8     3            0.3        0.8        // Dotto
+   7069        1      "default"                                      70           0       0           0          1          -1     1      1      0.8     -1           -1         -1         // Dotto
+   7070        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Chef Chicken
+   7071        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Chef Chicken [Evolved]
+   7072        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Chicky
+   7073        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Chicky [Evolved]
+   7073        0      "Items\PetsAndMounts\S21Muun\ChickMyoonB_render.jpg" 66           1       1           0          1          -1     -1     -1     0.9     3            0          0.3        // Chicky [Evolved]
+   7074        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Angry Rooster
+   7075        0      "Items\PetsAndMounts\S21Muun\hs_angrychickenB_render.JPG" 66           1       1           0          1          -1     -1     -1     0.9     3            0.3        0.7        // Angry Rooster [Evolved]
+   7076        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Lion Mask
+   7077        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Lion Mask [Evolved]
+   7078        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Knight Instructor
+   7079        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Knight Instructor [Evolved]
+   7079        0      "Items\PetsAndMounts\S21Muun\KinstructorMyoonB_render.jpg" 66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.7        // Knight Instructor [Evolved]
+   7080        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Black Leopard
+   7081        0      "default"                                      2            1       0           0          1          -1     -1     -1     0.9     3            -1         -1         // Black Leopard [Evolved]
+   7081        0      "default"                                      2            1       1           0          1          -1     -1     -1     0.9     3            0.1        0.5        // Black Leopard [Evolved]
+   7081        1      "default"                                      70           1       1           1          1          0.7    0.8    1      0.9     2            0.3        0.7        // Black Leopard [Evolved]
+   7081        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     2            0.2        0.7        // Black Leopard [Evolved]
+   7082        0      "default"                                      70           0       0           1          1          0.2    0.4    0.05   0.9     -1           -1         -1         // Toy Robot
+   7082        1      "Items\PetsAndMounts\S21Muun\sd_robot02B_render.JPG" 66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.8        // Toy Robot
+   7083        0      "default"                                      70           0       0           1          1          1      0.8    0.3    0.8     -1           -1         -1         // Toy Robot [Evolved]
+   7083        1      "Items\PetsAndMounts\S21Muun\sd_robot01B _render.jpg" 66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.8        // Toy Robot [Evolved]
+   7084        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Adventurous Cat
+   7084        0      "Items\PetsAndMounts\S21Muun\sd_cat02A_render.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.3        0.8        // Adventurous Cat
+   7085        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Adventurous Cat [Evolved]
+   7085        0      "Items\PetsAndMounts\S21Muun\sd_cat02A_render.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.3        0.8        // Adventurous Cat [Evolved]
+   7086        0      "default"                                      70           1       1           1          1          0.1    0.25   0.26   0.9     2            0.3        0.7        // Dike
+   7086        0      "default"                                      2            1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Dike
+   7087        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Dike [Evolved]
+   7087        0      "default"                                      2            1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Dike [Evolved]
+   7087        0      "default"                                      70           1       1           1          1          0.3    0.25   0.1    0.8     3            0.2        0.7        // Dike [Evolved]
+   7087        1      "default"                                      70           1       1           0          1          -1     -1     -1     0.9     2            0.3        0.7        // Dike [Evolved]
+   7087        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     2            0.2        0.7        // Dike [Evolved]
+   7088        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Raincoat Girl
+   7089        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Raincoat Girl [Evolved]
+   7089        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Raincoat Girl [Evolved]
+   7089        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     4            0.3        0.8        // Raincoat Girl [Evolved]
+   7090        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Scarecrow
+   7091        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Scarecrow [Evolved]
+   7091        0      "Items\PetsAndMounts\S21Muun\scarecrowmyoon_render.jpg" 66           1       1           0          1          -1     -1     -1     0.9     3            0          0.8        // Scarecrow [Evolved]
+   7092        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Zombie Knight
+   7093        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Zombie Knight [Evolved]
+   7094        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Mr. Fisherman
+   7095        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Mr. Fisherman [Evolved]
+   7095        1      "Items\PetsAndMounts\S21Muun\marnlerB_fish.jpg" 70           0       0           1          1          0.85   0.9    0.9    0.9     -1           -1         -1         // Mr. Fisherman [Evolved]
+   7096        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Haughty Poodle
+   7097        0      "default"                                      70           1       1           1          1          0.6    0.45   0.23   0.9     3            0.1        0.3        // Haughty Poodle [Evolved]
+   7097        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.8        // Haughty Poodle [Evolved]
+   7099        0      "default"                                      70           1       1           1          1          0.4    0.25   0.1    0.9     3            0.1        0.3        // Excited Beagle [Evolved]
+   7101        0      "default"                                      70           1       1           1          1          0.6    0.45   0.23   0.9     3            0.1        0.3        // Angry Bulldog [Evolved]
+   7101        2      "default"                                      70           1       1           1          1          1      0.75   0.45   0.9     3            0.1        0.3        // Angry Bulldog [Evolved]
+   7102        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Skiing Tiger
+   7103        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Skiing Tiger [Evolved]
+   7103        1      "default"                                      70           1       1           1          1          1      0.75   0.35   0.9     3            0.1        0.3        // Skiing Tiger [Evolved]
+   7103        2      "default"                                      70           0       0           1          1          0.3    0.2    0.1    0.9     -1           -1         -1         // Skiing Tiger [Evolved]
+   7105        0      "Items\PetsAndMounts\S21Muun\sd_pyengchang_render.jpg" 66           1       1           0          1          -1     -1     -1     0.9     3            0.3        0.9        // Figure Skating Queen [Evolved]
+   7105        1      "default"                                      70           0       0           1          1          1      0.85   0.76   0.9     -1           -1         -1         // Figure Skating Queen [Evolved]
+   7107        0      "default"                                      70           0       0           1          1          0.8    0.8    0.8    0.9     -1           -1         -1         // Hockey Bear [Evolved]
+   7107        2      "default"                                      70           0       0           1          1          0.45   0.45   0.8    0.9     -1           -1         -1         // Hockey Bear [Evolved]
+   7109        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Pilot [Evolved]
+   7109        1      "default"                                      70           0       0           1          1          0.7    0.65   0.8    0.9     -1           -1         -1         // Pilot [Evolved]
+   7109        2      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Pilot [Evolved]
+   7110        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Super Panda
+   7111        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Super Panda [Evolved]
+   7111        1      "default"                                      70           0       0           1          1          0.3    1      0.1    0.9     -1           -1         -1         // Super Panda [Evolved]
+   7112        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Belly Dancer
+   7113        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Belly Dancer [Evolved]
+   7113        0      "Items\PetsAndMounts\S21Muun\bellydancerBa_render.jpg" 66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.9        // Belly Dancer [Evolved]
+   7113        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.3     3            0.1        0.7        // Belly Dancer [Evolved]
+   7114        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Captain
+   7114        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Captain
+   7115        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Captain [Evolved]
+   7115        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Captain [Evolved]
+   7120        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Hooded T-Rex
+   7121        0      "Items\PetsAndMounts\S21Muun\sd_hiphopboy02_renders.JPG" 66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.8        // Hooded T-Rex [Evolved]
+   7121        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Hooded T-Rex [Evolved]
+   7121        1      "Items\PetsAndMounts\S21Muun\sd_hiphopboy02_render.JPG" 70           0       0           1          0          0.5    0.4    0.05   -1      -1           -1         -1         // Hooded T-Rex [Evolved]
+   7121        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.3        0.8        // Hooded T-Rex [Evolved]
+   7125        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Seaside Beauty
+   7125        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Seaside Beauty
+   7126        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Seaside Beauty [Evolved]
+   7126        0      "Items\PetsAndMounts\S21Muun\hs_beachGirlB01_render.jpg" 66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Seaside Beauty [Evolved]
+   7126        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Seaside Beauty [Evolved]
+   7126        1      "Items\PetsAndMounts\S21Muun\hs_beachGirlB02_render.JPG" 70           1       1           1          0          0.5    0.5    0.6    -1      3            0.1        0.3        // Seaside Beauty [Evolved]
+   7127        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Marble Magician
+   7127        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.3        0.8        // Marble Magician
+   7127        2      "default"                                      70           1       1           1          1          0.8    0.4    0.1    0.9     3            0.5        0.8        // Marble Magician
+   7128        0      "Items\PetsAndMounts\S21Muun\hs_WizardB012_render.JPG" 66           1       1           1          1          0.6    0.6    0.6    0.9     3            0.1        0.8        // Marble Magician [Evolved]
+   7128        1      "default"                                      70           1       1           1          1          0.9    0.32   0.1    0.9     3            0.6        0.8        // Marble Magician [Evolved]
+   7128        2      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.8        // Marble Magician [Evolved]
+   7128        3      "default"                                      66           1       1           1          1          0.7    0.7    0.7    0.9     3            0.1        0.8        // Marble Magician [Evolved]
+   7129        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // King of Hangeul
+   7130        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.4        // King of Hangeul [Evolved]
+   7130        0      "Items\PetsAndMounts\S21Muun\kingofhangeulB_render.jpg" 66           1       0           0          1          -1     -1     -1     0.9     3            -1         -1         // King of Hangeul [Evolved]
+   7130        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.8        // King of Hangeul [Evolved]
+   7130        2      "default"                                      70           1       1           1          1          1      0.8    0.5    0.9     3            0.1        0.8        // King of Hangeul [Evolved]
+   7130        3      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.8        // King of Hangeul [Evolved]
+   7131        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Apple Magician
+   7132        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Apple Magician [Evolved]
+   7132        1      "default"                                      70           1       1           1          1          1      0.8    0.6    0.9     3            0.1        0.3        // Apple Magician [Evolved]
+   7132        2      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Apple Magician [Evolved]
+   7133        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.1        // Fish-shaped Bun
+   7134        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.9        // Fish-shaped Bun [Evolved]
+   7135        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Great Elf Kara
+   7135        0      "Items\PetsAndMounts\S21Muun\karafairywing_render.jpg" 66           1       1           0          1          -1     -1     -1     0.9     3            0.2        0.9        // Great Elf Kara
+   7135        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Great Elf Kara
+   7135        2      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Great Elf Kara
+   7135        2      "default"                                      70           0       0           1          1          0.7    0.7    0.7    0.5     -1           -1         -1         // Great Elf Kara
+   7136        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Lafa
+   7137        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.2        1          // Lafa [Evolved]
+   7138        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.7     3            0.1        0.3        // Hydra
+   7138        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Hydra
+   7139        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Hydra [Evolved]
+   7139        0      "default"                                      70           0       0           1          0          0.7    0.5    0.1    -1      -1           -1         -1         // Hydra [Evolved]
+   7139        1      "default"                                      66           1       1           0          1          -1     -1     -1     0.7     3            0.1        0.3        // Hydra [Evolved]
+   7140        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kairuku
+   7141        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kairuku [Evolved]
+   7141        1      "default"                                      6            1       1           1          1          1      0.6    0.5    0.5     5            0.1        0.8        // Kairuku [Evolved]
+   7141        1      "Items\PetsAndMounts\S21Muun\kairukuUp_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.3        1          // Kairuku [Evolved]
+   7142        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.3        0.8        // Legendary Dark Wizard
+   7142        1      "default"                                      70           1       1           1          1          1      0.8    0.6    0.8     3            0.1        0.3        // Legendary Dark Wizard
+   7142        2      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.9        // Legendary Dark Wizard
+   7143        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.2     4            0.2        0.35       // Guardian Elf
+   7143        1      "default"                                      70           0       1           0          0          -1     -1     -1     -1      -1           0.2        0.35       // Guardian Elf
+   7143        2      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Guardian Elf
+   7143        3      "default"                                      70           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Guardian Elf
+   7144        0      "default"                                      2            1       0           0          0          -1     -1     -1     -1      1            -1         -1         // Fairy Queen Runedil
+   7144        1      "default"                                      70           0       0           1          0          0.7    0.9    0.2    -1      -1           -1         -1         // Fairy Queen Runedil
+   7145        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Mouse in Boots
+   7146        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Mouse in Boots [Evolved]
+   7146        1      "Items\PetsAndMounts\S21Muun\sd_smouse02B.jpg" 6            1       1           1          1          0.6    0.4    0.25   0.5     7            0.5        0.9        // Mouse in Boots [Evolved]
+   7147        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Flower Leader Leah
+   7148        1      "default"                                      8            0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Flower Leader Leah [Evolved]
+   7148        1      "default"                                      4            0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Flower Leader Leah [Evolved]
+   7148        1      "Items\PetsAndMounts\S21Muun\hs_dolledup_leaB02.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.3        1          // Flower Leader Leah [Evolved]
+   7149        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Shadow Phantom
+   7149        1      "Items\PetsAndMounts\S21Muun\sdSPhantom01B_R.jpg" 2            1       1           0          0          -1     -1     -1     -1      3            0.3        1          // Shadow Phantom
+   7150        1      "default"                                      8            0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Shadow Phantom [Evolved]
+   7150        1      "default"                                      4            0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Shadow Phantom [Evolved]
+   7150        1      "Items\PetsAndMounts\S21Muun\sd_SPhantom02B.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.3        1          // Shadow Phantom [Evolved]
+   7151        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Storage Guardian
+   7152        1      "default"                                      8            0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Storage Guardian [Evolved]
+   7152        1      "default"                                      4            0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Storage Guardian [Evolved]
+   7152        1      "Items\PetsAndMounts\S21Muun\guardianUp.jpg"   66           1       1           0          0          -1     -1     -1     -1      3            0.3        1          // Storage Guardian [Evolved]
+   7153        0      "Items\PetsAndMounts\S21Muun\lala_bluewing.jpg" 2            1       1           0          0          -1     -1     -1     -1      3            0.3        0.5        // Elf Lala
+   7153        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Elf Lala
+   7153        2      "Items\PetsAndMounts\S21Muun\flower3.jpg"      2            1       1           0          1          -1     -1     -1     0.7     2            0.3        0.5        // Elf Lala
+   7154        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Elf Lala [Evolved]
+   7154        1      "Items\PetsAndMounts\S21Muun\lalaUp_wing.jpg"  2            1       1           0          0          -1     -1     -1     -1      3            0.9        1          // Elf Lala [Evolved]
+   7154        2      "Items\PetsAndMounts\S21Muun\flower3.jpg"      2            1       1           0          1          -1     -1     -1     0.99    2            0.9        1          // Elf Lala [Evolved]
+   7154        3      "Items\PetsAndMounts\S21Muun\lala_gold_item.jpg" 68           1       1           0          0          -1     -1     -1     -1      4            0.4        1          // Elf Lala [Evolved]
+   7155        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Purification Elpis
+   7155        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Purification Elpis
+   7155        2      "default"                                      8            0       0           1          1          0.7    0.35   0.1    0.29    -1           -1         -1         // Purification Elpis
+   7155        2      "default"                                      4            0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Purification Elpis
+   7155        2      "Items\PetsAndMounts\S21Muun\sd_Elpis01B.jpg"  66           0       1           0          0          -1     -1     -1     -1      -1           0.3        1          // Purification Elpis
+   7155        3      "Items\PetsAndMounts\S21Muun\sdElpis01D_R.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0          1          // Purification Elpis
+   7156        0      "default"                                      8            0       0           1          0          0.6    0.05   0.9    -1      -1           -1         -1         // Magic Gladiator Muren Rexmilon
+   7156        0      "default"                                      4            0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Magic Gladiator Muren Rexmilon
+   7156        0      "Items\PetsAndMounts\S21Muun\hs_bnightmetal.jpg" 66           0       1           0          0          -1     -1     -1     -1      -1           0.3        1          // Magic Gladiator Muren Rexmilon
+   7156        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Magic Gladiator Muren Rexmilon
+   7156        2      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Magic Gladiator Muren Rexmilon
+   7156        3      "Items\PetsAndMounts\S21Muun\hsbnightlight_R.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.4        // Magic Gladiator Muren Rexmilon
+   7157        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // King Huma
+   7158        1      "default"                                      66           0       1           0          0          -1     -1     -1     -1      -1           0.9        1          // King Huma [Evolved]
+   7158        1      "default"                                      4            0       0           1          1          0.8    0.6    0.2    0.29    -1           -1         -1         // King Huma [Evolved]
+   7159        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Dandelion Fairy
+   7160        0      "default"                                      8            0       0           1          1          0.35   0.6    0.2    0.29    -1           -1         -1         // Dandelion Fairy [Evolved]
+   7160        0      "default"                                      4            0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Dandelion Fairy [Evolved]
+   7160        0      "Items\PetsAndMounts\S21Muun\dandelionUp_2.jpg" 66           1       1           0          0          -1     -1     -1     -1      2            0.5        0.8        // Dandelion Fairy [Evolved]
+   7161        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Sea Lifeguard
+   7162        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Sea Lifeguard [Evolved]
+   7162        1      "Items\PetsAndMounts\S21Muun\LifeguardUp_1.jpg" 2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Sea Lifeguard [Evolved]
+   7163        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Chestnut Fairy
+   7164        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Chestnut Fairy [Evolved]
+   7165        0      "Items\PetsAndMounts\S21Muun\Snowboarder1.jpg" 2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Snowboarder
+   7165        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Snowboarder
+   7167        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Snowboarder [Evolved]
+   7167        1      "Items\PetsAndMounts\S21Muun\Snowboarder2.jpg" 2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Snowboarder [Evolved]
+   7167        2      "Items\PetsAndMounts\S21Muun\Snowboarder2_Goggles.jpg" 2            1       1           0          1          -1     -1     -1     0.99    2            0.9        1          // Snowboarder [Evolved]
+   7730        0      "default"                                      0            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Emphasizer
+   7730        0      "Items\PetsAndMounts\S21Muun\Pet_Emphasizer_di_h1.tga" 2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Emphasizer
+   7731        0      "default"                                      8            0       0           1          0          0.6    0.05   0.9    -1      -1           -1         -1         // Gargoyle
+   7731        0      "Items\PetsAndMounts\S21Muun\Pet_Gargoyle_DA.jpg" 66           0       1           0          0          -1     -1     -1     -1      -1           0.3        1          // Gargoyle
+   7731        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Gargoyle
+   7731        0      "Items\PetsAndMounts\S21Muun\Pet_Gargoyle_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.4        // Gargoyle
+   7732        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Panda Tao
+   7732        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Panda Tao
+   7732        2      "Items\PetsAndMounts\S21Muun\tsingtao_rendercopy_pan.jpg" 2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Panda Tao
+   7732        3      "default"                                      8            0       0           1          1          0.35   0.9    0.2    0.3     -1           -1         -1         // Panda Tao
+   7732        3      "default"                                      4            0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Panda Tao
+   7732        3      "Items\PetsAndMounts\S21Muun\tsingtao_rendercopy.jpg" 66           0       1           0          0          -1     -1     -1     -1      -1           0.3        1          // Panda Tao
+   7733        0      "default"                                      70           1       1           1          0          0.8    0.4    0.1    -1      4            0.1        0.2        // Elemental Elf
+   7733        1      "default"                                      70           1       1           1          0          0.8    0.4    0.1    -1      1            0.5        0.5        // Elemental Elf
+   7733        2      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Elemental Elf
+   7733        3      "default"                                      2            1       1           0          1          -1     -1     -1     0.2     4            0.2        0.35       // Elemental Elf
+   7734        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rage Fighter
+   7734        0      "Items\PetsAndMounts\S21Muun\ragefightermuun_03.jpg" 70           1       1           1          0          0.65   0.55   0.4    -1      1            0.5        0.5        // Rage Fighter
+   7734        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rage Fighter
+   7734        2      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rage Fighter
+   7734        2      "Items\PetsAndMounts\S21Muun\ragefightermuun_01.jpg" 70           1       1           1          0          0.65   0.55   0.4    -1      1            0.5        0.5        // Rage Fighter
+   7734        3      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rage Fighter
+   7734        3      "Items\PetsAndMounts\S21Muun\ragefightermuun_02.jpg" 70           1       1           1          0          0.65   0.55   0.4    -1      1            0.5        0.5        // Rage Fighter
+   7734        4      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Rage Fighter
+   7734        5      "Items\PetsAndMounts\S21Muun\fire_sq.jpg"      2            0       0           1          0          0.7    0.7    0.5    -1      -1           -1         -1         // Rage Fighter
+   7734        6      "Items\PetsAndMounts\S21Muun\fire_15fmono.JPG" 2            0       0           1          0          0.7    0.7    0.5    -1      -1           -1         -1         // Rage Fighter
+   7735        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.1     2            0.1        0.2        // Dark Lord
+   7735        1      "default"                                      2            0       0           0          1          -1     -1     -1     0.3     -1           -1         -1         // Dark Lord
+   7735        2      "default"                                      68           0       1           1          1          0.5    0.6    0.75   0.5     -1           0.4        0.5        // Dark Lord
+   7735        3      "default"                                      68           0       1           1          1          0.4    0.45   0.65   0.3     -1           0.4        0.5        // Dark Lord
+   7735        4      "default"                                      580          0       1           1          1          0.4    0.45   0.65   0.5     -1           0.4        0.5        // Dark Lord
+   7737        0      "Items\PetsAndMounts\S21Muun\dooll_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      6            0          0.6        // Tony [Evolved]
+   7739        0      "Items\PetsAndMounts\S21Muun\merbody2_effect.JPG" 66           1       1           0          0          -1     -1     -1     -1      4            0.05       0.4        // Nymph [Evolved]
+   7739        2      "Items\PetsAndMounts\S21Muun\merhair2_effect.JPG" 66           1       1           0          0          -1     -1     -1     -1      4            0.05       0.4        // Nymph [Evolved]
+   7741        0      "Items\PetsAndMounts\S21Muun\dragon_satan2_effec.JPG" 66           1       1           0          0          -1     -1     -1     -1      4            0.4        1.1        // Safi [Evolved]
+   7743        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Paul [Evolved]
+   7743        0      "Items\PetsAndMounts\S21Muun\pol_render.JPG"   66           1       1           0          0          -1     -1     -1     -1      4            0          0.5        // Paul [Evolved]
+   7743        1      "default"                                      64           0       0           1          0          1      0.98   0.25   -1      -1           -1         -1         // Paul [Evolved]
+   7745        1      "Items\PetsAndMounts\S21Muun\SavateB_effcts.JPG" 66           1       1           0          0          -1     -1     -1     -1      2            0.25       0.45       // Savath [Evolved]
+   7753        0      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Behemoth [Evolved]
+   7753        0      "default"                                      68           0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Behemoth [Evolved]
+   7761        0      "Items\PetsAndMounts\S21Muun\bogeonB_r.JPG"    66           1       1           0          0          -1     -1     -1     -1      2            0          1          // Vogan [Evolved]
+   7761        1      "Items\PetsAndMounts\S21Muun\bogeonBb_r.JPG"   66           1       1           0          0          -1     -1     -1     -1      2            0          1          // Vogan [Evolved]
+   7765        0      "Items\PetsAndMounts\S21Muun\BonpeuBa.JPG"     66           1       1           0          0          -1     -1     -1     -1      2            0.3        1          // Bonf [Evolved]
+   7765        0      "Items\PetsAndMounts\S21Muun\BonpeuBa_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      2            0.3        1          // Bonf [Evolved]
+   7769        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Muty [Evolved]
+   7769        1      "Items\PetsAndMounts\S21Muun\MT02_R.JPG"       66           1       1           0          0          -1     -1     -1     -1      2            0          1          // Muty [Evolved]
+   7783        0      "Items\PetsAndMounts\S21Muun\CosGirl_2r.jpg"   66           1       1           0          0          -1     -1     -1     -1      8            0          0.7        // Cos Girl [Evolved]
+   7785        0      "Items\PetsAndMounts\S21Muun\TaegeukGirl_2r.jpg" 66           1       1           0          0          -1     -1     -1     -1      8            0.3        1          // Cheer Girl [Evolved]
+   7787        0      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Sporty Girl [Evolved]
+   7787        2      "Items\PetsAndMounts\S21Muun\SportyGirlWingr.jpg" 66           1       1           0          0          -1     -1     -1     -1      8            0          0.7        // Sporty Girl [Evolved]
+   7789        2      "Items\PetsAndMounts\S21Muun\bael2weapon2r.jpg" 66           1       1           0          0          -1     -1     -1     -1      4            0          0.8        // Bael [Evolved]
+   7790        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Gapp
+   7790        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Gapp
+   7790        2      "default"                                      66           1       1           0          0          -1     -1     -1     -1      4            0.2        1          // Gapp
+   7791        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Gapp [Evolved]
+   7791        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Gapp [Evolved]
+   7791        2      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Gapp [Evolved]
+   7791        3      "default"                                      66           1       1           0          0          -1     -1     -1     -1      4            0.2        1          // Gapp [Evolved]
+   7792        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Taaf
+   7792        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Taaf
+   7792        2      "default"                                      66           1       1           0          0          -1     -1     -1     -1      4            0.2        1          // Taaf
+   7793        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Taaf [Evolved]
+   7793        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Taaf [Evolved]
+   7793        2      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Taaf [Evolved]
+   7793        3      "default"                                      66           1       1           0          0          -1     -1     -1     -1      4            0.2        1          // Taaf [Evolved]
+   7794        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      4            0.2        1          // Frozen
+   7794        1      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Frozen
+   7794        1      "default"                                      70           0       0           1          1          0.7    0.7    0.7    0.5     -1           -1         -1         // Frozen
+   7795        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      4            0.2        1          // Frozen [Evolved]
+   7795        1      "default"                                      66           0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Frozen [Evolved]
+   7795        1      "default"                                      70           0       0           1          1          0.7    0.7    0.7    0.5     -1           -1         -1         // Frozen [Evolved]
+   7797        0      "Items\PetsAndMounts\S21Muun\lure_effect.jpg"  66           1       1           0          0          -1     -1     -1     -1      4            0.2        1          // Lure [Evolved]
+   7797        1      "default"                                      66           1       1           1          0          1      0      0      -1      4            0.2        1          // Lure [Evolved]
+   7801        0      "Items\PetsAndMounts\S21Muun\chorabbit2_r.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.5        // Lucky Rabbit [Evolved]
+   7803        1      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Mooncake Rabbit [Evolved]
+   7803        1      "default"                                      68           0       0           0          1          -1     -1     -1     0.8     -1           -1         -1         // Mooncake Rabbit [Evolved]
+   7805        0      "Items\PetsAndMounts\S21Muun\StoneMortarRabbitB_r.jpg" 66           1       1           0          0          -1     -1     -1     -1      5            0.1        0.3        // Mortar Rabbit [Evolved]
+   7806        0      "default"                                      66           1       1           1          0          0.8    0.8    0.8    -1      2            0.2        0.6        // Tarius
+   7806        0      "default"                                      70           0       0           1          1          1      0.3    0.3    0.5     -1           -1         -1         // Tarius
+   7806        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Tarius
+   7807        0      "default"                                      66           1       1           1          0          0.8    0.8    0.8    -1      2            0.2        0.6        // Tarius [Evolved]
+   7807        0      "default"                                      70           0       0           1          1          1      0.3    0.3    0.5     -1           -1         -1         // Tarius [Evolved]
+   7807        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Tarius [Evolved]
+   7808        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Reyner
+   7808        1      "default"                                      66           1       1           0          0          0.8    0.8    -1     -1      2            0.2        0.6        // Reyner
+   7808        1      "default"                                      70           0       0           1          1          0.6    0.2    1      0.5     -1           -1         -1         // Reyner
+   7809        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Reyner [Evolved]
+   7809        1      "default"                                      66           1       1           0          0          0.8    0.8    -1     -1      2            0.2        0.6        // Reyner [Evolved]
+   7809        1      "default"                                      70           0       0           1          1          0.6    0.2    1      0.5     -1           -1         -1         // Reyner [Evolved]
+   7810        0      "default"                                      66           1       1           1          0          0.9    0.9    1      -1      2            0.2        0.5        // Alcamo
+   7810        0      "default"                                      70           0       0           1          1          0.4    0.6    1      0.5     -1           -1         -1         // Alcamo
+   7810        1      "Items\PetsAndMounts\S21Muun\AlcamoEboneA.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.2        // Alcamo
+   7811        0      "default"                                      66           1       1           1          0          0.9    0.9    1      -1      2            0.2        0.5        // Alcamo [Evolved]
+   7811        0      "default"                                      70           0       0           1          1          0.4    0.6    1      0.5     -1           -1         -1         // Alcamo [Evolved]
+   7811        1      "Items\PetsAndMounts\S21Muun\AlcamoEboneB.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.2        // Alcamo [Evolved]
+   7812        0      "default"                                      64           1       1           0          0          -1     -1     -1     -1      3            0.2        0.6        // Gracchus
+   7812        1      "default"                                      64           1       1           0          0          -1     -1     -1     -1      3            0.2        0.6        // Gracchus
+   7813        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.6        // Gracchus [Evolved]
+   7813        1      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.6        // Gracchus [Evolved]
+   7814        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kenturion
+   7814        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kenturion
+   7814        2      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.6        // Kenturion
+   7814        3      "default"                                      2            1       1           1          0          0.5    0.5    1      -1      3            0.2        0.6        // Kenturion
+   7814        4      "default"                                      64           1       1           0          0          -1     -1     -1     -1      7            0.2        0.4        // Kenturion
+   7815        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kenturion [Evolved]
+   7815        1      "default"                                      66           1       1           1          0          1      1      1      -1      3            0.2        0.6        // Kenturion [Evolved]
+   7815        2      "default"                                      64           1       1           0          0          -1     -1     -1     -1      7            0.2        0.4        // Kenturion [Evolved]
+   7815        3      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Kenturion [Evolved]
+   7815        4      "default"                                      64           1       1           0          0          -1     -1     -1     -1      3            0.2        0.6        // Kenturion [Evolved]
+   7819        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Pon [Evolved]
+   7819        1      "Items\PetsAndMounts\S21Muun\magriffi_Body_Yellow_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Pon [Evolved]
+   7819        2      "Items\PetsAndMounts\S21Muun\magriffi_wing_Yellowrender.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Pon [Evolved]
+   7821        0      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Griffs [Evolved]
+   7821        1      "Items\PetsAndMounts\S21Muun\magriffi_Body_Green_02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Griffs [Evolved]
+   7821        2      "Items\PetsAndMounts\S21Muun\magriffi_wing_greenrender.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Griffs [Evolved]
+   7823        0      "Items\PetsAndMounts\S21Muun\hs_arris04_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      4            0.05       0.6        // Orris [Evolved]
+   7823        0      "default"                                      66           1       1           1          0          0.9    0.9    1      -1      2            0.1        0.6        // Orris [Evolved]
+   7823        0      "default"                                      70           0       0           1          1          1      0.75   0.5    0.5     -1           -1         -1         // Orris [Evolved]
+   7825        1      "Items\PetsAndMounts\S21Muun\MerinoBHorn_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      4            0.05       0.6        // Leicester [Evolved]
+   7825        1      "default"                                      66           1       1           1          0          0.9    0.9    1      -1      2            0.2        0.6        // Leicester [Evolved]
+   7825        1      "default"                                      70           0       0           1          1          1      0.75   0.5    0.5     -1           -1         -1         // Leicester [Evolved]
+   7827        1      "Items\PetsAndMounts\S21Muun\MerinoBHorn_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      4            0.05       0.6        // Merino [Evolved]
+   7827        1      "default"                                      66           1       1           1          0          0.9    0.9    1      -1      2            0.1        0.6        // Merino [Evolved]
+   7827        1      "default"                                      70           0       0           1          1          1      0.75   0.5    0.5     -1           -1         -1         // Merino [Evolved]
+   7829        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Splinter [Evolved]
+   7829        1      "Items\PetsAndMounts\S21Muun\splinter_render.jpg" 64           1       1           0          1          -1     -1     -1     0.5     4            0.1        0.7        // Splinter [Evolved]
+   7831        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Mutation [Evolved]
+   7831        0      "default"                                      66           1       1           1          0          1      0.7    0.5    -1      2            0.1        0.6        // Mutation [Evolved]
+   7831        0      "default"                                      70           0       0           1          1          1      0.75   0.5    0.5     -1           -1         -1         // Mutation [Evolved]
+   7831        1      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Mutation [Evolved]
+   7831        2      "Items\PetsAndMounts\S21Muun\MT02_R.jpg"       64           1       1           0          1          -1     -1     -1     0.5     4            0.1        0.7        // Mutation [Evolved]
+   7832        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Fighter
+   7832        1      "Items\PetsAndMounts\S21Muun\flareBlue.jpg"    64           1       1           1          1          1      1      1      0.5     4            0.1        0.7        // Fighter
+   7833        0      "default"                                      2            0       0           0          0          -1     -1     -1     -1      -1           -1         -1         // Fighter [Evolved]
+   7833        1      "Items\PetsAndMounts\S21Muun\flareBlue.jpg"    64           1       1           1          1          1      1      1      0.5     4            0.1        0.7        // Fighter [Evolved]
+   7835        0      "Items\PetsAndMounts\S21Muun\heaywood_balck_r.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Heywood [Evolved]
+   7837        0      "Items\PetsAndMounts\S21Muun\sd_branch02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Branch [Evolved]
+   7838        0      "Items\PetsAndMounts\S21Muun\HookA_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Hook
+   7839        0      "Items\PetsAndMounts\S21Muun\HookBb.jpg"       72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Hook [Evolved]
+   7839        0      "Items\PetsAndMounts\S21Muun\HookBb.jpg"       70           0       0           1          1          0.6    0.7    1      0.8     -1           -1         -1         // Hook [Evolved]
+   7839        1      "Items\PetsAndMounts\S21Muun\HookBa_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Hook [Evolved]
+   7841        0      "Items\PetsAndMounts\S21Muun\sd_caniB01_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Carnifle [Evolved]
+   7841        1      "Items\PetsAndMounts\S21Muun\sdcaniB03_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Carnifle [Evolved]
+   7841        2      "Items\PetsAndMounts\S21Muun\sd_caniB02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Carnifle [Evolved]
+   7841        2      "Items\PetsAndMounts\S21Muun\sd_caniB02_render.jpg" 72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Carnifle [Evolved]
+   7841        2      "Items\PetsAndMounts\S21Muun\sd_caniB02_render.jpg" 70           0       0           1          1          1      0.8    0.5    0.8     -1           -1         -1         // Carnifle [Evolved]
+   7843        0      "Items\PetsAndMounts\S21Muun\hs_mandoraB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Mandora [Evolved]
+   7845        0      "Items\PetsAndMounts\S21Muun\TreatBa_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.6        // Treat [Evolved]
+   7847        0      "Items\PetsAndMounts\S21Muun\SpiritRose02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Rose Spirit [Evolved]
+   7847        1      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Rose Spirit [Evolved]
+   7847        1      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Rose Spirit [Evolved]
+   7847        1      "default"                                      70           0       0           1          1          1      0.7    0.4    0.8     -1           -1         -1         // Rose Spirit [Evolved]
+   7847        2      "default"                                      66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Rose Spirit [Evolved]
+   7849        0      "Items\PetsAndMounts\S21Muun\RapeSpiritBb_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Freesia Spirit [Evolved]
+   7849        1      "Items\PetsAndMounts\S21Muun\RapeSpiritBalpha_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Freesia Spirit [Evolved]
+   7851        0      "Items\PetsAndMounts\S21Muun\hs_CherryBlossomB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.8        // Cherry Blossom Spirit [Evolved]
+   7851        1      "Items\PetsAndMounts\S21Muun\hs_CherryBlossomB02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.8        // Cherry Blossom Spirit [Evolved]
+   7852        0      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Mammoth
+   7852        0      "default"                                      70           0       0           1          1          1      1      1      0.8     -1           -1         -1         // Mammoth
+   7853        0      "default"                                      72           0       0           0          1          -1     -1     -1     0.29    -1           -1         -1         // Mammoth [Evolved]
+   7853        0      "default"                                      70           0       0           1          1          1      1      1      0.8     -1           -1         -1         // Mammoth [Evolved]
+   7855        0      "Items\PetsAndMounts\S21Muun\mwalker_02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0          0.8        // Walker [Evolved]
+   7863        1      "default"                                      72           0       0           1          1          0.8    0.5    0.7    0.29    -1           -1         -1         // Commander [Evolved]
+   7863        1      "default"                                      68           0       0           1          1          0.8    0.5    0.7    0.8     -1           -1         -1         // Commander [Evolved]
+   7863        1      "Items\PetsAndMounts\S21Muun\CommanderB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Commander [Evolved]
+   7865        0      "Items\PetsAndMounts\S21Muun\LanceSoldierB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Lance Soldier [Evolved]
+   7867        0      "Items\PetsAndMounts\S21Muun\BowSoldierB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Bow Soldier [Evolved]
+   7869        0      "Items\PetsAndMounts\S21Muun\HammerBAlphaB_render.jpg" 66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.7        // Hammer [Evolved]
+   7871        1      "Items\PetsAndMounts\S21Muun\RipieoBAlpha_render.jpg" 66           1       1           0          1          -1     -1     -1     0.5     3            0.1        0.8        // Ripieo [Evolved]
+   7873        0      "Items\PetsAndMounts\S21Muun\XerB_render.jpg"  66           1       1           0          0          -1     -1     -1     -1      3            0.3        0.6        // Axer [Evolved]
+   7875        0      "Items\PetsAndMounts\S21Muun\hs_chrysanthemumB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      2            0          0.2        // Chrysanthemum [Evolved]
+   7877        0      "Items\PetsAndMounts\S21Muun\sd_maple01_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      2            0.1        0.5        // Maple [Evolved]
+   7877        1      "Items\PetsAndMounts\S21Muun\sd_maple02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      2            0.1        0.5        // Maple [Evolved]
+   7879        0      "Items\PetsAndMounts\S21Muun\GinkgoB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      2            0          0.2        // Ginkgo [Evolved]
+   7883        1      "Items\PetsAndMounts\S21Muun\MusicianMonkeyBb_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.9        // Busker Monkey [Evolved]
+   7887        0      "Items\PetsAndMounts\S21Muun\sd_monkey02_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.9        // Space Monkey [Evolved]
+   7888        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.7     2            0.1        0.3        // Little Cupid
+   7889        0      "Items\PetsAndMounts\S21Muun\hs_littlecupidB01_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.9        // Little Cupid [Evolved]
+   7889        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.7     2            0.1        0.3        // Little Cupid [Evolved]
+   7891        0      "Items\PetsAndMounts\S21Muun\so_cookie03_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.9        // Chocolate Cookie [Evolved]
+   7893        0      "Items\PetsAndMounts\S21Muun\HeartGirlB_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.9        // Heart Girl [Evolved]
+   7894        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.8     3            0.1        0.3        // Candy Girl
+   7895        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     2            0.1        0.3        // Candy Girl [Evolved]
+   7895        0      "Items\PetsAndMounts\S21Muun\CandyGirlB_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.1        0.7        // Candy Girl [Evolved]
+   7897        0      "Items\PetsAndMounts\S21Muun\rolle_popsevo_render.JPG" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.8        // Lollipop Mama [Evolved]
+   7899        0      "Items\PetsAndMounts\S21Muun\SweetMuscleManB_render.jpg" 66           1       1           0          0          -1     -1     -1     -1      3            0.2        0.7        // Sweet Muscle Man [Evolved]
+   7900        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Lion Mask
+   7901        0      "default"                                      66           1       1           0          1          -1     -1     -1     0.9     3            0.1        0.3        // Lion Mask [Evolved]
+   7903        2      "Items\PetsAndMounts\S21Muun\bael2weapon2r.jpg" 66           1       1           0          0          -1     -1     -1     -1      4            0          0.8        // Bael [Evolved]
+// Original MuunMeshInfo passes of models reused by CustomPets.
+   6858   0   "default"   66   1   1   0   1   -1   -1   -1   0.800000012   3   0.300000012   0.800000012   // Dark Wizard
+   6858   1   "default"   70   1   1   1   1   1   0.800000012   0.600000024   0.800000012   3   0.100000001   0.300000012   // Dark Wizard
+   6858   2   "default"   66   1   1   0   1   -1   -1   -1   0.800000012   3   0.100000001   0.899999976   // Dark Wizard
+   6859   0   "default"   66   1   1   0   1   -1   -1   -1   0.200000003   4   0.200000003   0.349999994   // Fairy Elf
+   6859   1   "default"   70   0   1   0   0   -1   -1   -1   -1   -1   0.200000003   0.349999994   // Fairy Elf
+   6859   2   "default"   66   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Fairy Elf
+   6859   3   "default"   70   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Fairy Elf
+   6931   0   "default"   8   0   0   1   0   0.600000024   0.0500000007   0.899999976   -1   -1   -1   -1   // Muren Rexmillon
+   6931   0   "default"   4   0   0   0   1   -1   -1   -1   0.800000012   -1   -1   -1   // Muren Rexmillon
+   6931   0   "Items\PetsAndMounts\S21Muun\hs_bnightmetal.jpg"   66   0   1   0   0   -1   -1   -1   -1   -1   0.300000012   1   // Muren Rexmillon
+   6931   1   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Muren Rexmillon
+   6931   2   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Muren Rexmillon
+   6931   3   "Items\PetsAndMounts\S21Muun\hsbnightlight_R.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0.200000003   0.400000006   // Muren Rexmillon
+   6934   0   "default"   66   1   1   0   1   -1   -1   -1   0.800000012   3   0.100000001   0.300000012   // Dotto
+   6934   0   "Items\PetsAndMounts\S21Muun\doto_render.JPG"   66   1   1   0   1   -1   -1   -1   0.800000012   3   0.300000012   0.800000012   // Dotto
+   6934   1   "default"   70   0   0   0   1   -1   1   1   0.800000012   -1   -1   -1   // Dotto
+   6936   0   "Items\PetsAndMounts\S21Muun\mwalker_02_render.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0   0.800000012   // Walker (lv2)
+   6937   0   "default"   0   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   0   "Items\PetsAndMounts\S21Muun\kun_wing.jpg"   64   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   1   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   1   "Items\PetsAndMounts\S21Muun\kun.jpg"   0   1   1   0   0   -1   -1   -1   -1   4   0.100000001   0.200000003   // Kundun Mephis and Lemuria
+   6937   2   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   2   "Items\PetsAndMounts\S21Muun\kun_cape.tga"   2   0   1   0   0   -1   -1   -1   -1   -1   0.200000003   0.800000012   // Kundun Mephis and Lemuria
+   6937   3   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   3   "Items\PetsAndMounts\S21Muun\kun_body.jpg"   70   1   1   1   0   0.699999988   0.649999976   0.400000006   -1   3   0.600000024   0.800000012   // Kundun Mephis and Lemuria
+   6937   4   "default"   4   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   4   "Items\PetsAndMounts\S21Muun\kun_book1.jpg"   64   1   1   0   1   -1   -1   -1   0.800000012   3   0.200000003   0.400000006   // Kundun Mephis and Lemuria
+   6937   6   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   6   "Items\PetsAndMounts\S21Muun\remu_weapon.jpg"   70   1   1   1   0   0.699999988   0.649999976   0.100000001   -1   3   0.200000003   0.400000006   // Kundun Mephis and Lemuria
+   6937   7   "Items\PetsAndMounts\S21Muun\remuwing_R.jpg"   64   1   1   0   0   -1   -1   -1   -1   3   0.400000006   1   // Kundun Mephis and Lemuria
+   6937   8   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   8   "Items\PetsAndMounts\S21Muun\remu.jpg"   70   1   1   1   0   0.600000024   0.649999976   0.800000012   -1   4   0.100000001   0.200000003   // Kundun Mephis and Lemuria
+   6937   9   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   9   "Items\PetsAndMounts\S21Muun\remu_body.jpg"   2   1   1   0   0   -1   -1   -1   -1   4   0.0500000007   0.100000001   // Kundun Mephis and Lemuria
+   6937   10   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   10   "Items\PetsAndMounts\S21Muun\remu_wing1.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0.200000003   0.400000006   // Kundun Mephis and Lemuria
+   6937   11   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Kundun Mephis and Lemuria
+   6937   11   "Items\PetsAndMounts\S21Muun\remu_marble.jpg"   70   1   1   1   0   0.400000006   0.5   0.699999988   -1   3   0.200000003   0.400000006   // Kundun Mephis and Lemuria
+   6939   1   "default"   72   0   0   1   1   0.800000012   0.5   0.699999988   0.289999992   -1   -1   -1   // Commander (lv2)
+   6939   1   "default"   68   0   0   1   1   0.800000012   0.5   0.699999988   0.800000012   -1   -1   -1   // Commander (lv2)
+   6939   1   "Items\PetsAndMounts\S21Muun\CommanderB_render.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0.200000003   0.800000012   // Commander (lv2)
+   6941   0   "Items\PetsAndMounts\S21Muun\LanceSoldierB_render.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0.200000003   0.800000012   // Lance Soldier (lv2)
+   6943   0   "Items\PetsAndMounts\S21Muun\BowSoldierB_render.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0.200000003   0.800000012   // Bow Soldier (lv2)
+   6946   0   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Purification Elpis
+   6946   1   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Purification Elpis
+   6946   2   "default"   8   0   0   1   1   0.699999988   0.349999994   0.100000001   0.289999992   -1   -1   -1   // Purification Elpis
+   6946   2   "default"   4   0   0   0   1   -1   -1   -1   0.800000012   -1   -1   -1   // Purification Elpis
+   6946   2   "Items\PetsAndMounts\S21Muun\sd_Elpis01B.jpg"   66   0   1   0   0   -1   -1   -1   -1   -1   0.300000012   1   // Purification Elpis
+   6946   3   "Items\PetsAndMounts\S21Muun\sdElpis01D_R.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0   1   // Purification Elpis
+   6947   0   "default"   70   1   1   1   0   0.800000012   0.400000006   0.100000001   -1   4   0.100000001   0.200000003   // Elemental Elf
+   6947   1   "default"   70   1   1   1   0   0.800000012   0.400000006   0.100000001   -1   1   0.5   0.5   // Elemental Elf
+   6947   2   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Elemental Elf
+   6947   3   "default"   2   1   1   0   1   -1   -1   -1   0.200000003   4   0.200000003   0.349999994   // Elemental Elf
+   6952   0   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH03
+   6953   1   "default"   8   0   0   0   1   -1   -1   -1   0.289999992   -1   -1   -1   // NewpetNH04
+   6953   1   "default"   4   0   0   0   1   -1   -1   -1   0.800000012   -1   -1   -1   // NewpetNH04
+   6953   1   "Items\PetsAndMounts\S21Muun\guardianUp.jpg"   66   1   1   0   0   -1   -1   -1   -1   3   0.300000012   1   // NewpetNH04
+   6954   0   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH05
+   6954   0   "default"   72   0   0   0   1   -1   -1   -1   0.289999992   -1   -1   -1   // NewpetNH05
+   6954   0   "Items\PetsAndMounts\S21Muun\illusionmuun_weapon.jpg"   70   1   1   1   0   0.850000024   0.75   0.449999988   -1   3   0.200000003   0.400000006   // NewpetNH05
+   6954   1   "Items\PetsAndMounts\S21Muun\fire_sq.jpg"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH05
+   6954   2   "Items\PetsAndMounts\S21Muun\illusionmuun_nude.jpg"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH05
+   6954   3   "Items\PetsAndMounts\S21Muun\illusionmuun_cape.jpg"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH05
+   6954   4   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH05
+   6954   4   "Items\PetsAndMounts\S21Muun\illusionmuun_armor.jpg"   70   1   1   1   0   0.649999976   0.550000012   0.400000006   -1   1   0.5   0.5   // NewpetNH05
+   6955   0   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH06
+   6955   0   "Items\PetsAndMounts\S21Muun\ragefightermuun_03.jpg"   70   1   1   1   0   0.649999976   0.550000012   0.400000006   -1   1   0.5   0.5   // NewpetNH06
+   6955   1   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH06
+   6955   2   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH06
+   6955   2   "Items\PetsAndMounts\S21Muun\ragefightermuun_01.jpg"   70   1   1   1   0   0.649999976   0.550000012   0.400000006   -1   1   0.5   0.5   // NewpetNH06
+   6955   3   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH06
+   6955   3   "Items\PetsAndMounts\S21Muun\ragefightermuun_02.jpg"   70   1   1   1   0   0.649999976   0.550000012   0.400000006   -1   1   0.5   0.5   // NewpetNH06
+   6955   4   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // NewpetNH06
+   6955   5   "Items\PetsAndMounts\S21Muun\fire_sq.jpg"   2   0   0   1   0   0.699999988   0.699999988   0.5   -1   -1   -1   -1   // NewpetNH06
+   6955   6   "Items\PetsAndMounts\S21Muun\fire_15fmono.JPG"   2   0   0   1   0   0.699999988   0.699999988   0.5   -1   -1   -1   -1   // NewpetNH06
+   6956   0   "default"   72   0   0   0   1   -1   -1   -1   0.300000012   -1   -1   -1   // growmuunNH
+   6956   0   "default"   68   0   0   1   1   0.899999976   0.75   0.25   0.600000024   -1   -1   -1   // growmuunNH
+   6956   1   "default"   68   1   0   1   1   0.25   0.25   1   0.600000024   4   -1   -1   // growmuunNH
+   6956   1   "Items\PetsAndMounts\S21Muun\grow_muun_01_render.jpg"   66   1   1   0   0   -1   -1   -1   -1   4   0.200000003   0.600000024   // growmuunNH
+   7904   0   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Taaf [Evolved]
+   7904   1   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Taaf [Evolved]
+   7904   2   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Taaf [Evolved]
+   7904   3   "default"   66   1   1   0   0   -1   -1   -1   -1   4   0.200000003   1   // Taaf [Evolved]
+   7906   0   "Items\PetsAndMounts\S21Muun\StoneMortarRabbitB_r.jpg"   66   1   1   0   0   -1   -1   -1   -1   5   0.100000001   0.300000012   // Mortar Rabbit [Evolved]
+   7907   1   "default"   2   0   0   0   0   -1   -1   -1   -1   -1   -1   -1   // Tarius
+   7907   0   "default"   66   1   1   1   0   0.800000012   0.800000012   0.800000012   -1   2   0.200000003   0.600000024   // Tarius
+   7907   0   "default"   70   0   0   1   1   1   0.300000012   0.300000012   0.5   -1   -1   -1   // Tarius
+end

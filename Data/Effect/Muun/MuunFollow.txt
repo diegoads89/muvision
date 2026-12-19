@@ -1,0 +1,386 @@
+// ===============================================================================================
+// Module   : MuServer / Tools / ClientPatch / Systems / PetsAndMounts
+// File     : MuunFollow.txt
+// Path     : MuServer\Tools\ClientPatch\Systems\PetsAndMounts\MuunFollow.txt
+// Encoding : UTF-8 without BOM, CRLF (space-aligned columns, zero tabs)
+// -----------------------------------------------------------------------------------------------
+// Follow offset of a Muun (petOffset of its muunrenderinfo.bmd record). The Muun starts following
+// its owner once it is farther away than the horizontal length of the offset. Packed by
+// GetMainInfo into the RenderMeshPet section of CustomInfo.bmd. A pet without a line keeps 150.
+// ===============================================================================================
+// ItemIndex   OffsetX   OffsetY   OffsetZ
+   6857        130       85        65        // Dragon Knight
+   6860        85        85        80        // Luki
+   6861        85        85        80        // Luki (Evolved)
+   6862        85        85        80        // William
+   6863        85        85        80        // William (Evolved)
+   6864        120       85        0         // Tibetton
+   6865        120       85        0         // Tibetton (Evolved)
+   6866        85        85        70        // Wooparoo
+   6867        85        85        70        // Wooparoo (Evolved)
+   6868        85        85        10        // Chiron
+   6869        85        85        10        // Chiron (Evolved)
+   6870        150       85        120       // Desmodus
+   6871        150       85        120       // Desmodus (Evolved)
+   6874        150       85        5         // Rune Wizard
+   6875        85        85        10        // Gaion Kharein
+   6876        130       85        45        // Prince
+   6877        130       85        35        // King Rex Milon
+   6878        85        85        0         // Loggle
+   6879        85        85        0         // Loggle (Evolved)
+   6880        85        85        70        // Repen
+   6881        85        85        70        // Repen (Evolved)
+   6884        150       85        5         // Balrog
+   6885        150       85        5         // Balrog (Evolved)
+   6886        150       85        15        // Phoenix of Darkness
+   6887        150       85        15        // Phoenix of Darkness (Evolved)
+   6888        150       85        5         // Kundun
+   6889        150       85        5         // Kundun (Evolved)
+   6890        150       85        5         // Nightmare
+   6891        150       85        5         // Nightmare (Evolved)
+   6892        150       85        70        // HellMaine
+   6893        150       85        70        // HellMaine (Evolved)
+   6894        150       85        5         // Selupan
+   6895        150       85        5         // Selupan (Evolved)
+   6896        150       85        5         // Medusa
+   6897        150       85        5         // Medusa (Evolved)
+   6898        150       85        5         // Lord Silvester
+   6899        150       85        5         // Lord Silvester (Evolved)
+   6900        150       85        5         // Nix
+   6901        150       85        5         // Nix (Evolved)
+   6904        150       85        5         // Great Wizard Etramu
+   6905        85        85        70        // Skull
+   6906        85        85        70        // Skull (Evolved)
+   6907        85        85        80        // Witch
+   6908        85        85        80        // Witch (Evolved)
+   6909        85        85        0         // Pumpkin
+   6910        260       85        0         // Pumpkin (Evolved)
+   6911        85        85        10        // Pumpkin Girl
+   6912        85        85        10        // Pumpkin Girl (Evolved)
+   6913        85        85        50        // Ghost
+   6914        85        85        50        // Ghost (Evolved)
+   6915        85        85        10        // Mummified Boy
+   6916        85        85        10        // Mummified Boy (Evolved)
+   6917        85        85        10        // Polar Bear
+   6918        85        85        10        // Polar Bear (Evolved)
+   6919        85        85        10        // Present
+   6920        85        85        10        // Present (Evolved)
+   6921        85        85        10        // Rockinghorse
+   6922        85        85        10        // Rockinghorse (Evolved)
+   6923        85        85        10        // Gigantes
+   6924        85        85        10        // Gigantes (Evolved)
+   6925        85        85        10        // Christmas Tree
+   6926        85        85        10        // Christmas Tree (Evolved)
+   6927        85        85        10        // Snowman
+   6928        85        85        10        // Snowman (Evolved)
+   6929        150       70        60        // Snow Fairy
+   6930        150       70        60        // Snow Fairy (Evolved)
+   6973        130       85        10        // Pinocchio
+   6974        130       85        10        // Pinocchio [Evolved]
+   6975        130       85        10        // Geppetoo
+   6976        130       85        10        // Geppetoo [Evolved]
+   6977        130       85        80        // Blue Fairy
+   6978        130       85        80        // Blue Fairy [Evolved]
+   6979        130       85        10        // Daddy Bear
+   6980        130       85        10        // Daddy Bear [Evolved]
+   6981        130       85        10        // Baby Bear
+   6982        130       85        10        // Baby Bear [Evolved]
+   6983        130       85        10        // Mommy Bear
+   6984        130       85        10        // Mommy Bear [Evolved]
+   6985        130       85        10        // Indio
+   6986        130       85        10        // Indio [Evolved]
+   6987        130       85        10        // Treasure
+   6988        130       85        10        // Treasure [Evolved]
+   6989        130       85        10        // Treasure Hunter
+   6990        130       85        10        // Treasure Hunter [Evolved]
+   6991        130       85        0         // Tree Elf
+   6992        130       85        0         // Tree Elf [Evolved]
+   6993        130       85        10        // Grass Fairy
+   6994        130       85        10        // Grass Fairy [Evolved]
+   6995        130       85        0         // Leaf Mage
+   6996        130       85        0         // Leaf Mage [Evolved]
+   6997        70        100       10        // Samba Girl
+   6998        70        100       10        // Samba Girl [Evolved]
+   6999        60        85        80        // Rio
+   7000        60        85        80        // Rio [Evolved]
+   7001        130       85        20        // Bateria
+   7002        130       85        20        // Bateria [Evolved]
+   7003        130       85        50        // Reporter
+   7004        130       85        5         // Tiger
+   7005        130       85        5         // Tiger [Evolved]
+   7006        130       85        30        // Libra
+   7064        130       85        30        // Libra [Evolved]
+   7065        130       85        5         // Scorpio
+   7066        130       85        5         // Scorpio [Evolved]
+   7067        130       85        50        // Astro Rabbit
+   7068        130       85        50        // Astro Rabbit [Evolved]
+   7069        130       85        80        // Dotto
+   7070        130       85        10        // Chef Chicken
+   7071        130       85        10        // Chef Chicken [Evolved]
+   7072        130       85        10        // Chicky
+   7073        130       85        10        // Chicky [Evolved]
+   7074        130       85        10        // Angry Rooster
+   7075        130       85        10        // Angry Rooster [Evolved]
+   7076        130       85        5         // Lion Mask
+   7077        130       85        5         // Lion Mask [Evolved]
+   7078        130       85        5         // Knight Instructor
+   7079        130       85        5         // Knight Instructor [Evolved]
+   7080        130       85        10        // Black Leopard
+   7081        130       85        10        // Black Leopard [Evolved]
+   7082        130       85        5         // Toy Robot
+   7083        130       85        5         // Toy Robot [Evolved]
+   7084        120       100       0         // Adventurous Cat
+   7085        120       100       0         // Adventurous Cat [Evolved]
+   7086        60        120       5         // Dike
+   7087        60        120       5         // Dike [Evolved]
+   7088        150       70        0         // Raincoat Girl
+   7089        150       70        0         // Raincoat Girl [Evolved]
+   7090        150       70        5         // Scarecrow
+   7091        150       70        5         // Scarecrow [Evolved]
+   7092        150       70        0         // Zombie Knight
+   7093        150       70        0         // Zombie Knight [Evolved]
+   7094        150       70        5         // Mr. Fisherman
+   7095        150       70        5         // Mr. Fisherman [Evolved]
+   7096        150       85        30        // Haughty Poodle
+   7097        150       85        10        // Haughty Poodle [Evolved]
+   7098        150       85        10        // Excited Beagle
+   7099        150       85        10        // Excited Beagle [Evolved]
+   7100        150       85        10        // Angry Bulldog
+   7101        150       85        10        // Angry Bulldog [Evolved]
+   7102        150       85        5         // Skiing Tiger
+   7103        150       85        5         // Skiing Tiger [Evolved]
+   7104        150       85        10        // Figure Skating Queen
+   7105        150       85        10        // Figure Skating Queen [Evolved]
+   7106        150       85        10        // Hockey Bear
+   7107        150       85        10        // Hockey Bear [Evolved]
+   7108        150       85        10        // Pilot
+   7109        150       85        10        // Pilot [Evolved]
+   7110        150       85        10        // Super Panda
+   7111        150       85        10        // Super Panda [Evolved]
+   7112        150       85        5         // Belly Dancer
+   7113        150       85        5         // Belly Dancer [Evolved]
+   7114        30        105       5         // Captain
+   7115        30        105       5         // Captain [Evolved]
+   7116        150       85        5         // Goalkeeper
+   7117        150       85        5         // Goalkeeper [Evolved]
+   7118        150       85        5         // Referee
+   7119        150       85        5         // Referee [Evolved]
+   7120        150       85        5         // Hooded T-Rex
+   7121        150       85        5         // Hooded T-Rex [Evolved]
+   7125        150       85        5         // Seaside Beauty
+   7126        150       85        5         // Seaside Beauty [Evolved]
+   7127        150       85        5         // Marble Magician
+   7128        150       85        5         // Marble Magician [Evolved]
+   7129        150       85        5         // King of Hangeul
+   7130        150       85        5         // King of Hangeul [Evolved]
+   7131        150       85        5         // Apple Magician
+   7132        150       85        5         // Apple Magician [Evolved]
+   7133        150       85        35        // Fish-shaped Bun
+   7134        150       85        35        // Fish-shaped Bun [Evolved]
+   7135        150       85        5         // Great Elf Kara
+   7136        85        85        80        // Lafa
+   7137        85        85        80        // Lafa [Evolved]
+   7138        150       85        6         // Hydra
+   7139        150       85        6         // Hydra [Evolved]
+   7140        150       85        5         // Kairuku
+   7141        150       85        5         // Kairuku [Evolved]
+   7142        150       85        75        // Legendary Dark Wizard
+   7143        150       85        75        // Guardian Elf
+   7144        85        85        10        // Fairy Queen Runedil
+   7145        150       85        5         // Mouse in Boots
+   7146        150       85        5         // Mouse in Boots [Evolved]
+   7147        150       85        5         // Flower Leader Leah
+   7148        150       85        5         // Flower Leader Leah [Evolved]
+   7149        150       85        5         // Shadow Phantom
+   7150        150       85        5         // Shadow Phantom [Evolved]
+   7151        150       85        5         // Storage Guardian
+   7152        150       85        5         // Storage Guardian [Evolved]
+   7153        150       85        5         // Elf Lala
+   7154        150       85        5         // Elf Lala [Evolved]
+   7155        85        85        70        // Purification Elpis
+   7156        85        85        70        // Magic Gladiator Muren Rexmilon
+   7157        150       85        5         // King Huma
+   7158        150       85        5         // King Huma [Evolved]
+   7159        150       85        5         // Dandelion Fairy
+   7160        150       85        5         // Dandelion Fairy [Evolved]
+   7161        150       85        5         // Sea Lifeguard
+   7162        150       85        5         // Sea Lifeguard [Evolved]
+   7163        150       85        5         // Chestnut Fairy
+   7164        150       85        5         // Chestnut Fairy [Evolved]
+   7165        150       85        5         // Snowboarder
+   7167        150       85        5         // Snowboarder [Evolved]
+   7730        85        85        70        // Emphasizer
+   7731        85        85        70        // Gargoyle
+   7732        130       85        5         // Panda Tao
+   7733        85        85        75        // Elemental Elf
+   7734        85        85        75        // Rage Fighter
+   7735        85        85        75        // Dark Lord
+   7736        85        85        10        // Tony
+   7737        85        85        10        // Tony [Evolved]
+   7738        85        85        50        // Nymph
+   7739        85        85        50        // Nymph [Evolved]
+   7740        85        85        80        // Safi
+   7741        85        85        80        // Safi [Evolved]
+   7742        85        85        80        // Paul
+   7743        85        85        80        // Paul [Evolved]
+   7744        85        85        0         // Savath
+   7745        85        85        0         // Savath [Evolved]
+   7746        85        85        0         // Lycan
+   7747        85        85        0         // Lycan [Evolved]
+   7748        85        85        0         // Toby
+   7749        85        85        0         // Toby [Evolved]
+   7750        85        85        70        // Seiren
+   7751        85        85        70        // Seiren [Evolved]
+   7752        85        85        70        // Behemoth
+   7753        85        85        70        // Behemoth [Evolved]
+   7754        85        85        0         // Mino
+   7755        85        85        0         // Mino [Evolved]
+   7756        85        85        0         // Hound
+   7757        85        85        0         // Hound [Evolved]
+   7758        85        85        0         // Trive
+   7759        85        85        0         // Trive [Evolved]
+   7760        85        85        0         // Vogan
+   7761        85        85        0         // Vogan [Evolved]
+   7762        85        85        0         // Cyclop
+   7763        85        85        0         // Cyclop [Evolved]
+   7764        85        85        0         // Bonf
+   7765        85        85        0         // Bonf [Evolved]
+   7766        85        85        140       // Hawk
+   7767        85        85        140       // Hawk [Evolved]
+   7768        85        85        0         // Muty
+   7769        85        85        0         // Muty [Evolved]
+   7770        85        85        70        // Mantis
+   7771        85        85        70        // Mantis [Evolved]
+   7772        85        85        0         // Scolpi
+   7773        85        85        0         // Scolpi [Evolved]
+   7774        85        85        0         // Chafer
+   7775        85        85        0         // Chafer [Evolved]
+   7776        85        85        0         // Shogun
+   7777        85        85        0         // Shogun [Evolved]
+   7778        85        85        0         // Ninja
+   7779        85        85        0         // Ninja [Evolved]
+   7780        85        85        0         // Samurai
+   7781        85        85        0         // Samurai [Evolved]
+   7782        85        85        0         // Cos Girl
+   7783        85        85        0         // Cos Girl [Evolved]
+   7784        85        85        0         // Cheer Girl
+   7785        85        85        0         // Cheer Girl [Evolved]
+   7786        85        85        0         // Sporty Girl
+   7787        85        85        0         // Sporty Girl [Evolved]
+   7788        85        85        70        // Bael
+   7789        85        85        70        // Bael [Evolved]
+   7790        85        85        0         // Gapp
+   7791        85        85        0         // Gapp [Evolved]
+   7792        85        85        0         // Taaf
+   7793        85        85        0         // Taaf [Evolved]
+   7794        85        85        0         // Frozen
+   7795        85        85        0         // Frozen [Evolved]
+   7796        85        85        0         // Lure
+   7797        85        85        0         // Lure [Evolved]
+   7798        85        85        10        // Fur Seal
+   7799        85        85        10        // Fur Seal [Evolved]
+   7800        85        85        0         // Lucky Rabbit
+   7801        85        85        0         // Lucky Rabbit [Evolved]
+   7802        85        85        0         // Mooncake Rabbit
+   7803        85        85        0         // Mooncake Rabbit [Evolved]
+   7804        85        85        0         // Mortar Rabbit
+   7805        85        85        0         // Mortar Rabbit [Evolved]
+   7806        85        85        70        // Tarius
+   7807        85        85        70        // Tarius [Evolved]
+   7808        85        85        70        // Reyner
+   7809        85        85        70        // Reyner [Evolved]
+   7810        85        85        70        // Alcamo
+   7811        85        85        70        // Alcamo [Evolved]
+   7812        85        85        50        // Gracchus
+   7813        85        85        50        // Gracchus [Evolved]
+   7814        85        85        50        // Kenturion
+   7815        85        85        50        // Kenturion [Evolved]
+   7816        85        85        50        // Rocka
+   7817        85        85        50        // Rocka [Evolved]
+   7818        85        85        70        // Pon
+   7819        85        85        70        // Pon [Evolved]
+   7820        85        85        70        // Griffs
+   7821        85        85        70        // Griffs [Evolved]
+   7822        85        85        10        // Orris
+   7823        85        85        10        // Orris [Evolved]
+   7824        85        85        10        // Leicester
+   7825        85        85        10        // Leicester [Evolved]
+   7826        85        85        10        // Merino
+   7827        85        85        10        // Merino [Evolved]
+   7828        85        85        10        // Splinter
+   7829        85        85        10        // Splinter [Evolved]
+   7830        85        85        10        // Mutation
+   7831        85        85        10        // Mutation [Evolved]
+   7832        85        85        10        // Fighter
+   7833        85        85        10        // Fighter [Evolved]
+   7834        85        85        10        // Heywood
+   7835        85        85        10        // Heywood [Evolved]
+   7836        85        85        10        // Branch
+   7837        85        85        10        // Branch [Evolved]
+   7838        85        85        10        // Hook
+   7839        85        85        10        // Hook [Evolved]
+   7840        85        85        10        // Carnifle
+   7841        85        85        10        // Carnifle [Evolved]
+   7842        85        85        10        // Mandora
+   7843        85        85        10        // Mandora [Evolved]
+   7844        85        85        50        // Treat
+   7845        85        85        50        // Treat [Evolved]
+   7846        85        85        70        // Rose Spirit
+   7847        85        85        70        // Rose Spirit [Evolved]
+   7848        85        85        70        // Freesia Spirit
+   7849        85        85        70        // Freesia Spirit [Evolved]
+   7850        85        85        70        // Cherry Blossom Spirit
+   7851        85        85        70        // Cherry Blossom Spirit [Evolved]
+   7852        85        85        10        // Mammoth
+   7853        85        85        10        // Mammoth [Evolved]
+   7854        85        85        10        // Walker
+   7855        85        85        10        // Walker [Evolved]
+   7856        85        85        50        // Surfing Girl
+   7857        85        85        50        // Surfing Girl [Evolved]
+   7858        85        85        70        // Swim Tube Girl
+   7859        85        85        70        // Swim Tube Girl [Evolved]
+   7860        85        85        50        // Snorkeling Girl
+   7861        85        85        50        // Snorkeling Girl [Evolved]
+   7862        85        85        10        // Commander
+   7863        85        85        10        // Commander [Evolved]
+   7864        85        85        10        // Lance Soldier
+   7865        85        85        10        // Lance Soldier [Evolved]
+   7866        85        85        10        // Bow Soldier
+   7867        85        85        10        // Bow Soldier [Evolved]
+   7868        85        85        10        // Hammer
+   7869        85        85        10        // Hammer [Evolved]
+   7870        85        85        10        // Ripieo
+   7871        85        85        10        // Ripieo [Evolved]
+   7872        85        85        10        // Axer
+   7873        85        85        10        // Axer [Evolved]
+   7874        85        85        40        // Chrysanthemum
+   7875        85        85        40        // Chrysanthemum [Evolved]
+   7876        85        85        40        // Maple
+   7877        85        85        40        // Maple [Evolved]
+   7878        85        85        40        // Ginkgo
+   7879        85        85        40        // Ginkgo [Evolved]
+   7880        85        85        10        // Toy Soldier
+   7881        85        85        10        // Toy Soldier [Evolved]
+   7882        120       100       10        // Busker Monkey
+   7883        120       100       10        // Busker Monkey [Evolved]
+   7884        85        100       10        // DJ Monkey
+   7885        85        100       10        // DJ Monkey [Evolved]
+   7886        120       100       30        // Space Monkey
+   7887        120       100       30        // Space Monkey [Evolved]
+   7888        130       85        80        // Little Cupid
+   7889        130       85        90        // Little Cupid [Evolved]
+   7890        130       85        70        // Chocolate Cookie
+   7891        130       85        70        // Chocolate Cookie [Evolved]
+   7892        130       85        10        // Heart Girl
+   7893        130       85        10        // Heart Girl [Evolved]
+   7894        130       85        10        // Candy Girl
+   7895        130       85        10        // Candy Girl [Evolved]
+   7896        130       85        10        // Lollipop Mama
+   7897        130       85        10        // Lollipop Mama [Evolved]
+   7898        130       85        6         // Sweet Muscle Man
+   7899        130       85        6         // Sweet Muscle Man [Evolved]
+   7900        130       85        5         // Lion Mask
+   7901        130       85        5         // Lion Mask [Evolved]
+   7902        85        85        70        // Bael
+   7903        85        85        70        // Bael [Evolved]
+end

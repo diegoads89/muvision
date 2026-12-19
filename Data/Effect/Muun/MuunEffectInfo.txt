@@ -1,0 +1,17 @@
+// Work item ID, emitter, offset XYZ, rotation XYZ, scale, bone, inherit bone rotation (0 = position only, 1 = full transform)
+7874	Data\Effect\leaf_particle_F.ein	-55	11	0	90	57	0	9	5	1
+7875	Data\Effect\leaf_particle_Fe.ein	0	0	0	90	57	0	9	5	1
+7876	Data\Effect\leaf_particle_F2.ein	-55	11	0	90	57	0	9	5	1
+7877	Data\Effect\leaf_particle_F2e.ein	0	0	0	90	57	0	9	5	1
+7878	Data\Effect\leaf_particle_F3.ein	-55	10	0	90	57	0	9	5	1
+7879	Data\Effect\leaf_particle_F3e.ein	0	0	0	90	57	0	9	5	1
+6925	Data\Effect\spark_particle01.ein	-55	22	0	90	57	0	10	5	0
+6926	Data\Effect\spark_paritlce.ein	0	0	0	90	57	0	9	5	0
+7884	Data\Effect\music_particle.ein	-25	22	0	90	25	0	9	5	1
+7885	Data\Effect\music_particle_f1.ein	-25	22	0	90	25	0	9	5	1
+6981	Data\Effect\music_particle.ein	-25	22	0	90	25	0	9	3	1
+6982	Data\Effect\music_particle_f1.ein	0	0	0	90	25	0	9	3	1
+7001	Data\Effect\music_particle.ein	-25	22	0	90	25	0	9	3	1
+7002	Data\Effect\music_particle_f1.ein	-25	22	0	90	25	0	9	3	1
+7160	Data\Effect\dandelionUp.ein	0	0	0	0	0	0	30	26	1
+7160	Data\Effect\dandelionUp.ein	0	0	0	0	0	0	10	50	1
