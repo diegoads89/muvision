@@ -1,0 +1,24 @@
+// MountRides.txt -- animacoes e velocidade por montaria (06/12/2026)
+//
+// Lido direto pelo cliente (o Encoder nao entra). Relido sozinho se mudar.
+// Montaria SEM linha aqui continua como sempre (ordem do Fenrir: 0 1 2 3 4 5).
+//
+//   ItemIndex     : secao*512 + indice (Rhino 13,309 = 6965)
+//   Stand..Damage : acao DO MODELO para cada estado; -1 = deixa a que esta' tocando
+//   DefSpeed      : velocidade de uma acao sem velocidade propria
+//   Sp0..Sp7      : velocidade da acao 0..7 do modelo; 0 = DefSpeed
+//   RiderLift     : quanto o personagem sobe em cima dela (unidade de mundo); 0 = nada
+//   Foot          : marca no chao (neve/areia/lama): -1 nenhuma, 1 casco, 2 pata, 3 garra, 4 rastro continuo (sulco)
+//   FootScale     : tamanho da marca (1.0 = pe' de personagem)
+//
+// Valores copiados do MountRides.txt do cliente de referencia 1.6.X.
+//
+// ItemIndex  Stand Walk Run Attack Skill Damage  DefSpeed  Sp0   Sp1   Sp2   Sp3   Sp4   Sp5   Sp6   Sp7   RiderLift  Foot  FootScale  FollowDist(a que distancia para ao seguir a pe / Ctrl+Z; 0 = 120)
+6961	0	2	3	5	5	5	0.4	0.2	0.2	0.3	0.3	0.35	0.0	0.0	0.0	0	4	1.6	230	//	Leviathan
+6962	0	2	3	5	5	5	0.4	0.2	0.2	0.3	0.3	0.35	0.0	0.0	0.0	0	4	1.6	230	//	Leviathan	(Rare)
+6963	0	2	3	5	5	5	0.4	0.25	0.25	0.35	0.35	0.35	0.0	0.0	0.0	0	1	1.6	230	//	Taurus
+6964	0	2	3	5	5	5	0.4	0.25	0.25	0.35	0.35	0.35	0.0	0.0	0.0	0	1	1.6	230	//	Taurus	(Rare)
+6965	0	2	3	5	5	5	0.4	0.25	0.25	0.5	0.7	0.0	0.0	0.0	0.0	0	1	1.7	250	//	Rhino
+6966	0	2	3	5	5	5	0.4	0.25	0.25	0.5	0.7	0.0	0.0	0.0	0.0	0	1	1.7	250	//	Rhino	(Rare)
+6967	0	2	3	5	5	5	0.34	0.1	0.35	0.4	0.4	0.0	0.0	0.0	0.0	0	1	1.3	200	//	Divine	Horse
+end

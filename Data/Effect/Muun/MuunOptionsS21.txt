@@ -1,0 +1,515 @@
+// ===============================================================================================
+// File : MuunOptions.txt (Season 21 Muun System — Normal, Evolved, Conditional & Add Options)
+// ===============================================================================================
+0
+// ItemCat,ItemIdx   OptionGroup   Type   Rank   AddOptType   EvolutionItem
+   13,317            42            1      4      2            13,318          // Pinocchio
+   13,318            43            1      4      2            *               // Pinocchio [Evolved]
+   13,319            38            1      2      3            13,320          // Geppetoo
+   13,320            38            1      2      3            *               // Geppetoo [Evolved]
+   13,321            25            1      2      5            13,322          // Blue Fairy
+   13,322            25            1      2      5            *               // Blue Fairy [Evolved]
+   13,323            40            1      4      2            13,324          // Daddy Bear
+   13,324            41            1      4      2            *               // Daddy Bear [Evolved]
+   13,325            57            1      2      3            13,326          // Baby Bear
+   13,326            57            1      2      3            *               // Baby Bear [Evolved]
+   13,327            28            1      2      5            13,328          // Mommy Bear
+   13,328            28            1      2      5            *               // Mommy Bear [Evolved]
+   13,329            42            1      4      2            13,330          // Indio
+   13,330            43            1      4      2            *               // Indio [Evolved]
+   13,331            38            1      2      3            13,332          // Treasure
+   13,332            38            1      2      3            *               // Treasure [Evolved]
+   13,333            28            1      2      5            13,334          // Treasure Hunter
+   13,334            28            1      2      5            *               // Treasure Hunter [Evolved]
+   13,335            40            1      4      2            13,336          // Tree Elf
+   13,336            41            1      4      2            *               // Tree Elf [Evolved]
+   13,337            23            1      2      3            13,338          // Grass Fairy
+   13,338            23            1      2      3            *               // Grass Fairy [Evolved]
+   13,339            54            1      2      5            13,340          // Leaf Mage
+   13,340            54            1      2      5            *               // Leaf Mage [Evolved]
+   13,341            50            1      4      2            13,342          // Samba Girl
+   13,342            51            1      4      2            *               // Samba Girl [Evolved]
+   13,343            48            1      2      3            13,344          // Rio
+   13,344            48            1      2      3            *               // Rio [Evolved]
+   13,345            54            1      2      5            13,346          // Bateria
+   13,346            54            1      2      5            *               // Bateria [Evolved]
+   13,347            61            1      3      0            *               // Reporter
+   13,201            41            1      4      2            *               // Dragon Knight
+   13,348            40            1      4      2            13,349          // Tiger
+   13,349            41            1      4      2            *               // Tiger [Evolved]
+   13,350            42            1      4      2            13,408          // Libra
+   13,408            43            1      4      2            *               // Libra [Evolved]
+   13,409            50            1      4      2            13,410          // Scorpio
+   13,410            51            1      4      2            *               // Scorpio [Evolved]
+   13,411            42            1      4      2            13,412          // Astro Rabbit
+   13,412            43            1      4      2            *               // Astro Rabbit [Evolved]
+   13,413            68            1      3      0            *               // Dotto
+   13,414            40            1      4      2            13,415          // Chef Chicken
+   13,415            41            1      4      2            *               // Chef Chicken [Evolved]
+   13,416            38            1      2      3            13,417          // Chicky
+   13,417            38            1      2      3            *               // Chicky [Evolved]
+   13,418            25            1      2      6            13,419          // Angry Rooster
+   13,419            25            1      2      6            *               // Angry Rooster [Evolved]
+   13,420            50            1      4      2            13,421          // Lion Mask
+   13,421            51            1      4      2            *               // Lion Mask [Evolved]
+   13,422            40            1      4      2            13,423          // Knight Instructor
+   13,423            41            1      4      2            *               // Knight Instructor [Evolved]
+   13,424            42            1      4      2            13,425          // Black Leopard
+   13,425            43            1      4      2            *               // Black Leopard [Evolved]
+   13,426            40            1      4      2            13,427          // Toy Robot
+   13,427            41            1      4      2            *               // Toy Robot [Evolved]
+   13,428            50            1      4      2            13,429          // Adventurous Cat
+   13,429            51            1      4      2            *               // Adventurous Cat [Evolved]
+   13,430            40            1      4      2            13,431          // Dike
+   13,431            41            1      4      2            *               // Dike [Evolved]
+   13,432            50            1      4      2            13,433          // Raincoat Girl
+   13,433            51            1      4      2            *               // Raincoat Girl [Evolved]
+   13,434            42            1      4      2            13,435          // Scarecrow
+   13,435            43            1      4      2            *               // Scarecrow [Evolved]
+   13,436            40            1      4      2            13,437          // Zombie Knight
+   13,437            41            1      4      2            *               // Zombie Knight [Evolved]
+   13,438            50            1      4      2            13,439          // Mr. Fisherman
+   13,439            51            1      4      2            *               // Mr. Fisherman [Evolved]
+   13,273            42            1      4      2            13,274          // Snowflake Fairy
+   13,274            43            1      4      2            *               // Snowflake Fairy [Evolved]
+   13,220            69            5      4      2            *               // Prince
+   13,221            72            5      4      2            *               // King Reksmilon
+   13,440            50            1      4      2            13,441          // Haughty Poodle
+   13,441            51            1      4      2            *               // Haughty Poodle [Evolved]
+   13,442            23            1      2      3            13,443          // Excited Beagle
+   13,443            23            1      2      3            *               // Excited Beagle [Evolved]
+   13,444            39            1      2      5            13,445          // Angry Bulldog
+   13,445            39            1      2      5            *               // Angry Bulldog [Evolved]
+   13,446            40            1      4      2            13,447          // Skiing Tiger
+   13,447            41            1      4      2            *               // Skiing Tiger [Evolved]
+   13,448            70            1      2      3            13,449          // Figure Skating Queen
+   13,449            70            1      2      3            *               // Figure Skating Queen [Evolved]
+   13,450            25            1      2      5            13,451          // Hockey Bear
+   13,451            25            1      2      5            *               // Hockey Bear [Evolved]
+   13,452            42            1      4      2            13,453          // Pilot
+   13,453            43            1      4      2            *               // Pilot [Evolved]
+   13,454            50            1      4      2            13,455          // Super Panda
+   13,455            51            1      4      2            *               // Super Panda [Evolved]
+   13,456            42            1      4      2            13,457          // Belly Dancer
+   13,457            43            1      4      2            *               // Belly Dancer [Evolved]
+   13,458            40            1      4      2            13,459          // Captain
+   13,459            41            1      4      2            *               // Captain [Evolved]
+   13,460            71            1      2      3            13,461          // Goalkeeper
+   13,461            71            1      2      3            *               // Goalkeeper [Evolved]
+   13,462            25            1      2      5            13,463          // Referee
+   13,463            25            1      2      5            *               // Referee [Evolved]
+   13,464            50            1      4      2            13,465          // Hooded T-Rex
+   13,465            51            1      4      2            *               // Hooded T-Rex [Evolved]
+   13,469            42            1      4      2            13,470          // Seaside Beauty
+   13,470            43            1      4      2            *               // Seaside Beauty [Evolved]
+   13,471            50            1      4      2            13,472          // Marble Magician
+   13,472            51            1      4      2            *               // Marble Magician [Evolved]
+   13,473            40            1      4      2            13,474          // King of Hangeul
+   13,474            41            1      4      2            *               // King of Hangeul [Evolved]
+   13,475            50            1      4      2            13,476          // Apple Magician
+   13,476            51            1      4      2            *               // Apple Magician [Evolved]
+   13,477            42            1      4      2            13,478          // Fish-shaped Bun
+   13,478            43            1      4      2            *               // Fish-shaped Bun [Evolved]
+   13,479            69            5      4      2            *               // Great Elf Kara
+   13,248            72            5      4      2            *               // Great Mage Etramu
+   13,218            43            1      4      2            *               // Bell
+   13,480            50            1      4      2            13,481          // Lafa
+   13,481            51            1      4      2            *               // Lafa [Evolved]
+   13,244            40            1      4      2            13,245          // Nix
+   13,245            41            1      4      2            *               // Nix [Evolved]
+   13,238            50            1      4      2            13,239          // Selupan
+   13,239            51            1      4      2            *               // Selupan [Evolved]
+   13,240            42            1      4      2            13,241          // Medusa
+   13,241            43            1      4      2            *               // Medusa [Evolved]
+   13,228            50            1      4      2            13,229          // Balrog
+   13,229            51            1      4      2            *               // Balrog [Evolved]
+   13,236            40            1      4      2            13,237          // Hell Maine
+   13,237            41            1      4      2            *               // Hell Maine [Evolved]
+   13,232            50            1      4      2            13,233          // Kundun
+   13,233            51            1      4      2            *               // Kundun [Evolved]
+   13,482            42            1      4      2            13,483          // Hydra
+   13,483            43            1      4      2            *               // Hydra [Evolved]
+   13,242            50            1      4      2            13,243          // Lord Silvester
+   13,243            51            1      4      2            *               // Lord Silvester [Evolved]
+   13,234            40            1      4      2            13,235          // Nightmare
+   13,235            41            1      4      2            *               // Nightmare [Evolved]
+   13,230            42            1      4      2            13,231          // Phoenix Of Darknes
+   13,231            43            1      4      2            *               // Phoenix Of Darknes [Evolved]
+   13,484            50            1      4      2            13,485          // Kairuku
+   13,485            51            1      4      2            *               // Kairuku [Evolved]
+   13,486            51            1      4      2            *               // Legendary Dark Wizard
+   13,487            41            1      4      2            *               // Guardian Elf
+   13,214            73            1      3      5            13,215          // Deathmodus
+   13,215            73            1      3      5            *               // Deathmodus [Evolved]
+   13,488            69            5      4      2            *               // Fairy Queen Runedil
+   13,219            72            5      4      2            *               // Magician Gaion Karein
+   13,489            50            1      4      2            13,490          // Mouse in Boots
+   13,490            51            1      4      2            *               // Mouse in Boots [Evolved]
+   13,491            50            1      4      2            13,492          // Flower Leader Leah
+   13,492            51            1      4      2            *               // Flower Leader Leah [Evolved]
+   13,493            50            1      4      2            13,494          // Shadow Phantom
+   13,494            51            1      4      2            *               // Shadow Phantom [Evolved]
+   13,495            50            1      4      2            13,496          // Storage Guardian
+   13,496            51            1      4      2            *               // Storage Guardian [Evolved]
+   13,497            50            1      4      2            13,498          // Elf Lala
+   13,498            51            1      4      2            *               // Elf Lala [Evolved]
+   13,499            69            5      4      2            *               // Purification Elpis
+   13,500            72            5      4      2            *               // Magic Gladiator Muren Rexmilon
+   13,501            50            1      4      2            13,502          // King Huma
+   13,502            51            1      4      2            *               // King Huma [Evolved]
+   13,503            50            1      4      2            13,504          // Dandelion Fairy
+   13,504            51            1      4      2            *               // Dandelion Fairy [Evolved]
+   13,505            50            1      4      2            13,506          // Sea Lifeguard
+   13,506            51            1      4      2            *               // Sea Lifeguard [Evolved]
+   13,507            50            1      4      2            13,508          // Chestnut Fairy
+   13,508            51            1      4      2            *               // Chestnut Fairy [Evolved]
+   13,509            40            1      4      2            13,511          // Snowboarder
+   13,511            41            1      4      2            *               // Snowboarder [Evolved]
+   15,50             50            1      4      2            *               // Emphasizer
+   15,51             50            1      4      2            *               // Gargoyle
+   15,52             69            1      4      2            *               // Panda Tao
+   15,53             72            5      4      2            *               // Elemental Elf
+   15,54             72            5      4      2            *               // Rage Fighter
+   15,55             72            5      4      2            *               // Dark Lord
+   13,204            0             1      3      0            13,205          // Luki
+   13,205            0             1      3      0            *               // Luki [Evolved]
+   15,56             9             1      3      1            15,57           // Tony
+   15,57             9             1      3      1            *               // Tony [Evolved]
+   15,58             71            1      2      3            15,59           // Nymph
+   15,59             71            1      2      3            *               // Nymph [Evolved]
+   15,60             2             1      1      3            15,61           // Safi
+   15,61             2             1      1      3            *               // Safi [Evolved]
+   13,206            3             1      4      2            13,207          // William
+   13,207            3             1      4      2            *               // William [Evolved]
+   15,62             4             1      2      3            15,63           // Paul
+   15,63             4             1      2      3            *               // Paul [Evolved]
+   13,212            5             1      2      3            13,213          // Chiron
+   13,213            5             1      2      3            *               // Chiron [Evolved]
+   13,210            14            1      4      2            13,211          // Wooparoo
+   13,211            14            1      4      2            *               // Wooparoo [Evolved]
+   13,208            11            4      3      1            13,209          // Tibetton
+   13,209            11            4      3      1            *               // Tibetton [Evolved]
+   13,251            6             1      4      2            13,252          // Witch
+   13,252            6             1      4      2            *               // Witch [Evolved]
+   13,249            7             1      2      3            13,250          // Skull
+   13,250            7             1      2      3            *               // Skull [Evolved]
+   13,253            8             1      2      3            13,254          // Pumpi
+   13,254            8             1      2      3            *               // Pumpi [Evolved]
+   15,64             10            1      4      2            15,65           // Savath
+   15,65             10            1      4      2            *               // Savath [Evolved]
+   15,66             54            1      2      5            15,67           // Lycan
+   15,67             54            1      2      5            *               // Lycan [Evolved]
+   15,68             12            1      2      3            15,69           // Toby
+   15,69             12            1      2      3            *               // Toby [Evolved]
+   15,70             15            1      2      3            15,71           // Seiren
+   15,71             15            1      2      3            *               // Seiren [Evolved]
+   15,72             39            1      2      5            15,73           // Behemoth
+   15,73             39            1      2      5            *               // Behemoth [Evolved]
+   13,222            40            1      4      2            13,223          // Loggle
+   13,223            41            1      4      2            *               // Loggle [Evolved]
+   15,74             23            1      2      3            15,75           // Mino
+   15,75             23            1      2      3            *               // Mino [Evolved]
+   15,76             25            1      2      5            15,77           // Hound
+   15,77             25            1      2      5            *               // Hound [Evolved]
+   15,78             42            1      4      2            15,79           // Trive
+   15,79             43            1      4      2            *               // Trive [Evolved]
+   15,80             19            1      2      3            15,81           // Vogan
+   15,81             19            1      2      3            *               // Vogan [Evolved]
+   15,82             25            1      2      5            15,83           // Cyclop
+   15,83             25            1      2      5            *               // Cyclop [Evolved]
+   15,84             50            1      4      2            15,85           // Bonf
+   15,85             51            1      4      2            *               // Bonf [Evolved]
+   15,86             21            1      2      3            15,87           // Hawk
+   15,87             21            1      2      3            *               // Hawk [Evolved]
+   15,88             22            1      2      5            15,89           // Muty
+   15,89             22            1      2      5            *               // Muty [Evolved]
+   15,90             26            1      4      2            15,91           // Mantis
+   15,91             26            1      4      2            *               // Mantis [Evolved]
+   15,92             27            1      2      3            15,93           // Scolpi
+   15,93             27            1      2      3            *               // Scolpi [Evolved]
+   15,94             28            1      2      5            15,95           // Chafer
+   15,95             28            1      2      5            *               // Chafer [Evolved]
+   15,96             29            1      3      0            15,97           // Shogun
+   15,97             29            1      3      0            *               // Shogun [Evolved]
+   15,98             30            1      3      0            15,99           // Ninja
+   15,99             30            1      3      0            *               // Ninja [Evolved]
+   15,100            31            1      3      0            15,101          // Samurai
+   15,101            31            1      3      0            *               // Samurai [Evolved]
+   15,102            32            1      4      2            15,103          // Cos Girl
+   15,103            32            1      4      2            *               // Cos Girl [Evolved]
+   15,104            33            1      2      3            15,105          // Cheer Girl
+   15,105            33            1      2      3            *               // Cheer Girl [Evolved]
+   15,106            28            1      2      5            15,107          // Sporty Girl
+   15,107            28            1      2      5            *               // Sporty Girl [Evolved]
+   15,108            40            1      4      2            15,109          // Bael
+   15,109            41            1      4      2            *               // Bael [Evolved]
+   15,110            35            1      2      3            15,111          // Gapp
+   15,111            35            1      2      3            *               // Gapp [Evolved]
+   15,112            25            1      2      5            15,113          // Taaf
+   15,113            25            1      2      5            *               // Taaf [Evolved]
+   15,114            28            1      2      5            15,115          // Frozen
+   15,115            28            1      2      5            *               // Frozen [Evolved]
+   15,116            36            1      2      3            15,117          // Lure
+   15,117            36            1      2      3            *               // Lure [Evolved]
+   15,118            42            1      4      2            15,119          // Fur Seal
+   15,119            43            1      4      2            *               // Fur Seal [Evolved]
+   15,120            50            1      4      2            15,121          // Lucky Rabbit
+   15,121            51            1      4      2            *               // Lucky Rabbit [Evolved]
+   15,122            37            1      2      3            15,123          // Mooncake Rabbit
+   15,123            37            1      2      3            *               // Mooncake Rabbit [Evolved]
+   15,124            28            1      2      6            15,125          // Mortar Rabbit
+   15,125            28            1      2      6            *               // Mortar Rabbit [Evolved]
+   15,126            40            1      4      2            15,127          // Tarius
+   15,127            41            1      4      2            *               // Tarius [Evolved]
+   15,128            38            1      2      3            15,129          // Reyner
+   15,129            38            1      2      3            *               // Reyner [Evolved]
+   15,130            39            1      2      5            15,131          // Alcamo
+   15,131            39            1      2      5            *               // Alcamo [Evolved]
+   15,132            42            1      4      2            15,133          // Gracchus
+   15,133            43            1      4      2            *               // Gracchus [Evolved]
+   15,134            44            1      2      3            15,135          // Kenturion
+   15,135            44            1      2      3            *               // Kenturion [Evolved]
+   15,136            34            1      2      5            15,137          // Rocka
+   15,137            34            1      2      5            *               // Rocka [Evolved]
+   13,224            45            4      3      1            13,225          // Repen
+   13,225            45            4      3      1            *               // Repen [Evolved]
+   15,138            46            4      3      1            15,139          // Pon
+   15,139            46            4      3      1            *               // Pon [Evolved]
+   15,140            47            4      3      1            15,141          // Griffs
+   15,141            47            4      3      1            *               // Griffs [Evolved]
+   13,261            40            1      4      2            13,262          // Polar Bear
+   13,262            41            1      4      2            *               // Polar Bear [Evolved]
+   13,263            48            1      2      3            13,264          // Present
+   13,264            48            1      2      3            *               // Present [Evolved]
+   13,265            25            1      2      6            13,266          // Rocking Horse
+   13,266            25            1      2      6            *               // Rocking Horse [Evolved]
+   15,142            50            1      4      2            15,143          // Orris
+   15,143            51            1      4      2            *               // Orris [Evolved]
+   15,144            49            1      2      3            15,145          // Leicester
+   15,145            49            1      2      3            *               // Leicester [Evolved]
+   15,146            39            1      2      5            15,147          // Merino
+   15,147            39            1      2      5            *               // Merino [Evolved]
+   15,148            40            1      4      2            15,149          // Splinter
+   15,149            41            1      4      2            *               // Splinter [Evolved]
+   15,150            52            1      2      3            15,151          // Mutation
+   15,151            52            1      2      3            *               // Mutation [Evolved]
+   15,152            28            1      2      5            15,153          // Fighter
+   15,153            28            1      2      5            *               // Fighter [Evolved]
+   15,154            50            1      4      2            15,155          // Heywood
+   15,155            51            1      4      2            *               // Heywood [Evolved]
+   15,156            53            1      2      3            15,157          // Branch
+   15,157            53            1      2      3            *               // Branch [Evolved]
+   15,158            54            1      2      5            15,159          // Hook
+   15,159            54            1      2      5            *               // Hook [Evolved]
+   15,160            50            1      4      2            15,161          // Carnifle
+   15,161            51            1      4      2            *               // Carnifle [Evolved]
+   15,162            55            1      2      3            15,163          // Mandora
+   15,163            55            1      2      3            *               // Mandora [Evolved]
+   15,164            25            1      2      5            15,165          // Treat
+   15,165            25            1      2      5            *               // Treat [Evolved]
+   15,166            42            1      4      2            15,167          // Rose Spirit
+   15,167            43            1      4      2            *               // Rose Spirit [Evolved]
+   15,168            57            1      2      3            15,169          // Freesia Spirit
+   15,169            57            1      2      3            *               // Freesia Spirit [Evolved]
+   15,170            39            1      2      5            15,171          // Cherry Blossom Spirit
+   15,171            39            1      2      5            *               // Cherry Blossom Spirit [Evolved]
+   13,267            40            1      4      2            13,268          // Gigantes
+   13,268            41            1      4      2            *               // Gigantes [Evolved]
+   15,172            48            1      2      3            15,173          // Mammoth
+   15,173            48            1      2      3            *               // Mammoth [Evolved]
+   15,174            25            1      2      5            15,175          // Walker
+   15,175            25            1      2      5            *               // Walker [Evolved]
+   15,176            42            1      4      2            15,177          // Surfing Girl
+   15,177            43            1      4      2            *               // Surfing Girl [Evolved]
+   15,178            44            1      2      3            15,179          // Swim Tube Girl
+   15,179            44            1      2      3            *               // Swim Tube Girl [Evolved]
+   15,180            34            1      2      5            15,181          // Snorkeling Girl
+   15,181            34            1      2      5            *               // Snorkeling Girl [Evolved]
+   15,182            50            1      4      2            15,183          // Commander
+   15,183            51            1      4      2            *               // Commander [Evolved]
+   15,184            36            1      2      3            15,185          // Lance Soldier
+   15,185            36            1      2      3            *               // Lance Soldier [Evolved]
+   15,186            28            1      2      5            15,187          // Bow Soldier
+   15,187            28            1      2      5            *               // Bow Soldier [Evolved]
+   15,188            42            1      4      2            15,189          // Hammer
+   15,189            43            1      4      2            *               // Hammer [Evolved]
+   15,190            23            1      2      3            15,191          // Ripieo
+   15,191            23            1      2      3            *               // Ripieo [Evolved]
+   15,192            25            1      2      5            15,193          // Axer
+   15,193            25            1      2      5            *               // Axer [Evolved]
+   13,255            50            1      4      2            13,256          // Pumpkin Girl
+   13,256            51            1      4      2            *               // Pumpkin Girl [Evolved]
+   13,257            7             1      2      3            13,258          // Ghost
+   13,258            7             1      2      3            *               // Ghost [Evolved]
+   13,259            54            1      2      5            13,260          // Mummy Boy
+   13,260            54            1      2      5            *               // Mummy Boy [Evolved]
+   15,194            50            1      4      2            15,195          // Chrysanthemum
+   15,195            51            1      4      2            *               // Chrysanthemum [Evolved]
+   15,196            23            1      2      3            15,197          // Maple
+   15,197            23            1      2      3            *               // Maple [Evolved]
+   15,198            39            1      2      5            15,199          // Ginkgo
+   15,199            39            1      2      5            *               // Ginkgo [Evolved]
+   13,258            7             1      2      3            *               // Ghost [Evolved]
+   13,260            54            1      2      5            *               // Mummy Boy [Evolved]
+   15,200            42            1      4      2            15,201          // Toy Soldier
+   15,201            43            1      4      2            *               // Toy Soldier [Evolved]
+   13,269            59            1      2      3            13,270          // Christmas Tree
+   13,270            59            1      2      3            *               // Christmas Tree [Evolved]
+   13,271            54            1      2      5            13,272          // Snowman
+   13,272            54            1      2      5            *               // Snowman [Evolved]
+   15,202            50            1      4      2            15,203          // Busker Monkey
+   15,203            51            1      4      2            *               // Busker Monkey [Evolved]
+   15,204            38            1      2      3            15,205          // DJ Monkey
+   15,205            38            1      2      3            *               // DJ Monkey [Evolved]
+   15,206            25            1      2      5            15,207          // Space Monkey
+   15,207            25            1      2      5            *               // Space Monkey [Evolved]
+   15,208            40            1      4      2            15,209          // Little Cupid
+   15,209            41            1      4      2            *               // Little Cupid [Evolved]
+   15,210            49            1      2      3            15,211          // Chocolate Cookie
+   15,211            49            1      2      3            *               // Chocolate Cookie [Evolved]
+   15,212            34            1      2      5            15,213          // Heart Girl
+   15,213            34            1      2      5            *               // Heart Girl [Evolved]
+   15,214            50            1      4      2            15,215          // Candy Girl
+   15,215            51            1      4      2            *               // Candy Girl [Evolved]
+   15,216            57            1      2      3            15,217          // Lollipop Mama
+   15,217            57            1      2      3            *               // Lollipop Mama [Evolved]
+   15,218            28            1      2      5            15,219          // Sweet Muscle Man
+   15,219            28            1      2      5            *               // Sweet Muscle Man [Evolved]
+   15,220            100           1      4      7            15,221          // Lion Mask
+   15,221            101           1      4      7            *               // Lion Mask [Evolved]
+   15,222            104           1      4      7            15,223          // Bael
+   15,223            105           1      4      7            *               // Bael [Evolved]
+   13,273            102           1      4      7            13,274          // Snowflake Fairy
+   13,274            103           1      4      7            *               // Snowflake Fairy [Evolved]
+   15,224            38            1      4      2            *               // Taaf [Evolved]
+   15,225            38            1      3      2            15,226          // Mortar Rabbit
+   15,226            38            1      4      2            *               // Mortar Rabbit [Evolved]
+   15,227            38            1      3      2            *               // Tarius
+   13,191            46            4      3      1            13,192          // Pon (Mount)
+   13,192            46            4      3      1            *               // Pon (Mount) [Evolved]
+   13,193            47            4      3      1            13,194          // Griffs (Mount)
+   13,194            47            4      3      1            *               // Griffs (Mount) [Evolved]
+   13,202            51            1      4      2            *               // Dark Wizard
+   13,203            41            1      4      2            *               // Fairy Elf
+   13,216            11            4      3      1            13,217          // Tibetton (Mount)
+   13,217            11            4      3      1            *               // Tibetton (Mount) [Evolved]
+   13,226            45            4      3      1            13,227          // Repen (Mount)
+   13,227            45            4      3      1            *               // Repen (Mount) [Evolved]
+   13,275            72            5      4      2            *               // Muren Rexmillon
+   13,278            68            1      3      0            *               // Dotto
+   13,279            25            1      2      5            13,280          // Walker
+   13,280            25            1      2      5            *               // Walker [Evolved]
+   13,281            72            5      4      2            *               // Kundun Mephis and Lemuria
+   13,282            50            1      4      2            13,283          // Commander
+   13,283            51            1      4      2            *               // Commander [Evolved]
+   13,284            36            1      2      3            13,285          // Lance Soldier
+   13,285            36            1      2      3            *               // Lance Soldier [Evolved]
+   13,286            28            1      2      5            13,287          // Bow Soldier
+   13,287            28            1      2      5            *               // Bow Soldier [Evolved]
+   13,288            54            1      2      5            13,289          // Lycan
+   13,289            54            1      2      5            *               // Lycan [Evolved]
+   13,290            69            5      4      2            *               // Purification Elpis
+   13,291            72            5      4      2            *               // Elemental Elf
+   13,296            40            1      4      2            13,297          // Guardian
+   13,297            41            1      4      2            *               // Guardian [Evolved]
+   13,298            72            5      4      2            *               // Illusion Knight
+   13,299            72            5      4      2            *               // Rage Fighter
+   13,300            72            5      4      2            *               // Grow Lancer
+end
+
+1
+// OptionGroup   Val1   Val2   Val3   Val4   Val5   MaxVal   SpecOptIdx   SpecOptVal   Map   PlayTime   DayOfWeek   MinHr   MaxHr   MinLv   MaxLv   MinML   MaxML   MinTotalLv   MaxTotalLv
+   100           10     12     14     16     18     20       12           2            *     *          79          *       *       *       *       *       *   401          800
+   0             22     26     30     34     0      38       2            2            *     *          *           18      24      *       *       *       *
+   2             2      4      0      0      0      6        4            2            *     *          *           *       *       1       200     *       *
+   3             14     16     18     20     22     24       1            2            *     *          71          *       *       *       *       *       *
+   4             4      6      8      0      0      10       3            2            *     *          *           1       12      *       *       *       *
+   5             2      4      6      0      0      8        3            2            *     *          *           13      24      *       *       *       *
+   6             14     16     18     20     22     24       7            2            *     *          71          *       *       *       *       *       *
+   7             2      4      6      0      0      8        4            2            *     *          *           *       *       201     400     *       *
+   8             2      4      6      0      0      8        4            2            *     *          *           *       *       1       200     *       *
+   9             9      12     15     18     0      21       3            2            *     *          56          *       *       *       *       *       *
+   10            23     26     29     32     35     38       3            2            *     *          71          *       *       *       *       *       *
+   11            6      8      10     12     0      14       1            2            *     *          *           13      24      *       *       *       *
+   12            2      6      10     0      0      14       2            2            *     *          *           *       *       1       200     *       *
+   14            14     16     18     20     22     24       1            2            *     *          71          *       *       *       *       *       *
+   15            2      4      6      0      0      8        7            2            *     *          *           *       *       1       300     *       *
+   19            2      4      6      0      0      8        1            2            *     *          56          *       *       *       *       *       *
+   21            2      4      6      0      0      8        5            2            *     *          56          *       *       *       *       *       *
+   22            4      6      8      0      0      10       50           2            *     *          *           13      24      *       *       *       *
+   23            2      4      6      0      0      8        10           2            *     *          60          *       *       *       *       *       *
+   25            4      6      8      0      0      10       53           2            *     *          *           *       *       201     400     *       *
+   26            14     16     18     20     22     24       14           2            *     *          79          *       *       *       *       *       *
+   27            2      4      6      0      0      8        14           2            *     *          *           13      24      *       *       *       *
+   28            4      6      8      0      0      10       53           2            *     *          60          *       *       *       *       *       *
+   29            14     16     18     20     0      22       1            2            *     *          60          *       *       *       *       *       *
+   30            9      11     13     15     0      17       5            2            *     *          71          *       *       *       *       *       *
+   31            23     26     29     32     0      35       3            2            *     *          *           13      24      *       *       *       *
+   32            9      11     13     15     17     19       12           2            *     *          79          *       *       *       *       *       *
+   33            2      4      6      0      0      8        8            2            *     *          *           *       *       201     400     *       *
+   34            4      6      8      0      0      10       53           2            *     *          *           13      24      *       *       *       *
+   35            2      4      6      0      0      8        11           2            *     *          60          *       *       *       *       *       *
+   36            2      4      6      0      0      8        12           2            *     *          *           13      24      *       *       *       *
+   37            2      4      6      0      0      8        17           2            *     5          *           *       *       *       *       *       *
+   38            1      2      3      0      0      4        15           2            *     *          *           13      24      *       *       *       *
+   39            4      6      8      0      0      10       53           2            *     5          *           *       *       *       *       *       *
+   40            14     16     18     20     22     24       8            2            *     *          79          *       *       *       *       *       *
+   41            14     16     18     20     22     24       1            2            *     *          79          *       *       *       *       *       *
+   42            14     16     18     20     22     24       14           2            *     *          79          *       *       *       *       *       *
+   43            14     16     18     20     22     24       7            2            *     *          79          *       *       *       *       *       *
+   44            2      6      10     0      0      14       2            2            *     *          60          *       *       *       *       *       *
+   45            6      8      10     12     0      14       18           2            *     *          *           13      24      *       *       *       *
+   46            3      5      7      9      0      11       19           2            *     *          *           13      24      *       *       *       *
+   47            6      8      10     12     0      14       1            2            *     *          *           13      24      *       *       *       *
+   48            2      4      6      0      0      8        8            2            *     *          60          *       *       *       *       *       *
+   49            2      4      6      0      0      8        10           2            *     *          *           *       *       201     400     *       *
+   50            9      11     13     15     17     19       12           2            *     *          79          *       *       *       *       *       *
+   51            9      11     13     15     17     19       5            2            *     *          79          *       *       *       *       *       *
+   52            2      4      6      0      0      8        14           2            *     *          *           13      24      *       *       *       *
+   53            2      4      6      0      0      8        12           2            *     *          *           *       *       201     400     *       *
+   54            4      6      8      0      0      10       53           2            *     *          *           13      24      *       *       *       *
+   55            1      2      3      0      0      4        15           2            *     *          60          *       *       *       *       *       *
+   56            0      0      0      0      0      0        12           2            *     *          127         *       *       *       *       *       *
+   57            2      4      6      0      0      8        11           2            *     *          *           13      24      *       *       *       *
+   59            2      6      10     0      0      14       2            2            *     *          71          *       *       *       *       *       *
+   60            9      11     13     15     17     19       12           2            *     *          127         *       *       *       *       *       *
+   61            2      6      10     0      0      14       9            2            *     *          *           13      24      *       *       *       *
+   68            3      5      7      9      0      12       8            2            *     *          127         *       *       *       *       *       *
+   69            15     15     15     15     15     15       12           2            *     *          127         *       *       *       *       *       *
+   70            2      4      6      0      0      8        12           2            *     *          60          *       *       *       *       *       *
+   71            2      6      10     0      0      14       9            2            *     *          60          *       *       *       *       *       *
+   72            10     10     10     10     10     10       21           2            *     *          127         *       *       *       *       *       *
+   73            25     27     29     31     0      40       53           2            *     *          127         *       *       *       *       *       *
+   100           9      11     13     15     17     19       12           2            *     *          79          *       *       *       *       *       *   1            400
+   101           9      11     13     15     17     19       5            2            *     *          79          *       *       *       *       *       *   1            400
+   102           14     16     18     20     22     24       14           2            *     *          79          *       *       *       *       *       *   1            400
+   103           14     16     18     20     22     24       7            2            *     *          79          *       *       *       *       *       *   1            400
+   104           14     16     18     20     22     24       8            2            *     *          79          *       *       *       *       *       *   1            400
+   105           14     16     18     20     22     24       1            2            *     *          79          *       *       *       *       *       *   1            400
+   101           10     12     14     16     18     20       5            2            *     *          79          *       *       *       *       *       *   401          800
+   100           11     13     15     17     19     21       12           2            *     *          79          *       *       *       *       *       *   801          *
+   101           11     13     15     17     19     21       5            2            *     *          79          *       *       *       *       *       *   801          *
+   102           15     17     19     21     23     25       14           2            *     *          79          *       *       *       *       *       *   401          800
+   102           16     18     20     22     24     26       14           2            *     *          79          *       *       *       *       *       *   801          *
+   103           15     17     19     21     23     25       7            2            *     *          79          *       *       *       *       *       *   401          800
+   103           16     18     20     22     24     26       7            2            *     *          79          *       *       *       *       *       *   801          *
+   104           15     17     19     21     23     25       8            2            *     *          79          *       *       *       *       *       *   401          800
+   104           16     18     20     22     24     26       8            2            *     *          79          *       *       *       *       *       *   801          *
+   105           15     17     19     21     23     25       1            2            *     *          79          *       *       *       *       *       *   401          800
+   105           16     18     20     22     24     26       1            2            *     *          79          *       *       *       *       *       *   801          *
+end
+
+2
+// AddOptType   MinLv   MaxLv   Mode   Val0   Val1   Val2   Val3   Val4   Val5
+   0            1       *       1      10     10     10     10     10     10
+   1            1       *       1      15     15     15     15     15     15
+   2            1       *       1      20     20     20     20     20     20
+   3            1       *       1      5      5      5      5      5      5
+   4            1       *       2      250    250    250    250    250    250
+   5            1       *       3      2      2      2      2      2      2
+   6            1       *       3      3      3      3      3      3      3
+// Option type 7: three level ranges of the original client muunaddoption.bmd (records 7..9, rising values per range).
+   7            1       400     1      20     2      4      6      8      10
+   7            401     800     1      23     5      7      9      11     13
+   7            801     *       1      26     8      10     12     14     16
+end

@@ -1,0 +1,211 @@
+// ===============================================================================================
+
+// Module   : MuServer / Tools / ClientPatch / Systems / PetsAndMounts
+
+// File     : PetGlowMeshes.txt
+
+// Path     : MuServer\Tools\ClientPatch\Systems\PetsAndMounts\PetGlowMeshes.txt
+
+// Encoding : UTF-8 without BOM, CRLF (space-aligned columns, zero tabs)
+
+
+
+
+// Records Table (PetGlowMeshes.txt) - Rows: 135 (54 items)
+
+// ItemIndex   GlowIndex   GlowType   GlowColorR   GlowColorG   GlowColorB
+
+// 13/200 Ghost Horse - reference 13/200 Ghost Horse (name)
+   6856        3           70         94           94           153
+   6856        2           70         42           80           50
+   6856        1           2          255          255          255
+   6492        3           70         94           94           153
+   6492        2           70         42           80           50
+   6492        1           2          255          255          255
+// 13/202 Dark Wizard - reference 13/202 Dark Wizard (name)
+   6858        0           70         255          255          255
+// 13/215 Desmodus (Evolved) - reference 13/215 Desmodus (Evolved) (name)
+   6871        0           70         255          255          255
+// 13/216 Tibetton (Mount) - reference 13/216 Tibetton (Mount) (name)
+   6872        0           4162       80           159          12
+   6872        0           65602      255          255          255
+// 13/217 Tibetton (Mount Evolved) - reference 13/217 Tibetton (Mount Evolved) (name)
+   6873        0           4162       80           159          12
+   6873        0           65602      51           51           255
+// 13/218 Rune Wizard - reference 13/218 Rune Wizard (name)
+   6874        3           70         255          255          255
+   6874        4           70         255          255          255
+// 13/219 Gaion Kharein - reference 13/219 Gaion Kharein (name)
+   6875        1           4162       51           51           255
+   6875        1           65602      51           51           255
+// 13/221 King Rex Milon - reference 13/221 King Rex Milon (name)
+   6877        0           70         155          155          155
+   6877        0           4162       155          155          155
+   6877        0           65602      155          155          155
+// 13/225 Repen (Evolved) - reference 13/225 Repen (Evolved) (name)
+   6881        0           65602      254          102          0
+   6881        0           4162       254          102          0
+// 13/226 Repen (Mount) - reference 13/226 Repen (Mount) (name)
+   6882        0           4162       80           159          12
+   6882        0           65602      255          255          255
+   6882        1           4162       80           159          12
+   6882        1           65602      255          255          255
+// 13/227 Repen (Mount Evolved) - reference 13/227 Repen (Mount Evolved) (name)
+   6883        0           4162       255          51           51
+   6883        0           65602      255          51           51
+   6883        1           4162       255          51           51
+   6883        1           65602      255          51           51
+// 13/229 Balrog (Evolved) - reference 13/229 Balrog (Evolved) (name)
+   6885        0           65602      254          102          0
+// 13/230 Phoenix of Darkness - reference 13/230 Phoenix of Darkness (name)
+   6886        0           70         204          102          0
+   6886        0           70         204          102          0
+// 13/231 Phoenix of Darkness (Evolved) - reference 13/231 Phoenix of Darkness (Evolved) (name)
+   6887        0           70         204          102          0
+   6887        0           70         204          102          0
+   6887        0           65602      204          102          0
+   6887        1           70         51           51           255
+// 13/233 Kundun (Evolved) - reference 13/233 Kundun (Evolved) (name)
+   6889        0           70         255          255          255
+   6889        1           65602      255          255          255
+   6889        2           70         204          102          0
+// 13/237 HellMaine (Evolved) - reference 13/237 HellMaine (Evolved) (name)
+   6893        0           4162       204          102          0
+   6893        0           65602      255          51           51
+// 13/239 Selupan (Evolved) - reference 13/239 Selupan (Evolved) (name)
+   6895        0           4162       255          255          255
+   6895        0           65602      50           100          255
+   6895        0           65602      50           100          255
+   6895        2           70         255          255          255
+// 13/241 Medusa (Evolved) - reference 13/241 Medusa (Evolved) (name)
+   6897        1           70         255          255          255
+   6897        1           4162       255          255          255
+// 13/245 Nix (Evolved) - reference 13/245 Nix (Evolved) (name)
+   6901        0           4162       80           100          200
+   6901        0           65602      255          255          255
+// 13/246 Ice Dragon - reference 13/246 Ice Dragon (name)
+   6902        1           70         94           94           153
+   6902        1           65602      0            0            255
+   6902        0           70         0            0            255
+   6902        0           68         90           90           90
+   6902        0           65600      0            0            255
+   6902        2           70         0            0            255
+   6902        2           65600      0            0            255
+// 13/247 Ice Dragon (Rare) - reference 13/247 Ice Dragon (Rare) (name)
+   6903        1           70         153          94           94
+   6903        1           65602      255          0            0
+   6903        0           70         255          0            0
+   6903        0           68         90           90           90
+   6903        0           65600      255          60           0
+   6903        2           70         255          0            0
+   6903        2           65600      255          0            0
+// 13/248 Great Wizard Etramu - reference 13/248 Great Wizard Etramu (name)
+   6904        0           70         155          155          155
+   6904        1           70         155          155          155
+// 13/250 Skull (Evolved) - reference 13/250 Skull (Evolved) (name)
+   6906        1           65602      51           51           255
+// 13/254 Pumpkin (Evolved) - reference 13/254 Pumpkin (Evolved) (name)
+   6910        0           65602      42           80           50
+// 13/256 Pumpkin Girl (Evolved) - reference 13/256 Pumpkin Girl (Evolved) (name)
+   6912        0           4162       51           51           255
+// 13/258 Ghost (Evolved)
+   6914        0           4162       255          255          255
+// 13/260 Mummified Boy (Evolved) - reference 13/260 Mummified Boy (Evolved) (name)
+   6916        0           70         80           159          12
+   6916        1           65602      155          155          155
+// 13/266 Rockinghorse (Evolved) - reference 13/266 Rockinghorse (Evolved) (name)
+   6922        2           65602      80           159          12
+   6922        2           70         100          100          100
+// 13/268 Gigantes (Evolved) - reference 13/268 Gigantes (Evolved) (name)
+   6924        1           70         255          255          255
+   6924        1           4162       0            0            255
+   6924        1           65602      255          255          255
+// 13/274 Snow Fairy (Evolved) - reference 13/274 Snow Fairy (Evolved) (name)
+   6930        1           65602      255          255          255
+   6930        2           65602      255          255          255
+// 13/275 Muren Rexmillon - reference 13/275 Muren Rexmillon (name)
+   6931        0           70         255          255          255
+   6931        2           70         255          255          255
+// 13/276 Pierce Ryan - reference 13/276 Pierce Ryan (name)
+   6932        2           70         120          120          120
+   6932        3           70         120          120          120
+// 13/277 Pierce Ryan (Rare) - reference 13/277 Pierce Ryan (Rare) (name)
+   6933        2           70         120          120          120
+   6933        3           70         120          120          120
+// 13/278 Dotto
+   6934        1           70         255          255          255
+// 13/281 Kundun Mephis and Lemuria - reference 13/281 Kundun Mephis and Lemuria (name)
+   6937        3           65602      255          255          255
+   6937        4           70         255          255          255
+   6937        6           70         255          255          255
+   6937        8           65602      255          255          255
+   6937        11          70         255          255          255
+// 13/290 Purification Elpis - reference 13/290 Purification Elpis (name)
+   6946        3           70         255          255          255
+   6946        3           65602      100          100          255
+// 13/291 Elemental Elf - reference 13/291 Elemental Elf (name)
+   6947        0           70         255          255          255
+   6947        1           70         255          255          255
+// 13/292 Shining Tail - reference 13/292 Shining Tail (name)
+   6948        1           70         255          255          255
+// 13/293 Shining Tail (Rare) - reference 13/293 Shining Tail (Rare) (name)
+   6949        0           70         255          255          255
+// 13/294 Ur - reference 13/294 Ur (name)
+   6950        0           70         155          155          255
+   6950        1           70         155          155          255
+   6950        3           70         155          155          255
+   6950        3           4162       0            0            255
+   6950        3           65602      255          255          255
+   6950        6           70         55           55           155
+// 13/295 Ur (Rare) - reference 13/295 Ur (Rare) (name)
+   6951        1           65602      155          155          155
+   6951        0           70         155          255          155
+   6951        1           70         155          255          155
+   6951        3           70         155          255          155
+   6951        3           4162       0            255          0
+   6951        3           65602      255          255          255
+   6951        6           70         55           155          55
+// 13/298 Illusion Knight - reference 13/298 Illusion Knight (name)
+   6954        2           65602      255          100          100
+// 13/299 Rage Fighter - reference 13/299 Rage Fighter (name)
+   6955        0           65602      155          155          155
+   6955        1           65602      155          155          155
+   6955        2           4162       155          255          155
+// 13/300 Grow Lancer - reference 13/300 Grow Lancer (name)
+   6956        0           70         255          255          255
+   6956        1           70         255          255          255
+// 13/302 Fire Divine Spirit
+   6958        0           66         255          215          120
+// 13/303 Ice Divine Spirit
+   6959        0           66         120          210          255
+// 13/304 Holy Divine Spirit
+   6960        0           66         255          120          220
+// 13/305 Leviathan
+   6961        0           70         80           175          255
+   6961        1           66         90           210          255
+// 13/306 Leviathan [Rare]
+   6962        0           70         255          190          80
+   6962        1           66         255          220          110
+// 13/307 Taurus
+   6963        0           70         255          135          55
+   6963        1           70         255          180          75
+   6963        4           66         255          115          40
+// 13/308 Taurus [Rare]
+   6964        0           70         255          215          95
+   6964        1           70         255          235          130
+   6964        4           66         255          185          65
+// 13/309 Rhino
+   6965        0           70         130          185          255
+   6965        1           70         160          210          255
+   6965        3           66         120          205          255
+// 13/310 Rhino [Rare]
+   6966        0           70         255          200          85
+   6966        1           70         255          225          125
+   6966        3           66         255          190          75
+// 13/311 Divine Horse
+   6967        0           70         255          225          135
+   6967        1           70         170          215          255
+   6967        2           66         255          235          155
+   6967        3           70         255          205          110
+end
+

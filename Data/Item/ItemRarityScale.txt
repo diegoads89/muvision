@@ -1,0 +1,46 @@
+// RARIDADE DAS OPCOES EXCELENTES POR TABELA (20/12/2026)
+// Legendary = valor original do MU, Epic = 110%, Normal perto de 75%.
+// Lido pelo GameServer na subida e no reload de item; o cliente le uma COPIA IDENTICA (Data\Item\ItemRarityScale.txt).
+// Mudou aqui, tem de mudar a copia do cliente: senao o tooltip mostra um numero e o personagem recebe outro.
+// Sem este arquivo (ou sem a linha da opcao) vale a conta antiga: base x rank / 5.
+// Chave = OptionIndex + OptionValue do ItemOption.txt (a mesma opcao tem bases diferentes em itens diferentes).
+// Valores no formato do tooltip, ate 2 casas decimais. Opcao de numero inteiro (Zen, divisor, velocidade,
+// vida/mana ao matar, AG) arredonda. Asa custom (CustomWing.txt) NAO passa pela raridade.
+
+0
+//Chave          Valor
+DDCapExcItem     36        //teto da soma de Reducao de dano dos itens excelentes (%), 0 = sem teto
+end
+
+1
+//Opt  Base  Normal  Uncommon  Rare   Legendary  Epic   //Opcao
+86    30    23      25        28     30         33     //Zen dos monstros % (armadura/escudo/anel)
+87    10    7.5     8.5       9      10         11     //Taxa de defesa % (so PvM)
+88    5     3.5     4         4.5    5          5.5    //Reflete dano % (teto PvP ReflectMaxRate 22 continua)
+89    4     3       3.25      3.75   4          4.5    //Reducao de dano % (soma limitada pelo DDCapExcItem)
+90    4     3       3.25      3.75   4          4.5    //Mana maxima %
+91    4     3       3.25      3.75   4          4.5    //Vida maxima %
+92    10    7.5     8.5       9      10         11     //Taxa de dano excelente % (arma/staff/pendant/livro)
+93    20    27      24        22     20         18     //Dano +nivel/N (DIVISOR: numero menor = mais forte)
+94    2     1.5     1.6       1.8    2          2.2    //Dano %
+95    20    27      24        22     20         18     //Wizardry +nivel/N (DIVISOR)
+96    2     1.5     1.6       1.8    2          2.2    //Wizardry %
+97    7     5       6         6      7          8      //Velocidade de ataque (arma) - inteiro
+97    5     4       4         4      5          6      //Velocidade de ataque (asa 2 / Dinorant) - inteiro
+98    12    9       10        11     12         13     //Vida ao matar monstro % - inteiro
+99    15    11      13        14     15         16     //Mana ao matar monstro % - inteiro
+100   5     3.5     4         4.5    5          5.5    //Asa: vida maxima 50 + valor x nivel
+101   5     3.5     4         4.5    5          5.5    //Asa: mana maxima 50 + valor x nivel
+102   3     2.25    2.5       2.75   3          3.3    //Asa 2 / capa: ignora defesa %
+102   4     3       3.25      3.75   4          4.5    //Ignora defesa % (base 4)
+102   5     3.5     4         4.5    5          5.5    //Asa 3: ignora defesa %
+103   50    38      42        46     50         55     //Asa 2 / Dinorant: AG maximo - inteiro
+105   5     3.5     4         4.5    5          5.5    //Capa: comando 10 + valor x nivel
+109   5     3.5     4         4.5    5          5.5    //Asa 3: retorna o dano % (chance)
+110   5     3.5     4         4.5    5          5.5    //Asa 3: recupera a vida % (chance)
+110   4     3       3.25      3.75   4          4.5    //Recupera a vida % (base 4)
+111   5     3.5     4         4.5    5          5.5    //Asa 3: recupera a mana % (chance)
+114   20    27      24        22     20         18     //Maldicao +nivel/N (livro, DIVISOR)
+115   2     1.5     1.6       1.8    2          2.2    //Maldicao % (livro)
+116   4     3       3.25      3.75   4          4.5    //Dano duplo % (chance)
+end
