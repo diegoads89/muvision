@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <exclude-list>
+  <entry>gfx.dll</entry>
+  <entry>glew32.dll</entry>
   <entry>livekit.dll</entry>
   <entry>livekit_ffi.dll</entry>
+  <entry>ogg.dll</entry>
   <entry>opengl32.dll</entry>
   <entry>QeffectsGL.ini</entry>
   <entry>QeffectsGL.log</entry>
+  <entry>sciter.dll</entry>
+  <entry>vorbisfile.dll</entry>
+  <entry>wzAudio.dll</entry>
   <entry>Data/World1/TileGround01x_n.OZJ</entry>
   <entry>Data/World1/TileGround01_n.OZJ</entry>
   <entry>Data/World1/TileGround03_n.OZJ</entry>
@@ -45,4 +51,10 @@
   <entry>Data/World4/TileRock03_n.OZJ</entry>
   <entry>Data/World4/TileRock04_n.OZJ</entry>
   <entry>Data/World4/TileWood01_n.OZJ</entry>
+  <entry>Data/SciterUI/Market/index.html</entry>
+  <entry>Data/SciterUI/Ranking/index.html</entry>
+  <entry>Data/Lua/html/bridge_test/index.html</entry>
+  <entry>Data/Lua/html/market/index.html</entry>
+  <entry>Data/Lua/html/npcmove/index.html</entry>
+  <entry>Data/Lua/html/ranking/index.html</entry>
 </exclude-list>
