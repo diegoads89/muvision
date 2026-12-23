@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.15.9</version>
-  <entries />
+  <version>1.15.10</version>
+  <entries>
+    <entry>Busca nas Opcoes (ESC &gt; Option)</entry>
+    <entry>Opcao Weather Grey Tint (chuva/neve) nos Efeitos</entry>
+  </entries>
 </changelog>
