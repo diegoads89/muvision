@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.15.11</version>
+  <version>1.16.0</version>
   <entries>
-    <entry>Fachos de luz (aura) so no nascer/por do sol e a noite com a lua</entry>
-    <entry>Opcao Light Rays nos Efeitos (Day &amp; Night) para desligar</entry>
+    <entry>Market compacto em 800x600 (inventario visivel)</entry>
+    <entry>Troca de resolucao sem reiniciar, com lista de resolucoes</entry>
+    <entry>Barras de HP e SD do personagem ajustaveis + Reset Default</entry>
+    <entry>DirectX: nevoa, Ice Storm, bordas do mapa, sol/lua e opcoes de Efeitos liberadas</entry>
+    <entry>Gear Score: arma de duas maos vale em dobro</entry>
+    <entry>/reset abre o Reset System (F8)</entry>
   </entries>
 </changelog>
