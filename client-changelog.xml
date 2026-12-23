@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.15.10</version>
+  <version>1.15.11</version>
   <entries>
-    <entry>Busca nas Opcoes (ESC &gt; Option)</entry>
-    <entry>Opcao Weather Grey Tint (chuva/neve) nos Efeitos</entry>
+    <entry>Fachos de luz (aura) so no nascer/por do sol e a noite com a lua</entry>
+    <entry>Opcao Light Rays nos Efeitos (Day &amp; Night) para desligar</entry>
   </entries>
 </changelog>
