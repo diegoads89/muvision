@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.16.0</version>
+  <version>1.16.1</version>
   <entries>
     <entry>Market compacto em 800x600 (inventario visivel)</entry>
     <entry>Troca de resolucao sem reiniciar, com lista de resolucoes</entry>
