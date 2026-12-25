@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.16.6</version>
-  <entries />
+  <version>1.16.7</version>
+  <entries>
+    <entry>Gremory Case: botao para pegar tudo</entry>
+    <entry>Gremory Case: primeiro item ja vem selecionado</entry>
+    <entry>Battle Pass: icone mostra os buffs ativos da temporada</entry>
+    <entry>Hall da Fama: numero da posicao no trofeu</entry>
+    <entry>Guild Garden: estruturas em ordem de preco</entry>
+    <entry>Guild Garden: precos com imagem das joias</entry>
+    <entry>Guild Garden: requisitos do boss sempre visiveis</entry>
+    <entry>Devias Castle: corrigidos os botoes da guild dona</entry>
+    <entry>Devias Castle: limite diario explicado nas trocas</entry>
+    <entry>MU Helper: seta de ajuda so para iniciantes</entry>
+  </entries>
 </changelog>
