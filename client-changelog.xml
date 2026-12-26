@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.16.8</version>
+  <version>1.16.9</version>
   <entries>
     <entry>Gremory Case: botao para pegar tudo</entry>
     <entry>Gremory Case: primeiro item ja vem selecionado</entry>
@@ -12,5 +12,8 @@
     <entry>Devias Castle: corrigidos os botoes da guild dona</entry>
     <entry>Devias Castle: limite diario explicado nas trocas</entry>
     <entry>MU Helper: seta de ajuda so para iniciantes</entry>
+    <entry>Corrigida a Chaos Machine que travava ao recusar uma combinacao</entry>
+    <entry>Os itens podem ser retirados sem precisar relogar</entry>
+    <entry>Asas com chance fixa nao mostram mais itens que nao aumentam a chance</entry>
   </entries>
 </changelog>
