@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.17.0</version>
+  <version>1.17.1</version>
   <entries>
     <entry>Corrigido o fechamento do jogo ao equipar um item com o botao direito</entry>
     <entry>Corrigidos os emojis que nao apareciam no cliente de 64 bits</entry>

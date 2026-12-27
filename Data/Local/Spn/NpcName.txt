@@ -515,7 +515,7 @@
 563   1     "Dark Giant"
 564   1     "Dark Coolutin"
 565   1     "Dark Iron Knight"
-566   1     "Mercenary Guild Manager Tercia"
+566   1     "Mercenary Girl"
 567   1     "Priestess Veina"
 568   1     "Wandering Merchant Zyro"
 569   1     "Venomous Chain Scorpion"
