@@ -1,19 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.16.9</version>
+  <version>1.17.0</version>
   <entries>
-    <entry>Gremory Case: botao para pegar tudo</entry>
-    <entry>Gremory Case: primeiro item ja vem selecionado</entry>
-    <entry>Battle Pass: icone mostra os buffs ativos da temporada</entry>
-    <entry>Hall da Fama: numero da posicao no trofeu</entry>
-    <entry>Guild Garden: estruturas em ordem de preco</entry>
-    <entry>Guild Garden: precos com imagem das joias</entry>
-    <entry>Guild Garden: requisitos do boss sempre visiveis</entry>
-    <entry>Devias Castle: corrigidos os botoes da guild dona</entry>
-    <entry>Devias Castle: limite diario explicado nas trocas</entry>
-    <entry>MU Helper: seta de ajuda so para iniciantes</entry>
-    <entry>Corrigida a Chaos Machine que travava ao recusar uma combinacao</entry>
-    <entry>Os itens podem ser retirados sem precisar relogar</entry>
-    <entry>Asas com chance fixa nao mostram mais itens que nao aumentam a chance</entry>
+    <entry>Corrigido o fechamento do jogo ao equipar um item com o botao direito</entry>
+    <entry>Corrigidos os emojis que nao apareciam no cliente de 64 bits</entry>
   </entries>
 </changelog>
