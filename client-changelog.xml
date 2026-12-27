@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.17.1</version>
+  <version>1.17.2</version>
   <entries>
-    <entry>Corrigido o fechamento do jogo ao equipar um item com o botao direito</entry>
-    <entry>Corrigidos os emojis que nao apareciam no cliente de 64 bits</entry>
+    <entry>Abas e botoes selecionados agora em azul em todas as janelas</entry>
+    <entry>Janela da Guild (G) com visual novo</entry>
+    <entry>Mapas (M): espadas marcam os mapas de batalha</entry>
+    <entry>Pets Balrog, Phoenix, Hell Maine e Lord Silvester: 2%, Evolved 4%</entry>
+    <entry>Pets Kundun, Medusa, Selupan, Nightmare e Nix: 3%, Evolved 5%</entry>
+    <entry>Tecla J: veja quais monstros dropam o item3</entry>
   </entries>
 </changelog>
