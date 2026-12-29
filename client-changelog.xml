@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.17.4</version>
+  <version>1.17.5</version>
   <entries>
     <entry>Abas e botoes selecionados agora em azul em todas as janelas</entry>
     <entry>Janela da Guild (G) com visual novo</entry>
