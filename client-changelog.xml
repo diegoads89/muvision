@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.17.6</version>
+  <version>1.17.7</version>
   <entries>
-    <entry>Abas e botoes selecionados agora em azul em todas as janelas</entry>
-    <entry>Janela da Guild (G) com visual novo</entry>
-    <entry>Mapas (M): espadas marcam os mapas de batalha</entry>
-    <entry>Pets Balrog, Phoenix, Hell Maine e Lord Silvester: 2%, Evolved 4%</entry>
-    <entry>Pets Kundun, Medusa, Selupan, Nightmare e Nix: 3%, Evolved 5%</entry>
-    <entry>Tecla J: veja quais monstros dropam o item3</entry>
+    <entry>Devil Square 5: corrigida a entrada que prendia o personagem fora da arena</entry>
+    <entry>Launcher novo: download mais rapido e mais estavel</entry>
+    <entry>Atualizacao incompleta agora e detectada e corrigida</entry>
+    <entry>Botao Tentar de novo quando faltar arquivo</entry>
   </entries>
 </changelog>
