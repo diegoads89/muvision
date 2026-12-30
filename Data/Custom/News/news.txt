@@ -1,10 +1,23 @@
 # NOVIDADES DO CLIENTE (Data/Custom/News/news.txt) - UTF-8 sem BOM. O launcher atualiza este arquivo.
 #
 # 02/12/2026: Daily Reward (banner dailyreward-<lingua>.OZT, clique abre a janela com o Main novo).
+# 29/12/2026: Mercenary Squad (banner mercenary-<lingua>.OZT, sem clique).
+banner = mercenary | none
 banner = dailyreward | dailyreward
 banner = battlepass | battlepass
 
 [Por]
+## NOVO: Mercenary Squad
+
+## Cace o seu alvo em 15 minutos
+- Fale com a Mercenary Girl em Lorencia (130, 129)
+- Requisitos: 3 resets e nível 220
+- O alvo é sorteado, com até 2 resets de diferença, nas salas Main
+- O alvo pode se defender e, nos 8 primeiros minutos, desafiar para a arena
+- A morte entre caçador e alvo não dá PK
+- Selo de Mercenário: EXP +3%, +6% e +10%
+- Cada vitória dá Marcas para a loja da Mercenary Girl
+
 ## NOVO: Daily Reward
 
 ## Entre todo dia e resgate prêmios
@@ -23,6 +36,17 @@ Nos dias 7 e 21 e no fim do mês você recebe uma Caixa do Aventureiro. Solte a 
 Atualize pelo launcher e boa caçada!
 
 [Eng]
+## NEW: Mercenary Squad
+
+## Hunt your target in 15 minutes
+- Talk to the Mercenary Girl in Lorencia (130, 129)
+- Requirements: 3 resets and level 220
+- The target is drawn at random, within 2 resets of you, in Main rooms
+- The target can fight back and, in the first 8 minutes, challenge you to the arena
+- Deaths between hunter and target give no PK
+- Mercenary Seal: +3%, +6% and +10% EXP
+- Every win gives Marks for the Mercenary Girl shop
+
 ## NEW: Daily Reward
 
 ## Log in every day and claim rewards
@@ -41,6 +65,17 @@ On days 7 and 21 and at the end of the month you get an Adventurer Box. Drop the
 Update through the launcher and good hunting!
 
 [Spn]
+## NUEVO: Mercenary Squad
+
+## Caza a tu objetivo en 15 minutos
+- Habla con la Mercenary Girl en Lorencia (130, 129)
+- Requisitos: 3 resets y nivel 220
+- El objetivo es sorteado, con hasta 2 resets de diferencia, en las salas Main
+- El objetivo puede defenderse y, en los primeros 8 minutos, desafiarte a la arena
+- La muerte entre cazador y objetivo no da PK
+- Sello de Mercenario: EXP +3%, +6% y +10%
+- Cada victoria da Marcas para la tienda de la Mercenary Girl
+
 ## NUEVO: Daily Reward
 
 ## Entra cada día y reclama premios

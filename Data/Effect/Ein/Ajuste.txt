@@ -1,0 +1,10 @@
+// Ajuste dos efeitos de mapa (.ein). Vale com o jogo aberto, ~1 segundo depois de salvar.
+// Velocidade: relogio das particulas. 1 = como esta' no arquivo da referencia; menor = mais lento.
+Velocidade = 0.35
+// PulsoSegundos: tempo de uma volta (acende e apaga) das marcas das pedras.
+PulsoSegundos = 9
+// PulsoMin / PulsoMax: brilho das marcas no ponto mais apagado e no mais aceso.
+PulsoMin = 0.10
+PulsoMax = 2.00
+// PulsoIgnoraLuz: 1 = a marca nao escurece com a luz do chao (acende por conta propria); 0 = como era.
+PulsoIgnoraLuz = 1

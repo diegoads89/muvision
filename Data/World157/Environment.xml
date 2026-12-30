@@ -1,0 +1,756 @@
+<?xml version="1.0"?>
+<Environment>
+	<TerrainLight Direction="0 0 0" Ambient="1" />
+	<Clear Color="0.18 0.208 0.241" />
+	<ViewFar Min="15000" />
+	<ModelSlots Extended="1" />
+	<HeightFog Enabled="1" SkyTop="0.18 0.208 0.241" SkyHorizon="0.18 0.208 0.241" SkyBottom="0.18 0.208 0.241" HorizonUp="0.349999994" HorizonDown="0.899999976" FogTopZ="-25000" FogThickness="5000" DistanceStart="0.970000029" DistanceEnd="1" NoiseScale="0.00120000006" NoiseHeight="100" NoiseSpeed="18 7">
+		<Exponential Density="0.000166666665" Falloff="0.000216666667" FogZ="10961.3496" MaxOpacity="0.8" StartDistance="2600" Color="0.0315 0.0497 0.0912" Inscatter="0.0315 0.0497 0.0912" LightDirection="0 0 1" TerminatorAngle="0" />
+	</HeightFog>
+	<Grade Shadows="0 0 0" HighLights="1 1 1" MidTones="1 1 1" Desaturation="0.100000001" Colorize="1 1 1" />
+	<LegendFx LinearLayer="1" />
+	<Sky Enabled="1" Texture="Sky\T5MU2Sky.png" Yaw="0" Speed="0.25" Tint="0.4 0.45 0.58" Intensity="0.75" LowerFade="0">
+		<Parallax Layers="2" Z="-700" Spacing="1800" Scale="1400" Coverage="0.55" Softness="0.6" Opacity="0.75" Tint="1 1 1" Intensity="1.35" Shade="0.35" Wind="25 10" Fade="0.25" />
+	</Sky>
+	<TerrainTiles>
+		<Tile Slot="14" Repeat="1" />
+		<Tile Slot="15" Repeat="6" />
+		<Tile Slot="16" Repeat="2" />
+	</TerrainTiles>
+	<Models>
+		<Model Type="20">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="21">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="22">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="23">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="24">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="25">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="26">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="27">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="28">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="29">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="30">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="31">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="32">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="33">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="34">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="35">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="36">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="37">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="38">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="39">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="40">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="41">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="42">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="43">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="44">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="45">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="46">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="47">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="48">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="49">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="50">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="51">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="52">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="53">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="54">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="55">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="56">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="57">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="58">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="59">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="61">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="62">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="63">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="64">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="65">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="66">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="67">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="68">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="69">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="70">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="71">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="72">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="73">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="74">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="75">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="76">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="77">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="78">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="79">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="80">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="81">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="82">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="83">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="84">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="85">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="86">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="87">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="88">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="89">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="90">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="91">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="92">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="93">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="94">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="95">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="96">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="97">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="98">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="99">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="100">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="101">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="102">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="103">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="104">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="105">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="106">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="107">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="108">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="109">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="110">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="111">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="112">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="113">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="114">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="115">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="116">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="117">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="118">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="119">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="120">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="121">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="122">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="123">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="124">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="125">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="126">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="127">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="128">
+			<Floor Up="31" Down="10" />
+		</Model>
+		<Model Type="132">
+			<Body HiddenMeshes="4 25" />
+			<Pass Mesh="4" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+			<Pass Mesh="25" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="133">
+			<Body HiddenMeshes="20" />
+			<Pass Mesh="20" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="134">
+			<Body HiddenMeshes="24 33" />
+			<Pass Mesh="24" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+			<Pass Mesh="33" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="135">
+			<Body HiddenMeshes="2" />
+			<Pass Mesh="2" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="136">
+			<Body HiddenMeshes="9 35" />
+			<Pass Mesh="9" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+			<Pass Mesh="35" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="137">
+			<Body HiddenMeshes="34" />
+			<Pass Mesh="34" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="138">
+			<Body HiddenMeshes="4 22" />
+			<Pass Mesh="4" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+			<Pass Mesh="22" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="139">
+			<Body HiddenMeshes="2 7 35" />
+			<Pass Mesh="2" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+			<Pass Mesh="7" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+			<Pass Mesh="35" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="141">
+			<Body HiddenMeshes="1" />
+			<Pass Mesh="1" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="142">
+			<Body HiddenMeshes="6" />
+			<Pass Mesh="6" Flags="texture" Alpha="0.6" Texture="data\object148\t5glassflat.jpg" After="1" />
+		</Model>
+		<Model Type="189" Name="capture altar (Potal_A.Potal)">
+			<Body NoCull="1" />
+			<Floor Down="10" />
+		</Model>
+		<Model Type="210" Name="capture gauge 01 A 1/5">
+			<Body NoCull="1" Event="01_A_20_up" StopEvent="01_A_0_down" />
+		</Model>
+		<Model Type="211" Name="capture gauge 01 A 2/5">
+			<Body NoCull="1" Event="01_A_40_up" StopEvent="01_A_20_down" />
+		</Model>
+		<Model Type="212" Name="capture gauge 01 A 3/5">
+			<Body NoCull="1" Event="01_A_60_up" StopEvent="01_A_40_down" />
+		</Model>
+		<Model Type="213" Name="capture gauge 01 A 4/5">
+			<Body NoCull="1" Event="01_A_80_up" StopEvent="01_A_60_down" />
+		</Model>
+		<Model Type="214" Name="capture gauge 01 A 5/5">
+			<Body NoCull="1" Event="01_A_100_up" StopEvent="01_A_80_down" />
+		</Model>
+		<Model Type="215" Name="capture gauge 01 B 1/5">
+			<Body NoCull="1" Event="01_B_20_up" StopEvent="01_B_0_down" />
+		</Model>
+		<Model Type="216" Name="capture gauge 01 B 2/5">
+			<Body NoCull="1" Event="01_B_40_up" StopEvent="01_B_20_down" />
+		</Model>
+		<Model Type="217" Name="capture gauge 01 B 3/5">
+			<Body NoCull="1" Event="01_B_60_up" StopEvent="01_B_40_down" />
+		</Model>
+		<Model Type="218" Name="capture gauge 01 B 4/5">
+			<Body NoCull="1" Event="01_B_80_up" StopEvent="01_B_60_down" />
+		</Model>
+		<Model Type="219" Name="capture gauge 01 B 5/5">
+			<Body NoCull="1" Event="01_B_100_up" StopEvent="01_B_80_down" />
+		</Model>
+		<Model Type="220" Name="capture gauge 02 A 1/5">
+			<Body NoCull="1" Event="02_A_20_up" StopEvent="02_A_0_down" />
+		</Model>
+		<Model Type="221" Name="capture gauge 02 A 2/5">
+			<Body NoCull="1" Event="02_A_40_up" StopEvent="02_A_20_down" />
+		</Model>
+		<Model Type="222" Name="capture gauge 02 A 3/5">
+			<Body NoCull="1" Event="02_A_60_up" StopEvent="02_A_40_down" />
+		</Model>
+		<Model Type="223" Name="capture gauge 02 A 4/5">
+			<Body NoCull="1" Event="02_A_80_up" StopEvent="02_A_60_down" />
+		</Model>
+		<Model Type="224" Name="capture gauge 02 A 5/5">
+			<Body NoCull="1" Event="02_A_100_up" StopEvent="02_A_80_down" />
+		</Model>
+		<Model Type="225" Name="capture gauge 02 B 1/5">
+			<Body NoCull="1" Event="02_B_20_up" StopEvent="02_B_0_down" />
+		</Model>
+		<Model Type="226" Name="capture gauge 02 B 2/5">
+			<Body NoCull="1" Event="02_B_40_up" StopEvent="02_B_20_down" />
+		</Model>
+		<Model Type="227" Name="capture gauge 02 B 3/5">
+			<Body NoCull="1" Event="02_B_60_up" StopEvent="02_B_40_down" />
+		</Model>
+		<Model Type="228" Name="capture gauge 02 B 4/5">
+			<Body NoCull="1" Event="02_B_80_up" StopEvent="02_B_60_down" />
+		</Model>
+		<Model Type="229" Name="capture gauge 02 B 5/5">
+			<Body NoCull="1" Event="02_B_100_up" StopEvent="02_B_80_down" />
+		</Model>
+		<Model Type="230" Name="capture gauge 03 A 1/5">
+			<Body NoCull="1" Event="03_A_20_up" StopEvent="03_A_0_down" />
+		</Model>
+		<Model Type="231" Name="capture gauge 03 A 2/5">
+			<Body NoCull="1" Event="03_A_40_up" StopEvent="03_A_20_down" />
+		</Model>
+		<Model Type="232" Name="capture gauge 03 A 3/5">
+			<Body NoCull="1" Event="03_A_60_up" StopEvent="03_A_40_down" />
+		</Model>
+		<Model Type="233" Name="capture gauge 03 A 4/5">
+			<Body NoCull="1" Event="03_A_80_up" StopEvent="03_A_60_down" />
+		</Model>
+		<Model Type="234" Name="capture gauge 03 A 5/5">
+			<Body NoCull="1" Event="03_A_100_up" StopEvent="03_A_80_down" />
+		</Model>
+		<Model Type="235" Name="capture gauge 03 B 1/5">
+			<Body NoCull="1" Event="03_B_20_up" StopEvent="03_B_0_down" />
+		</Model>
+		<Model Type="236" Name="capture gauge 03 B 2/5">
+			<Body NoCull="1" Event="03_B_40_up" StopEvent="03_B_20_down" />
+		</Model>
+		<Model Type="237" Name="capture gauge 03 B 3/5">
+			<Body NoCull="1" Event="03_B_60_up" StopEvent="03_B_40_down" />
+		</Model>
+		<Model Type="238" Name="capture gauge 03 B 4/5">
+			<Body NoCull="1" Event="03_B_80_up" StopEvent="03_B_60_down" />
+		</Model>
+		<Model Type="239" Name="capture gauge 03 B 5/5">
+			<Body NoCull="1" Event="03_B_100_up" StopEvent="03_B_80_down" />
+		</Model>
+		<Model Type="240" Name="capture gauge 04 A 1/5">
+			<Body NoCull="1" Event="04_A_20_up" StopEvent="04_A_0_down" />
+		</Model>
+		<Model Type="241" Name="capture gauge 04 A 2/5">
+			<Body NoCull="1" Event="04_A_40_up" StopEvent="04_A_20_down" />
+		</Model>
+		<Model Type="242" Name="capture gauge 04 A 3/5">
+			<Body NoCull="1" Event="04_A_60_up" StopEvent="04_A_40_down" />
+		</Model>
+		<Model Type="243" Name="capture gauge 04 A 4/5">
+			<Body NoCull="1" Event="04_A_80_up" StopEvent="04_A_60_down" />
+		</Model>
+		<Model Type="244" Name="capture gauge 04 A 5/5">
+			<Body NoCull="1" Event="04_A_100_up" StopEvent="04_A_80_down" />
+		</Model>
+		<Model Type="245" Name="capture gauge 04 B 1/5">
+			<Body NoCull="1" Event="04_B_20_up" StopEvent="04_B_0_down" />
+		</Model>
+		<Model Type="246" Name="capture gauge 04 B 2/5">
+			<Body NoCull="1" Event="04_B_40_up" StopEvent="04_B_20_down" />
+		</Model>
+		<Model Type="247" Name="capture gauge 04 B 3/5">
+			<Body NoCull="1" Event="04_B_60_up" StopEvent="04_B_40_down" />
+		</Model>
+		<Model Type="248" Name="capture gauge 04 B 4/5">
+			<Body NoCull="1" Event="04_B_80_up" StopEvent="04_B_60_down" />
+		</Model>
+		<Model Type="249" Name="capture gauge 04 B 5/5">
+			<Body NoCull="1" Event="04_B_100_up" StopEvent="04_B_80_down" />
+		</Model>
+		<Model Type="250" Name="capture gauge 05 A 1/5">
+			<Body NoCull="1" Event="05_A_20_up" StopEvent="05_A_0_down" />
+		</Model>
+		<Model Type="251" Name="capture gauge 05 A 2/5">
+			<Body NoCull="1" Event="05_A_40_up" StopEvent="05_A_20_down" />
+		</Model>
+		<Model Type="252" Name="capture gauge 05 A 3/5">
+			<Body NoCull="1" Event="05_A_60_up" StopEvent="05_A_40_down" />
+		</Model>
+		<Model Type="253" Name="capture gauge 05 A 4/5">
+			<Body NoCull="1" Event="05_A_80_up" StopEvent="05_A_60_down" />
+		</Model>
+		<Model Type="254" Name="capture gauge 05 A 5/5">
+			<Body NoCull="1" Event="05_A_100_up" StopEvent="05_A_80_down" />
+		</Model>
+		<Model Type="255" Name="capture gauge 05 B 1/5">
+			<Body NoCull="1" Event="05_B_20_up" StopEvent="05_B_0_down" />
+		</Model>
+		<Model Type="256" Name="capture gauge 05 B 2/5">
+			<Body NoCull="1" Event="05_B_40_up" StopEvent="05_B_20_down" />
+		</Model>
+		<Model Type="257" Name="capture gauge 05 B 3/5">
+			<Body NoCull="1" Event="05_B_60_up" StopEvent="05_B_40_down" />
+		</Model>
+		<Model Type="258" Name="capture gauge 05 B 4/5">
+			<Body NoCull="1" Event="05_B_80_up" StopEvent="05_B_60_down" />
+		</Model>
+		<Model Type="259" Name="capture gauge 05 B 5/5">
+			<Body NoCull="1" Event="05_B_100_up" StopEvent="05_B_80_down" />
+		</Model>
+		<Model Type="190" Name="BG_Tutorial_Potal" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="BG_Tutorial_Potal" System="Potal.BG_Tutorial_Potal" />
+		</Model>
+		<Model Type="191" Name="Big_Light_Blue (01_A_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Blue" System="BG_Object.place.Big_Light_Blue" Event="01_A_Occupied" StopEvent="01_Idle" />
+		</Model>
+		<Model Type="192" Name="Big_Light_Blue (02_A_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Blue" System="BG_Object.place.Big_Light_Blue" Event="02_A_Occupied" StopEvent="02_Idle" />
+		</Model>
+		<Model Type="193" Name="Big_Light_Blue (03_A_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Blue" System="BG_Object.place.Big_Light_Blue" Event="03_A_Occupied" StopEvent="03_Idle" />
+		</Model>
+		<Model Type="194" Name="Big_Light_Blue (04_A_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Blue" System="BG_Object.place.Big_Light_Blue" Event="04_A_Occupied" StopEvent="04_Idle" />
+		</Model>
+		<Model Type="195" Name="Big_Light_Blue (05_A_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Blue" System="BG_Object.place.Big_Light_Blue" Event="05_A_Occupied" StopEvent="05_Idle" />
+		</Model>
+		<Model Type="196" Name="Big_Light_Red (01_B_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Red" System="BG_Object.place.Big_Light_Red" Event="01_B_Occupied" StopEvent="01_Idle" />
+		</Model>
+		<Model Type="197" Name="Big_Light_Red (02_B_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Red" System="BG_Object.place.Big_Light_Red" Event="02_B_Occupied" StopEvent="02_Idle" />
+		</Model>
+		<Model Type="198" Name="Big_Light_Red (03_B_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Red" System="BG_Object.place.Big_Light_Red" Event="03_B_Occupied" StopEvent="03_Idle" />
+		</Model>
+		<Model Type="199" Name="Big_Light_Red (04_B_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Red" System="BG_Object.place.Big_Light_Red" Event="04_B_Occupied" StopEvent="04_Idle" />
+		</Model>
+		<Model Type="200" Name="Big_Light_Red (05_B_Occupied +0 s)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="Big_Light_Red" System="BG_Object.place.Big_Light_Red" Event="05_B_Occupied" StopEvent="05_Idle" />
+		</Model>
+		<Model Type="201" Name="start walls (MU2 905403) until Start" Source="Object145\Object201.bmd">
+			<Body Hidden="1" CullRange="1500" />
+			<LegendFx Label="CC_ElecWall02" System="BG_Object.ChaosCastle.CC_ElecWall02" Scale3D="0.875 1 1" StopEvent="Start" />
+		</Model>
+		<Model Type="260" Name="capture emblem 01 A">
+			<Body NoCull="1" Event="01_A_Occupied" StopEvent="01_Idle" />
+		</Model>
+		<Model Type="261" Name="capture emblem 01 B">
+			<Body NoCull="1" Event="01_B_Occupied" StopEvent="01_Idle" />
+		</Model>
+		<Model Type="262" Name="capture emblem 02 A">
+			<Body NoCull="1" Event="02_A_Occupied" StopEvent="02_Idle" />
+		</Model>
+		<Model Type="263" Name="capture emblem 02 B">
+			<Body NoCull="1" Event="02_B_Occupied" StopEvent="02_Idle" />
+		</Model>
+		<Model Type="264" Name="capture emblem 03 A">
+			<Body NoCull="1" Event="03_A_Occupied" StopEvent="03_Idle" />
+		</Model>
+		<Model Type="265" Name="capture emblem 03 B">
+			<Body NoCull="1" Event="03_B_Occupied" StopEvent="03_Idle" />
+		</Model>
+		<Model Type="266" Name="capture emblem 04 A">
+			<Body NoCull="1" Event="04_A_Occupied" StopEvent="04_Idle" />
+		</Model>
+		<Model Type="267" Name="capture emblem 04 B">
+			<Body NoCull="1" Event="04_B_Occupied" StopEvent="04_Idle" />
+		</Model>
+		<Model Type="268" Name="capture emblem 05 A">
+			<Body NoCull="1" Event="05_A_Occupied" StopEvent="05_Idle" />
+		</Model>
+		<Model Type="269" Name="capture emblem 05 B">
+			<Body NoCull="1" Event="05_B_Occupied" StopEvent="05_Idle" />
+		</Model>
+		<Model Type="186" Source="Object47\Object62.bmd">
+			<Motion Spin="-0.25" />
+		</Model>
+		<Model Type="187" Name="fog box (Illusion Temple way)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" NoCull="1" />
+			<Particle Entries="CLOUD:15" Color="0.45 0.58 0.8" Intensity="0.06" Chance="3" />
+		</Model>
+		<Model Type="188" Name="fog box (Illusion Temple way)" Source="Object145\Object201.bmd">
+			<Body Hidden="1" NoCull="1" />
+			<Particle Entries="CLOUD:15" Color="0.75 0.55 0.85" Intensity="0.05" Chance="3" />
+		</Model>
+	</Models>
+	<Audio>
+		<Loop File="Sound\AirshipDefense\Airship_Wind.wav" />
+	</Audio>
+	<Events>
+		<Event Name="01_A_0_down" />
+		<Event Name="01_A_20_up" />
+		<Event Name="01_A_20_down" />
+		<Event Name="01_A_40_up" />
+		<Event Name="01_A_40_down" />
+		<Event Name="01_A_60_up" />
+		<Event Name="01_A_60_down" />
+		<Event Name="01_A_80_up" />
+		<Event Name="01_A_80_down" />
+		<Event Name="01_A_100_up" />
+		<Event Name="01_B_0_down" />
+		<Event Name="01_B_20_up" />
+		<Event Name="01_B_20_down" />
+		<Event Name="01_B_40_up" />
+		<Event Name="01_B_40_down" />
+		<Event Name="01_B_60_up" />
+		<Event Name="01_B_60_down" />
+		<Event Name="01_B_80_up" />
+		<Event Name="01_B_80_down" />
+		<Event Name="01_B_100_up" />
+		<Event Name="02_A_0_down" />
+		<Event Name="02_A_20_up" />
+		<Event Name="02_A_20_down" />
+		<Event Name="02_A_40_up" />
+		<Event Name="02_A_40_down" />
+		<Event Name="02_A_60_up" />
+		<Event Name="02_A_60_down" />
+		<Event Name="02_A_80_up" />
+		<Event Name="02_A_80_down" />
+		<Event Name="02_A_100_up" />
+		<Event Name="02_B_0_down" />
+		<Event Name="02_B_20_up" />
+		<Event Name="02_B_20_down" />
+		<Event Name="02_B_40_up" />
+		<Event Name="02_B_40_down" />
+		<Event Name="02_B_60_up" />
+		<Event Name="02_B_60_down" />
+		<Event Name="02_B_80_up" />
+		<Event Name="02_B_80_down" />
+		<Event Name="02_B_100_up" />
+		<Event Name="03_A_0_down" />
+		<Event Name="03_A_20_up" />
+		<Event Name="03_A_20_down" />
+		<Event Name="03_A_40_up" />
+		<Event Name="03_A_40_down" />
+		<Event Name="03_A_60_up" />
+		<Event Name="03_A_60_down" />
+		<Event Name="03_A_80_up" />
+		<Event Name="03_A_80_down" />
+		<Event Name="03_A_100_up" />
+		<Event Name="03_B_0_down" />
+		<Event Name="03_B_20_up" />
+		<Event Name="03_B_20_down" />
+		<Event Name="03_B_40_up" />
+		<Event Name="03_B_40_down" />
+		<Event Name="03_B_60_up" />
+		<Event Name="03_B_60_down" />
+		<Event Name="03_B_80_up" />
+		<Event Name="03_B_80_down" />
+		<Event Name="03_B_100_up" />
+		<Event Name="04_A_0_down" />
+		<Event Name="04_A_20_up" />
+		<Event Name="04_A_20_down" />
+		<Event Name="04_A_40_up" />
+		<Event Name="04_A_40_down" />
+		<Event Name="04_A_60_up" />
+		<Event Name="04_A_60_down" />
+		<Event Name="04_A_80_up" />
+		<Event Name="04_A_80_down" />
+		<Event Name="04_A_100_up" />
+		<Event Name="04_B_0_down" />
+		<Event Name="04_B_20_up" />
+		<Event Name="04_B_20_down" />
+		<Event Name="04_B_40_up" />
+		<Event Name="04_B_40_down" />
+		<Event Name="04_B_60_up" />
+		<Event Name="04_B_60_down" />
+		<Event Name="04_B_80_up" />
+		<Event Name="04_B_80_down" />
+		<Event Name="04_B_100_up" />
+		<Event Name="05_A_0_down" />
+		<Event Name="05_A_20_up" />
+		<Event Name="05_A_20_down" />
+		<Event Name="05_A_40_up" />
+		<Event Name="05_A_40_down" />
+		<Event Name="05_A_60_up" />
+		<Event Name="05_A_60_down" />
+		<Event Name="05_A_80_up" />
+		<Event Name="05_A_80_down" />
+		<Event Name="05_A_100_up" />
+		<Event Name="05_B_0_down" />
+		<Event Name="05_B_20_up" />
+		<Event Name="05_B_20_down" />
+		<Event Name="05_B_40_up" />
+		<Event Name="05_B_40_down" />
+		<Event Name="05_B_60_up" />
+		<Event Name="05_B_60_down" />
+		<Event Name="05_B_80_up" />
+		<Event Name="05_B_80_down" />
+		<Event Name="05_B_100_up" />
+		<Event Name="01_A_Occupied" />
+		<Event Name="01_B_Occupied" />
+		<Event Name="01_Idle" />
+		<Event Name="02_A_Occupied" />
+		<Event Name="02_B_Occupied" />
+		<Event Name="02_Idle" />
+		<Event Name="03_A_Occupied" />
+		<Event Name="03_B_Occupied" />
+		<Event Name="03_Idle" />
+		<Event Name="04_A_Occupied" />
+		<Event Name="04_B_Occupied" />
+		<Event Name="04_Idle" />
+		<Event Name="05_A_Occupied" />
+		<Event Name="05_B_Occupied" />
+		<Event Name="05_Idle" />
+		<Event Name="Start" />
+	</Events>
+</Environment>

@@ -1,0 +1,52 @@
+51
+1	99	115	0	Spot
+1	153	99	0	Spot
+1	102	152	0	Spot
+1	167	124	0	Spot
+1	130	164	0	Spot
+1	130	80	0	Spot
+1	80	134	0	Spot
+1	154	165	0	Spot
+1	96	80	0	Spot
+1	78	103	0	Spot
+1	184	141	0	Spot
+1	76	158	0	Spot
+1	164	71	0	Spot
+1	143	59	0	Spot
+1	141	186	0	Spot
+1	88	179	0	Spot
+1	197	120	0	Spot
+1	55	114	0	Spot
+1	108	193	0	Spot
+1	77	65	0	Spot
+1	166	186	0	Spot
+1	188	169	0	Spot
+1	53	151	0	Spot
+1	193	78	0	Spot
+1	123	39	0	Spot
+1	47	86	0	Spot
+1	181	54	0	Spot
+1	86	42	0	Spot
+1	151	209	0	Spot
+1	85	203	0	Spot
+1	216	135	0	Spot
+1	210	159	0	Spot
+1	59	186	0	Spot
+1	185	201	0	Spot
+1	62	46	0	Spot
+1	228	114	0	Spot
+1	208	186	0	Spot
+1	160	22	0	Spot
+1	95	19	0	Spot
+1	39	55	0	Spot
+1	197	36	0	Spot
+1	71	23	0	Spot
+1	240	141	0	Spot
+1	221	54	0	Spot
+1	176	229	0	Spot
+1	84	237	0	Spot
+1	55	227	0	Spot
+1	227	203	0	Spot
+1	43	20	0	Hot Spot
+1	217	225	0	Hot Spot
+1	198	240	0	Hot Spot

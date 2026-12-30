@@ -745,7 +745,8 @@
 930   1     "Zaikan of the Abyss"
 931   1     "Monster of the Swamp Boss"
 932   1     "Monster of the Water Boss"
-933   1     "Bloody Beam Knight Boss"
-934   1     "Bloody Tantalos Boss"
+933   1     "Bloody Beam Knight (Boss)"
+934   1     "Bloody Tantalos (Boss)"
+936   1     "Bloody Beam Knight (Boss)"
 935   1     "Death King"
 end
