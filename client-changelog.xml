@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.17.8</version>
+  <version>1.17.9</version>
   <entries>
     <entry>Mais FPS no DirectX 11: sombras, cenarios e chuva mais leves</entry>
     <entry>Respostas do servidor lidas em todo quadro</entry>
