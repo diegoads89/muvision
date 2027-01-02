@@ -1,0 +1,8 @@
+4
+frame_bg 1.796
+register_00 2
+register_01 2
+register_02 2
+register_green_00 2
+register_green_01 2
+register_green_02 2

@@ -1,0 +1,6 @@
+4
+ingame_box_list_b 3.346
+ingame_gift_back01 3.835
+ingame_pack_back01 3.518
+ingame_pack_back03 2.959
+ingame_shopback 2.386

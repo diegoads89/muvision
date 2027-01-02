@@ -1,10 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
-  <version>1.17.7</version>
+  <version>1.17.8</version>
   <entries>
-    <entry>Devil Square 5: corrigida a entrada que prendia o personagem fora da arena</entry>
-    <entry>Launcher novo: download mais rapido e mais estavel</entry>
-    <entry>Atualizacao incompleta agora e detectada e corrigida</entry>
-    <entry>Botao Tentar de novo quando faltar arquivo</entry>
+    <entry>Mais FPS no DirectX 11: sombras, cenarios e chuva mais leves</entry>
+    <entry>Respostas do servidor lidas em todo quadro</entry>
+    <entry>Interface em HD nos temas Legend e Original</entry>
+    <entry>System Menu (F8), Options e Master Skill com visual novo</entry>
+    <entry>Moldura nova em Quests, invasoes, dano do boss e menu lateral</entry>
+    <entry>Quests minimizadas viram um icone</entry>
+    <entry>Tema Legend: botoes padronizados, textos brancos e barra do Helper azul</entry>
+    <entry>Tema Original: interface cinza, botoes marrons e party nova</entry>
+    <entry>Estrela nos itens que servem para as Collections</entry>
+    <entry>Janela M: nova estrela nos favoritos</entry>
+    <entry>Contagem grande antes de o evento comecar</entry>
+    <entry>Tempo de espera do Colosseum e do PvP Bet no topo da tela</entry>
+    <entry>Opcao para desligar a tremida da tela</entry>
+    <entry>Corrigida a mancha escura em fogo, fumaca e poeira no Ultra</entry>
+    <entry>Blood Castle: corrigido o risco no meio da ponte</entry>
+    <entry>Mapa do TAB com bordas mais suaves</entry>
+    <entry>Corrigido o Muun voando na selecao de personagem</entry>
   </entries>
 </changelog>
